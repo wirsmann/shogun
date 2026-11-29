@@ -428,7 +428,7 @@ def foreign_name(name):
 
 # Any group containing one of these strings is hidden (case-insensitive).
 # Add more strings here to hide additional groups.
-HIDDEN_GROUP_SUBSTRINGS = ("TELEMUNDO NETWORK",)
+HIDDEN_GROUP_SUBSTRINGS = ("TELEMUNDO NETWORK", " UNIMAS", "UNIVISION",)
 
 
 def hidden_group(group):
