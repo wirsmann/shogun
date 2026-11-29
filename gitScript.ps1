@@ -116,7 +116,7 @@ if (Test-Path -LiteralPath $PlaylistEdits) {
 # ------------------------------------------------------------ publish EPG source
 $EPGSource = Join-Path $Repo "EPG.xml"
 $EPGStrongLocal = Join-Path $Repo "EPGStrong.xml"
-$EPGStrong = "\\ragnar\f\wwwroot\EPGStrong.xml"
+$WebRoot = "\\Ragnar\F\wwwroot"
 if (-not (Test-Path -LiteralPath $EPGSource)) {
     Write-Host "Can't find EPG source: $EPGSource" -ForegroundColor Red
     exit 1
@@ -130,15 +130,33 @@ catch {
     exit 1
 }
 
-try {
-    Copy-Item -LiteralPath $EPGSource -Destination $EPGStrong -Force -ErrorAction Stop
-}
-catch {
-    Write-Host "Couldn't copy EPG.xml to $EPGStrong`: $($_.Exception.Message)" -ForegroundColor Red
+if (-not (Test-Path -LiteralPath $WebRoot -PathType Container)) {
+    Write-Host "Can't publish generated files; webroot is unavailable: $WebRoot" -ForegroundColor Red
     exit 1
 }
 
-Write-Host "Copied EPG.xml to $EPGStrongLocal and $EPGStrong." -ForegroundColor Green
+# ------------------------------------------------------------ publish generated playlists and guides
+$GeneratedFiles = @(
+    Get-ChildItem -LiteralPath $Repo -File |
+        Where-Object { $_.Extension -ieq ".m3u" -or $_.Name -like "EPG*.xml" } |
+        Sort-Object Name
+)
+if ($GeneratedFiles.Count -eq 0) {
+    Write-Host "No generated playlists or EPG XML files found in $Repo." -ForegroundColor Red
+    exit 1
+}
+
+foreach ($GeneratedFile in $GeneratedFiles) {
+    try {
+        Copy-Item -LiteralPath $GeneratedFile.FullName -Destination (Join-Path $WebRoot $GeneratedFile.Name) -Force -ErrorAction Stop
+    }
+    catch {
+        Write-Host "Couldn't copy $($GeneratedFile.Name) to $WebRoot`: $($_.Exception.Message)" -ForegroundColor Red
+        exit 1
+    }
+}
+
+Write-Host "Published $($GeneratedFiles.Count) playlist and EPG XML files to $WebRoot." -ForegroundColor Green
 
 # ------------------------------------------------------------ push to GitHub
 Write-Host ""
