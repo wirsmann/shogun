@@ -409,8 +409,31 @@ NAME_PREFIXES = ["CA EN", "US", "CA", "UK"]
 NAME_PREFIX_RE = re.compile(r"^\s*(?:%s)\s*:\s*" % "|".join(map(re.escape, NAME_PREFIXES)), re.I)
 
 
+# Text removed from live channel names. Add entries here to customize cleanup.
+CHANNEL_NAME_REMOVALS = ("(CA)", "(HD)", "(R)")
+CHANNEL_NAME_REMOVE_RE = re.compile(r"\b(?:HD|4K)\b", re.I)
+
+# Case-insensitive spelling/name fixes applied to live channel names.
+CHANNEL_NAME_REPLACEMENTS = {
+    "ATLENTIC": "ATLANTIC",
+    "CITY CALGARY": "CITYTV CALGARY",
+}
+
+
 def tidy_name(name):
-    return NAME_PREFIX_RE.sub("", name).strip() or name
+    original = str(name or "")
+    result = NAME_PREFIX_RE.sub("", original, count=1).strip()
+    if not result:
+        return original.strip()
+    for old, new in CHANNEL_NAME_REPLACEMENTS.items():
+        result = re.sub(r"\b" + re.escape(old) + r"\b", new,
+                        result, flags=re.I)
+    for removed in CHANNEL_NAME_REMOVALS:
+        result = re.sub(re.escape(removed), "", result, flags=re.I)
+    result = CHANNEL_NAME_REMOVE_RE.sub("", result)
+    result = re.sub(r"\s{2,}", " ", result).strip()
+    result = re.sub(r"^[\s\-_|:]+|[\s\-_|:]+$", "", result).strip()
+    return result
 
 
 # Live channels whose NAME starts with a two-letter code ("FR: CANAL+ LIVE 1",
