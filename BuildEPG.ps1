@@ -78,7 +78,6 @@ if ($ReportOnly) {
 	for ($i = 1; $i -le $listsCount; $i++) {
 		$source = "\\ragnar\f\WebGrabFiles\list$($i)\guide.xml"
 		$dest = Join-Path $tempDirectory "temp$($i).xml"
-		Write-Host "Refreshing fragment $i/$listsCount (temp$($i).xml)..."
 		if (Test-Path -LiteralPath $source) {
 			Get-Content $source | Select-Object -SkipLast 1 | Set-Content $mytemp -Encoding UTF8
 			Get-Content $mytemp | Select-Object -Skip 2 | Set-Content $dest -Encoding UTF8
@@ -93,7 +92,6 @@ $fragmentFiles = @(Get-ChildItem -LiteralPath $tempDirectory -Filter "temp*.xml"
 	Sort-Object Name)
 $webGrabChannelIds = New-Object 'System.Collections.Generic.HashSet[string]' ([System.StringComparer]::Ordinal)
 $fragmentContents = New-Object 'System.Collections.Generic.List[object]'
-$fragmentIndex = 0
 
 Write-Host "Scanning $($fragmentFiles.Count) temp fragments for WebGrab channel IDs..."
 $channelPattern = '<channel\b(?<attributes>[^>]*)>(?<body>.*?)</channel\s*>'
@@ -101,11 +99,11 @@ $programmePattern = '<programme\b(?<attributes>[^>]*)>(?<body>.*?)</programme\s*
 $attributeValuePattern = '\b{0}\s*=\s*["''](?<value>[^"'']*)["'']'
 $singleline = [System.Text.RegularExpressions.RegexOptions]::Singleline
 foreach ($fragmentFile in $fragmentFiles) {
-	$fragmentIndex++
-	Write-Host "Scanning fragment $fragmentIndex/$($fragmentFiles.Count): $($fragmentFile.Name)..."
 	$fragmentText = [System.IO.File]::ReadAllText($fragmentFile.FullName)
 	if ([string]::IsNullOrWhiteSpace($fragmentText)) {
-		Write-Host "Skipping empty fragment: $($fragmentFile.Name)" -ForegroundColor Yellow
+		continue
+	}
+	if (-not [System.Text.RegularExpressions.Regex]::IsMatch($fragmentText, '<(?:channel|programme)\b')) {
 		continue
 	}
 
@@ -208,59 +206,104 @@ if ($ReportOnly) {
 }
 
 Write-Host "Loading EPGStrong.xml and preferring WebGrab for $($webGrabChannelIds.Count) channel IDs..."
-$localText = [System.IO.File]::ReadAllText($EPGSource)
-$strongChannelIds = New-Object 'System.Collections.Generic.HashSet[string]' ([System.StringComparer]::Ordinal)
-foreach ($match in [System.Text.RegularExpressions.Regex]::Matches(
-	$localText, '<channel\b[^>]*\bid="([^"]+)"'
-)) {
-	[void]$strongChannelIds.Add($match.Groups[1].Value)
+$localDocument = New-Object System.Xml.XmlDocument
+$localDocument.PreserveWhitespace = $true
+$localDocument.Load($EPGSource)
+$localRoot = $localDocument.DocumentElement
+
+$outputDocument = New-Object System.Xml.XmlDocument
+$xmlDeclaration = $outputDocument.CreateXmlDeclaration("1.0", "UTF-8", $null)
+$outputDocument.AppendChild($xmlDeclaration) | Out-Null
+$outputRoot = $outputDocument.CreateElement("tv")
+foreach ($attribute in $localRoot.Attributes) {
+	$outputRoot.SetAttribute($attribute.Name, $attribute.Value)
 }
-$overlappingIds = New-Object 'System.Collections.Generic.List[string]'
-foreach ($channelId in $strongChannelIds) {
-	if ($webGrabChannelIds.Contains($channelId)) { $overlappingIds.Add($channelId) }
+$outputDocument.AppendChild($outputRoot) | Out-Null
+
+$channelIds = New-Object 'System.Collections.Generic.HashSet[string]' ([System.StringComparer]::Ordinal)
+$programmeKeys = New-Object 'System.Collections.Generic.HashSet[string]' ([System.StringComparer]::Ordinal)
+
+function Add-EpgNode {
+	param(
+		[System.Xml.XmlElement]$Node,
+		[System.Xml.XmlElement]$TargetRoot,
+		[System.Xml.XmlDocument]$TargetDocument,
+		[System.Collections.Generic.HashSet[string]]$ChannelIds,
+		[System.Collections.Generic.HashSet[string]]$ProgrammeKeys
+	)
+
+	if ($Node.Name -eq "channel") {
+		$channelId = $Node.GetAttribute("id")
+		if ($channelId -and $ChannelIds.Add($channelId)) {
+			$TargetRoot.AppendChild($TargetDocument.ImportNode($Node, $true)) | Out-Null
+		}
+		return
+	}
+
+	if ($Node.Name -eq "programme") {
+		$channelId = $Node.GetAttribute("channel")
+		$start = $Node.GetAttribute("start")
+		$stop = $Node.GetAttribute("stop")
+		$titleNode = $Node.SelectSingleNode("title")
+		$title = if ($titleNode) { $titleNode.InnerText } else { "" }
+		$key = Get-DuplicateGroupKey @("programme", $channelId, $start, $stop, $title)
+
+		if ($ProgrammeKeys.Add($key)) {
+			$TargetRoot.AppendChild($TargetDocument.ImportNode($Node, $true)) | Out-Null
+		}
+	}
+}
+
+$webGrabChannelIds.Clear()
+Write-Host "Merging $($fragmentContents.Count) WebGrab fragments with XML DOM..."
+foreach ($fragment in $fragmentContents) {
+	$fragmentDocument = New-Object System.Xml.XmlDocument
+	$fragmentDocument.PreserveWhitespace = $true
+	try {
+		$fragmentDocument.LoadXml("<root>$($fragment.Text)</root>")
+	} catch {
+		Write-Warning "Skipping invalid EPG fragment: $($fragment.Name): $($_.Exception.Message)"
+		continue
+	}
+
+	foreach ($node in $fragmentDocument.DocumentElement.ChildNodes) {
+		if ($node -isnot [System.Xml.XmlElement]) { continue }
+		if ($node.Name -eq "channel") {
+			$channelId = $node.GetAttribute("id")
+			if ($channelId) { [void]$webGrabChannelIds.Add($channelId) }
+		}
+		Add-EpgNode -Node $node -TargetRoot $outputRoot -TargetDocument $outputDocument `
+			-ChannelIds $channelIds -ProgrammeKeys $programmeKeys
+	}
 }
 
 $removedStrongChannels = 0
 $removedStrongProgrammes = 0
-if ($overlappingIds.Count) {
-	$escapedIds = foreach ($channelId in $overlappingIds) {
-		[System.Text.RegularExpressions.Regex]::Escape($channelId)
+foreach ($node in $localRoot.ChildNodes) {
+	if ($node -isnot [System.Xml.XmlElement]) { continue }
+	if ($node.Name -eq "channel" -and $webGrabChannelIds.Contains($node.GetAttribute("id"))) {
+		$removedStrongChannels++
+		continue
 	}
-	$idAlternation = [string]::Join("|", $escapedIds)
-	$strongNodePattern = '(?s)(<channel\b(?=[^>]*\bid="(?:' + $idAlternation +
-		')")[^>]*>.*?</channel>)|(<programme\b(?=[^>]*\bchannel="(?:' + $idAlternation +
-		')")[^>]*>.*?</programme>)'
-	foreach ($match in [System.Text.RegularExpressions.Regex]::Matches($localText, $strongNodePattern)) {
-		if ($match.Groups[1].Success) { $removedStrongChannels++ }
-		if ($match.Groups[2].Success) { $removedStrongProgrammes++ }
+	if ($node.Name -eq "programme" -and $webGrabChannelIds.Contains($node.GetAttribute("channel"))) {
+		$removedStrongProgrammes++
+		continue
 	}
-	$localText = [System.Text.RegularExpressions.Regex]::Replace($localText, $strongNodePattern, "")
+	Add-EpgNode -Node $node -TargetRoot $outputRoot -TargetDocument $outputDocument `
+		-ChannelIds $channelIds -ProgrammeKeys $programmeKeys
 }
 Write-Host "Removed $removedStrongChannels Strong channel entries and $removedStrongProgrammes Strong programmes covered by WebGrab."
 
-$closingTag = "</tv>"
-$closingTagIndex = $localText.LastIndexOf($closingTag, [System.StringComparison]::OrdinalIgnoreCase)
-if ($closingTagIndex -lt 0 -or $localText.Substring($closingTagIndex + $closingTag.Length).Trim()) {
-	throw "EPGStrong.xml does not end with a valid </tv> root element."
-}
-$rootPrefix = $localText.Substring(0, $closingTagIndex)
+$settings = New-Object System.Xml.XmlWriterSettings
+$settings.Encoding = $encoding
+$settings.Indent = $false
+$settings.OmitXmlDeclaration = $false
 $tempOutput = Join-Path $outputDirectory ("EPG.xml." + [Guid]::NewGuid().ToString("N") + ".tmp")
-$fragmentIndex = 0
-$appendedFragments = 0
 
-Write-Host "Appending $($fragmentContents.Count) WebGrab fragments; duplicate entries within WebGrab are retained..."
 try {
-	$writer = New-Object System.IO.StreamWriter($tempOutput, $false, $encoding)
+	$writer = [System.Xml.XmlWriter]::Create($tempOutput, $settings)
 	try {
-		$writer.Write($rootPrefix)
-		foreach ($fragment in $fragmentContents) {
-			$fragmentIndex++
-			Write-Host "Appending fragment $fragmentIndex/$($fragmentContents.Count): $($fragment.Name)..."
-			$writer.Write($fragment.Text)
-			$appendedFragments++
-		}
-		$writer.WriteLine()
-		$writer.Write($closingTag)
+		$outputDocument.Save($writer)
 	}
 	finally {
 		$writer.Dispose()
@@ -273,4 +316,4 @@ catch {
 	throw
 }
 
-Write-Host "Combined EPG written to $EPG; appended $appendedFragments fragment files."
+Write-Host "Combined EPG written to $EPG; kept $($channelIds.Count) unique channels and $($programmeKeys.Count) unique programmes."
