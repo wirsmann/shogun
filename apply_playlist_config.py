@@ -164,11 +164,8 @@ def apply_changes(line, changes):
         content = metadata + "," + changes["name"]
     if "tvg_id" in changes:
         content = set_attribute(content, "tvg-id", changes["tvg_id"])
-    if "epg_source" in changes:
-        if changes["epg_source"] == "epgstrong":
-            content = remove_attribute(content, "epg-source")
-        else:
-            content = set_attribute(content, "epg-source", changes["epg_source"])
+    # The source records the Studio preview guide; players match against the combined XML via tvg-id.
+    content = remove_attribute(content, "epg-source")
     if "group_title" in changes:
         content = set_attribute(content, "group-title", changes["group_title"])
     return content + ending

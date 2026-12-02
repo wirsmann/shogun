@@ -40,14 +40,15 @@ class ApplyPlaylistConfigTests(unittest.TestCase):
     def test_updates_only_selected_duplicate_and_preserves_line_endings(self):
         header = (
             '#EXTINF:-1 tvg-id="channel.test" tvg-name="Test Channel" '
-            'group-title="Test Group",Test Channel\r\n'
+            'group-title="Test Group" epg-source="segment-old",Test Channel\r\n'
         )
         self.playlist.write_bytes(
             ("#EXTM3U\r\n" + header + "https://one.invalid/stream\r\n" +
              header + "https://two.invalid/stream\r\n").encode("utf-8")
         )
         self.write_config([
-            edit(identity(1), name="Edited Channel", tvg_id="guide.test", epg_source="segment-ab12")
+            edit(identity(1, epg_source="segment-old"), name="Edited Channel",
+                 tvg_id="guide.test", epg_source="segment-ab12")
         ])
 
         self.assertEqual(apply_config(self.playlist, self.config), (1, 0))
@@ -56,7 +57,7 @@ class ApplyPlaylistConfigTests(unittest.TestCase):
         self.assertIn('tvg-name="Test Channel"', lines[1])
         self.assertIn('tvg-name="Edited Channel"', lines[3])
         self.assertIn('tvg-id="guide.test"', lines[3])
-        self.assertIn('epg-source="segment-ab12"', lines[3])
+        self.assertNotIn("epg-source=", lines[3])
         self.assertIn("channel-studio-id=", lines[3])
         self.assertEqual(lines[2], "https://one.invalid/stream")
         self.assertEqual(lines[4], "https://two.invalid/stream")

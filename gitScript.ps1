@@ -138,7 +138,10 @@ if (-not (Test-Path -LiteralPath $WebRoot -PathType Container)) {
 # ------------------------------------------------------------ publish generated playlists and guides
 $GeneratedFiles = @(
     Get-ChildItem -LiteralPath $Repo -File |
-        Where-Object { $_.Extension -ieq ".m3u" -or $_.Name -like "EPG*.xml" } |
+        Where-Object {
+            ($_.Extension -ieq ".m3u" -or $_.Name -like "EPG*.xml") -and
+                $_.Name -ine "EPG.xml"
+        } |
         Sort-Object Name
 )
 if ($GeneratedFiles.Count -eq 0) {
@@ -157,6 +160,15 @@ foreach ($GeneratedFile in $GeneratedFiles) {
 }
 
 Write-Host "Published $($GeneratedFiles.Count) playlist and EPG XML files to $WebRoot." -ForegroundColor Green
+
+# EPG.xml is generated output; don't replace it with the local seed guide on publish.
+try {
+    & (Join-Path $Repo "BuildEPG.ps1")
+}
+catch {
+    Write-Host "Couldn't rebuild the combined EPG.xml: $($_.Exception.Message)" -ForegroundColor Red
+    exit 1
+}
 
 # ------------------------------------------------------------ push to GitHub
 Write-Host ""

@@ -9,7 +9,7 @@
     ? window.location.origin
     : "http://tv.shogun.ca";
   const PLAYLIST_URL = `${TV_BASE_URL}/strong.m3u`;
-  const EPGSTRONG_URL = `${TV_BASE_URL}/EPGStrong.xml`;
+  const EPG_URL = `${TV_BASE_URL}/EPG.xml`;
   const EDITS_URL = `${TV_BASE_URL}/edits.json`;
   const REMOTE_SEGMENTS = [
     ...Array.from({ length: 55 }, (_unused, index) => `temp${index + 1}.xml`),
@@ -41,8 +41,8 @@
     guideFiles: document.getElementById("guide-files"),
     exportConfig: document.getElementById("export-config"),
     exportPlaylist: document.getElementById("export-playlist"),
-    epgstrongUrl: document.getElementById("epgstrong-url"),
-    loadEpgstrong: document.getElementById("load-epgstrong"),
+    epgUrl: document.getElementById("epg-url"),
+    loadEpg: document.getElementById("load-epg"),
     remoteSegment: document.getElementById("remote-segment"),
     loadRemoteSegment: document.getElementById("load-remote-segment"),
     channelSearch: document.getElementById("channel-search"),
@@ -1045,10 +1045,7 @@
         if (channel.epgId) line = replaceAttribute(line, "tvg-id", channel.epgId);
         else line = removeAttribute(line, "tvg-id");
       }
-      if (channel.sourceId !== channel.originalSourceId) {
-        if (channel.sourceId === "epgstrong") line = removeAttribute(line, "epg-source");
-        else line = replaceAttribute(line, "epg-source", channel.sourceId);
-      }
+      line = removeAttribute(line, "epg-source");
       lines[channel.lineIndex] = line;
     });
     removals.sort((a, b) => b.lineIndex - a.lineIndex).forEach((channel) => {
@@ -1139,33 +1136,33 @@
     }
   }
 
-  async function loadEpgstrongUrl() {
-    const url = ui.epgstrongUrl.value.trim();
+  async function loadEpgUrl() {
+    const url = ui.epgUrl.value.trim();
     if (!url) {
-      setStatus("Enter the EPGStrong XML URL first.", true);
-      ui.epgstrongUrl.focus();
+      setStatus("Enter the combined EPG.xml URL first.", true);
+      ui.epgUrl.focus();
       return;
     }
     let parsedUrl;
     try {
       parsedUrl = new URL(url, window.location.href);
     } catch (error) {
-      setStatus(`Invalid EPGStrong URL: ${error.message}`, true);
+      setStatus(`Invalid EPG.xml URL: ${error.message}`, true);
       return;
     }
     if (!["http:", "https:"].includes(parsedUrl.protocol)) {
-      setStatus("EPGStrong URL must use HTTP or HTTPS.", true);
+      setStatus("EPG.xml URL must use HTTP or HTTPS.", true);
       return;
     }
-    setStatus("Loading EPGStrong guide…", false);
+    setStatus("Loading combined EPG.xml…", false);
     try {
       const response = await fetch(parsedUrl.href, { cache: "no-cache" });
       if (!response.ok) throw new Error(`HTTP ${response.status} ${response.statusText}`);
       const text = await response.text();
-      addGuide(text, "epgstrong", `EPGStrong · ${parsedUrl.host}`);
-      setStatus(`Loaded EPGStrong · ${state.sources.get("epgstrong").channels.size.toLocaleString()} EPG channels`, false);
+      addGuide(text, "epgstrong", `EPG.xml · ${parsedUrl.host}`);
+      setStatus(`Loaded EPG.xml · ${state.sources.get("epgstrong").channels.size.toLocaleString()} EPG channels`, false);
     } catch (error) {
-      setStatus(`Could not load EPGStrong: ${error.message}. Check the URL and host availability.`, true);
+      setStatus(`Could not load EPG.xml: ${error.message}. Check the URL and host availability.`, true);
     }
   }
 
@@ -1257,8 +1254,8 @@
         renderList();
         renderEditor();
       }
-      const guideResult = await tryLoadDefault(EPGSTRONG_URL, async (text) => {
-        addGuide(text, "epgstrong", "EPGStrong");
+      const guideResult = await tryLoadDefault(EPG_URL, async (text) => {
+        addGuide(text, "epgstrong", "EPG.xml · TiviMate guide");
       });
       const segmentResult = playlistResult.loaded
         ? await loadAllRemoteSegments()
@@ -1268,7 +1265,7 @@
       } else {
         const problems = [];
         if (!guideResult.loaded) {
-          problems.push(`could not load EPGStrong.xml: ${guideResult.error.message}`);
+          problems.push(`could not load EPG.xml: ${guideResult.error.message}`);
         }
         if (configError) problems.push(`could not load edits.json: ${configError.message}`);
         if (segmentResult.failures.length) {
@@ -1280,7 +1277,7 @@
           setStatus(`Playlist loaded; ${problems.join("; ")}.`, true);
         } else {
           setStatus(
-            `Loaded strong.m3u · ${state.channels.length.toLocaleString()} channels · EPGStrong and all ${segmentResult.loaded} segments`,
+            `Loaded strong.m3u · ${state.channels.length.toLocaleString()} channels · EPG.xml and all ${segmentResult.loaded} segments`,
             false
           );
         }
@@ -1298,11 +1295,11 @@
   });
   ui.exportPlaylist.addEventListener("click", exportPlaylist);
   ui.exportConfig.addEventListener("click", exportConfiguration);
-  ui.loadEpgstrong.addEventListener("click", loadEpgstrongUrl);
+  ui.loadEpg.addEventListener("click", loadEpgUrl);
   REMOTE_SEGMENTS.forEach((filename) => ui.remoteSegment.add(new Option(filename, filename)));
   ui.loadRemoteSegment.addEventListener("click", loadRemoteSegment);
-  ui.epgstrongUrl.addEventListener("keydown", (event) => {
-    if (event.key === "Enter") loadEpgstrongUrl();
+  ui.epgUrl.addEventListener("keydown", (event) => {
+    if (event.key === "Enter") loadEpgUrl();
   });
   ui.channelSearch.addEventListener("input", () => {
     state.query = ui.channelSearch.value;

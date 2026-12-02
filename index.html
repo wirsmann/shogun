@@ -47,23 +47,23 @@
         <span class="source-icon" aria-hidden="true">⌁</span>
         <div>
           <strong>EPG sources</strong>
-          <span id="source-summary">Loading EPGStrong and hosted guide segments</span>
+          <span id="source-summary">Loading EPG.xml and hosted guide segments</span>
         </div>
       </div>
       <details class="source-settings">
         <summary>Manage sources</summary>
         <div class="source-settings-content">
-          <label for="epgstrong-url">EPGStrong guide URL</label>
+          <label for="epg-url">Combined EPG.xml URL</label>
           <div class="url-row">
-            <input id="epgstrong-url" type="url" value="http://tv.shogun.ca/EPGStrong.xml" autocomplete="url">
-            <button id="load-epgstrong" class="button button-muted" type="button">Load URL</button>
+            <input id="epg-url" type="url" value="http://tv.shogun.ca/EPG.xml" autocomplete="url">
+            <button id="load-epg" class="button button-muted" type="button">Load EPG.xml</button>
           </div>
           <label for="remote-segment">Hosted EPG segment</label>
           <div class="url-row">
             <select id="remote-segment" aria-label="Hosted EPG segment"></select>
             <button id="load-remote-segment" class="button button-muted" type="button">Load segment</button>
           </div>
-          <p>All hosted segments load automatically; use this to reload one. Uploaded guide files stay in this browser and are not uploaded.</p>
+          <p>All hosted segments load automatically so you can see which temp file contains an ID. Assignments put that ID in <code>tvg-id</code> for matching against EPG.xml; the selected segment is only a Studio preview source and is not written as an <code>epg-source</code> playlist tag.</p>
         </div>
       </details>
     </section>
