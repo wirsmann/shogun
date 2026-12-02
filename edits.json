@@ -3780,7 +3780,6 @@
         "occurrence": 0
       },
       "set": {
-        "name": "HBO 2",
         "tvg_id": "HBO2.ca"
       }
     },
@@ -5257,6 +5256,172 @@
         "tvg_name": "Univision23 (WLTV) Miami (A) HS",
         "group_title": "USA MIAMI ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
         "title": "Univision23 (WLTV) Miami (A) HS",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {},
+      "remove": true
+    },
+    {
+      "id": "WyIiLCJNQVYgVFYiLCJDQU5BREEgR0VORVJBTCIsIk1BViBUViIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "MAV TV",
+        "group_title": "CANADA GENERAL",
+        "title": "MAV TV",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "mavtv.ca",
+        "epg_source": "segment-x053tp"
+      }
+    },
+    {
+      "id": "WyIiLCJNT1ZJRSBUSU1FIiwiQ0FOQURBIEdFTkVSQUwiLCJNT1ZJRSBUSU1FIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "MOVIE TIME",
+        "group_title": "CANADA GENERAL",
+        "title": "MOVIE TIME",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "MovieTime.ca"
+      }
+    },
+    {
+      "id": "WyJBQkNTcGFyay5jYSIsIkFCQyBTUEFSSyIsIkNBTkFEQSBDSU5FTUEiLCJBQkMgU1BBUksiLCIiLDBd",
+      "match": {
+        "tvg_id": "ABCSpark.ca",
+        "tvg_name": "ABC SPARK",
+        "group_title": "CANADA CINEMA",
+        "title": "ABC SPARK",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "abcspark.ca",
+        "epg_source": "segment-nkkh9f"
+      }
+    },
+    {
+      "id": "WyJkaXNjb3ZlcnlzY2llbmNlLmNhIiwiRElTQ09WRVJZIFNDSUVOQ0UiLCJDQU5BREEgRE9DVU1FTlRBUlkiLCJESVNDT1ZFUlkgU0NJRU5DRSIsIiIsMF0",
+      "match": {
+        "tvg_id": "discoveryscience.ca",
+        "tvg_name": "DISCOVERY SCIENCE",
+        "group_title": "CANADA DOCUMENTARY",
+        "title": "DISCOVERY SCIENCE",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "DiscoveryScience.ca"
+      }
+    },
+    {
+      "id": "WyIiLCJIMiIsIkNBTkFEQSBET0NVTUVOVEFSWSIsIkgyIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "H2",
+        "group_title": "CANADA DOCUMENTARY",
+        "title": "H2",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "history2.ca",
+        "epg_source": "segment-z1qz8w"
+      }
+    },
+    {
+      "id": "WyJuYXRnZW8uY2EiLCJOQVRJT05BTCBHRU9HUkFQSElDIiwiQ0FOQURBIERPQ1VNRU5UQVJZIiwiTkFUSU9OQUwgR0VPR1JBUEhJQyIsIiIsMF0",
+      "match": {
+        "tvg_id": "natgeo.ca",
+        "tvg_name": "NATIONAL GEOGRAPHIC",
+        "group_title": "CANADA DOCUMENTARY",
+        "title": "NATIONAL GEOGRAPHIC",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "NatGeo.ca"
+      }
+    },
+    {
+      "id": "WyJuYXRnZW93aWxkLmNhIiwiTkFUSU9OQUwgR0VPR1JBUEhJQyBXSUxEIiwiQ0FOQURBIERPQ1VNRU5UQVJZIiwiTkFUSU9OQUwgR0VPR1JBUEhJQyBXSUxEIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "natgeowild.ca",
+        "tvg_name": "NATIONAL GEOGRAPHIC WILD",
+        "group_title": "CANADA DOCUMENTARY",
+        "title": "NATIONAL GEOGRAPHIC WILD",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "NatGeoWild.ca"
+      }
+    },
+    {
+      "id": "WyIiLCJBVCZUOiBIU04g4bS_4bSs4bWCIiwiVVNBIEFUJlQg4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQVQmVDogSFNOIOG0v-G0rOG1giIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "AT&T: HSN ᴿᴬᵂ",
+        "group_title": "USA AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "AT&T: HSN ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {},
+      "remove": true
+    },
+    {
+      "id": "WyIiLCJQUklNRTogSFNOIOG0v-G0rOG1giIsIlVTQSBQUklNRSDhtL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJQUklNRTogSFNOIOG0v-G0rOG1giIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "PRIME: HSN ᴿᴬᵂ",
+        "group_title": "USA PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "PRIME: HSN ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {},
+      "remove": true
+    },
+    {
+      "id": "WyIiLCJUVjogSkVXRUxSWSBURUxFVklTSU9OIOG0v-G0rOG1giIsIlVTQSBUViDhtL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJUVjogSkVXRUxSWSBURUxFVklTSU9OIOG0v-G0rOG1giIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "TV: JEWELRY TELEVISION ᴿᴬᵂ",
+        "group_title": "USA TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "TV: JEWELRY TELEVISION ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {},
+      "remove": true
+    },
+    {
+      "id": "WyIiLCJKRVdFTFJZIHR2IiwiVVNBIEVOVEVSVEFJTk1FTlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkpFV0VMUlkgdHYiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "JEWELRY tv",
+        "group_title": "USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "JEWELRY tv",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {},
+      "remove": true
+    },
+    {
+      "id": "WyIiLCJSSzogSFNOIOG0v-G0rOG1giIsIlVTQSBST0tVIOG0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlJLOiBIU04g4bS_4bSs4bWCIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "RK: HSN ᴿᴬᵂ",
+        "group_title": "USA ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "RK: HSN ᴿᴬᵂ",
         "epg_source": "",
         "occurrence": 0
       },

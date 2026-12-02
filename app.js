@@ -11,10 +11,6 @@
   const PLAYLIST_URL = `${TV_BASE_URL}/strong.m3u`;
   const EPG_URL = `${TV_BASE_URL}/EPG.xml`;
   const EDITS_URL = `${TV_BASE_URL}/edits.json`;
-  const REMOTE_SEGMENTS = [
-    ...Array.from({ length: 55 }, (_unused, index) => `temp${index + 1}.xml`),
-    "temp900.xml"
-  ];
   const state = {
     channels: [],
     playlistLines: [],
@@ -43,8 +39,6 @@
     exportPlaylist: document.getElementById("export-playlist"),
     epgUrl: document.getElementById("epg-url"),
     loadEpg: document.getElementById("load-epg"),
-    remoteSegment: document.getElementById("remote-segment"),
-    loadRemoteSegment: document.getElementById("load-remote-segment"),
     channelSearch: document.getElementById("channel-search"),
     groupFilter: document.getElementById("group-filter"),
     unmatchedFilter: document.getElementById("unmatched-filter"),
@@ -337,6 +331,10 @@
     return state.channels.find((channel) => channel.key === state.selectedKey) || null;
   }
 
+  function getChannelSource(channel) {
+    return state.sources.get(channel.sourceId) || state.sources.get("epgstrong") || null;
+  }
+
   function sortedSources() {
     return Array.from(state.sources.values())
       .sort((a, b) => CHANNEL_COLLATOR.compare(a.name, b.name));
@@ -344,7 +342,7 @@
 
   function getProgram(channel, now) {
     if (!channel || !channel.epgId) return null;
-    const source = state.sources.get(channel.sourceId);
+    const source = getChannelSource(channel);
     if (!source) return null;
     const schedule = source.programmes.get(channel.epgId) || [];
     const current = schedule.find((item) => item.start <= now && now < item.stop);
@@ -354,7 +352,7 @@
   }
 
   function hasGuideMatch(channel) {
-    const source = state.sources.get(channel.sourceId);
+    const source = getChannelSource(channel);
     return Boolean(channel.epgId && source && source.channels.has(channel.epgId));
   }
 
@@ -517,7 +515,7 @@
       if (state.group && channel.group !== state.group) return false;
       if (state.unmatchedOnly && hasGuideMatch(channel)) return false;
       if (!query) return true;
-      const source = state.sources.get(channel.sourceId);
+      const source = getChannelSource(channel);
       const guideName = source && source.channels.get(channel.epgId);
       return `${channel.name} ${channel.epgId} ${channel.group} ${guideName || ""}`.toLocaleLowerCase().includes(query);
     }).sort((a, b) =>
@@ -716,7 +714,7 @@
 
     const matchField = document.createElement("div");
     matchField.className = "form-field";
-    const currentSource = state.sources.get(channel.sourceId);
+    const currentSource = getChannelSource(channel);
     const currentGuideName = currentSource && currentSource.channels.get(channel.epgId);
     const matchLabel = document.createElement("label");
     matchLabel.textContent = "Match to EPG channel";
@@ -948,7 +946,7 @@
       return;
     }
 
-    const source = state.sources.get(channel.sourceId);
+    const source = getChannelSource(channel);
     const guideName = source && source.channels.get(channel.epgId);
     if (!channel.epgId || !source || !guideName) {
       const placeholder = document.createElement("span");
@@ -1128,8 +1126,8 @@
     setStatus(`Reading guide ${file.name}…`, false);
     try {
       const text = await file.text();
-      const id = `segment-${hashText(file.name.toLocaleLowerCase())}`;
-      addGuide(text, id, `Segment · ${file.name}`);
+      const id = `file-${hashText(file.name.toLocaleLowerCase())}`;
+      addGuide(text, id, `Guide file · ${file.name}`);
       setStatus(`Loaded ${file.name} · ${state.sources.get(id).channels.size.toLocaleString()} EPG channels`, false);
     } catch (error) {
       setStatus(`Could not load ${file.name}: ${error.message}`, true);
@@ -1164,56 +1162,6 @@
     } catch (error) {
       setStatus(`Could not load EPG.xml: ${error.message}. Check the URL and host availability.`, true);
     }
-  }
-
-  async function loadRemoteSegment() {
-    const filename = ui.remoteSegment.value;
-    if (!REMOTE_SEGMENTS.includes(filename)) {
-      setStatus("Choose a hosted EPG segment first.", true);
-      return;
-    }
-    setStatus(`Loading ${filename}…`, false);
-    try {
-      const response = await fetch(`${TV_BASE_URL}/Temp/${filename}`, { cache: "no-cache" });
-      if (!response.ok) throw new Error(`HTTP ${response.status} ${response.statusText}`);
-      const id = `segment-${hashText(filename.toLocaleLowerCase())}`;
-      addGuide(await response.text(), id, `Segment · ${filename}`);
-      setStatus(`Loaded ${filename} · ${state.sources.get(id).channels.size.toLocaleString()} EPG channels`, false);
-    } catch (error) {
-      setStatus(`Could not load ${filename}: ${error.message}`, true);
-    }
-  }
-
-  async function loadAllRemoteSegments() {
-    const queue = REMOTE_SEGMENTS.slice();
-    const failures = [];
-    let loaded = 0;
-    setStatus(`Loading all ${REMOTE_SEGMENTS.length} hosted EPG segments…`, false);
-
-    const worker = async () => {
-      while (queue.length) {
-        const filename = queue.shift();
-        try {
-          const response = await fetch(`${TV_BASE_URL}/Temp/${filename}`, { cache: "no-cache" });
-          if (!response.ok) throw new Error(`HTTP ${response.status} ${response.statusText}`);
-          const id = `segment-${hashText(filename.toLocaleLowerCase())}`;
-          addGuide(await response.text(), id, `Segment · ${filename}`, false);
-          loaded += 1;
-          if (loaded % 8 === 0) setStatus(`Loaded ${loaded}/${REMOTE_SEGMENTS.length} EPG segments…`, false);
-        } catch (error) {
-          failures.push(`${filename}: ${error.message}`);
-        }
-      }
-    };
-
-    await Promise.all(Array.from({ length: 6 }, worker));
-    if (loaded) {
-      updateSourceUi();
-      renderList();
-      renderEditor();
-      updateStats();
-    }
-    return { loaded, failures };
   }
 
   async function tryLoadDefault(path, loader) {
@@ -1257,9 +1205,6 @@
       const guideResult = await tryLoadDefault(EPG_URL, async (text) => {
         addGuide(text, "epgstrong", "EPG.xml · TiviMate guide");
       });
-      const segmentResult = playlistResult.loaded
-        ? await loadAllRemoteSegments()
-        : { loaded: 0, failures: [] };
       if (!playlistResult.loaded) {
         setStatus(`Could not load ${PLAYLIST_URL}: ${playlistResult.error.message}. Open a playlist file to get started.`, true);
       } else {
@@ -1268,16 +1213,11 @@
           problems.push(`could not load EPG.xml: ${guideResult.error.message}`);
         }
         if (configError) problems.push(`could not load edits.json: ${configError.message}`);
-        if (segmentResult.failures.length) {
-          problems.push(
-            `loaded ${segmentResult.loaded}/${REMOTE_SEGMENTS.length} segments; failed: ${segmentResult.failures.join(", ")}`
-          );
-        }
         if (problems.length) {
           setStatus(`Playlist loaded; ${problems.join("; ")}.`, true);
         } else {
           setStatus(
-            `Loaded strong.m3u · ${state.channels.length.toLocaleString()} channels · EPG.xml and all ${segmentResult.loaded} segments`,
+            `Loaded strong.m3u · ${state.channels.length.toLocaleString()} channels · EPG.xml`,
             false
           );
         }
@@ -1296,8 +1236,6 @@
   ui.exportPlaylist.addEventListener("click", exportPlaylist);
   ui.exportConfig.addEventListener("click", exportConfiguration);
   ui.loadEpg.addEventListener("click", loadEpgUrl);
-  REMOTE_SEGMENTS.forEach((filename) => ui.remoteSegment.add(new Option(filename, filename)));
-  ui.loadRemoteSegment.addEventListener("click", loadRemoteSegment);
   ui.epgUrl.addEventListener("keydown", (event) => {
     if (event.key === "Enter") loadEpgUrl();
   });

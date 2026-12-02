@@ -21,7 +21,7 @@
     <div class="topbar-actions">
       <label class="button button-muted" for="playlist-file">Open playlist</label>
       <input id="playlist-file" type="file" accept=".m3u,.m3u8,text/plain" hidden>
-      <label class="button button-muted" for="guide-files">Add EPG segment</label>
+      <label class="button button-muted" for="guide-files">Add guide file</label>
       <input id="guide-files" type="file" accept=".xml,.xmltv,text/xml,application/xml" multiple hidden>
       <button id="export-config" class="button button-muted" type="button">Export config</button>
       <button id="export-playlist" class="button button-accent" type="button" hidden>Export M3U</button>
@@ -47,7 +47,7 @@
         <span class="source-icon" aria-hidden="true">⌁</span>
         <div>
           <strong>EPG sources</strong>
-          <span id="source-summary">Loading EPG.xml and hosted guide segments</span>
+          <span id="source-summary">Loading EPG.xml</span>
         </div>
       </div>
       <details class="source-settings">
@@ -58,12 +58,7 @@
             <input id="epg-url" type="url" value="http://tv.shogun.ca/EPG.xml" autocomplete="url">
             <button id="load-epg" class="button button-muted" type="button">Load EPG.xml</button>
           </div>
-          <label for="remote-segment">Hosted EPG segment</label>
-          <div class="url-row">
-            <select id="remote-segment" aria-label="Hosted EPG segment"></select>
-            <button id="load-remote-segment" class="button button-muted" type="button">Load segment</button>
-          </div>
-          <p>All hosted segments load automatically so you can see which temp file contains an ID. Assignments put that ID in <code>tvg-id</code> for matching against EPG.xml; the selected segment is only a Studio preview source and is not written as an <code>epg-source</code> playlist tag.</p>
+          <p>Channel Studio loads the combined EPG.xml by default. You can optionally add a guide XML file for comparison. Playlist assignments use <code>tvg-id</code> to match EPG channel IDs.</p>
         </div>
       </details>
     </section>
