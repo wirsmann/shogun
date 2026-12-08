@@ -70,6 +70,7 @@ def clean(s):
 
 
 def extinf(name, group, logo="", tvg_id=""):
+    group = normalize_group(group)
     return (f'#EXTINF:-1 tvg-id="{clean(tvg_id)}" tvg-name="{clean(name)}" '
             f'tvg-logo="{clean(logo)}" group-title="{clean(group)}",{clean(name)}')
 

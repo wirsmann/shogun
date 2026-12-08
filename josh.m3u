@@ -101,73 +101,79 @@ http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1537290.ts
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1537283.ts
 #EXTINF:-1 tvg-id="" tvg-name="PRIME: YTV ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="CANADA PRIME" channel-studio-id="WyIiLCJQUklNRTogWVRWIOG0v-G0rOG1giIsIkNBTkFEQSBQUklNRSDhtL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJQUklNRTogWVRWIOG0v-G0rOG1giIsIiIsMF0",PRIME: YTV ᴿᴬᵂ
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1537282.ts
-#EXTINF:-1 tvg-id="" tvg-name="TVA HULL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12024.png?69790" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJUVkEgSFVMTCIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVFZBIEhVTEwiLCIiLDBd",TVA HULL
+#EXTINF:-1 tvg-id="" tvg-name="TVA HULL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12024.png?69790" group-title="CANADA GENERAL",TVA HULL
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1044083.ts
-#EXTINF:-1 tvg-id="AandE.ca" tvg-name="A & E" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1877.jpg?61333" group-title="CANADA GENERAL 2" channel-studio-id="WyJBYW5kRS5jYSIsIkEgJiBFIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJBICYgRSIsIiIsMF0",A & E
+#EXTINF:-1 tvg-id="AandE.ca" tvg-name="A & E" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1877.jpg?61333" group-title="CANADA GENERAL",A & E
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498798.ts
-#EXTINF:-1 tvg-id="HPItv.ca" tvg-name="HPiTV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13969.png?18618" group-title="CANADA GENERAL 2" channel-studio-id="WyJIUEl0di5jYSIsIkhQaVRWIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJIUGlUViIsIiIsMF0",HPiTV
+#EXTINF:-1 tvg-id="HPItv.ca" tvg-name="HPiTV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13969.png?18618" group-title="CANADA GENERAL",HPiTV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498800.ts
-#EXTINF:-1 tvg-id="" tvg-name="AHC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11097.jpg?49878" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJBSEMiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkFIQyIsIiIsMF0",AHC
+#EXTINF:-1 tvg-id="AddikTV.ca" tvg-name="ADDIK TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1019.jpg?48726" group-title="CANADA GENERAL",ADDIK TV
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498797.ts
+#EXTINF:-1 tvg-id="" tvg-name="AHC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11097.jpg?49878" group-title="CANADA GENERAL",AHC
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498796.ts
 #EXTINF:-1 tvg-id="AMC.ca" tvg-name="AMC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6164.png?98728" group-title="CANADA Cinema",AMC
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498795.ts
-#EXTINF:-1 tvg-id="AnimalPlanet.ca" tvg-name="ANIMAL PLANET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6704.png?16128" group-title="CANADA GENERAL 2" channel-studio-id="WyJBbmltYWxQbGFuZXQuY2EiLCJBTklNQUwgUExBTkVUIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJBTklNQUwgUExBTkVUIiwiIiwwXQ",ANIMAL PLANET
+#EXTINF:-1 tvg-id="AnimalPlanet.ca" tvg-name="ANIMAL PLANET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6704.png?16128" group-title="CANADA GENERAL",ANIMAL PLANET
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498794.ts
-#EXTINF:-1 tvg-id="" tvg-name="BBC CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/364.png?64956" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJCQkMgQ0FOQURBIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJCQkMgQ0FOQURBIiwiIiwwXQ",BBC CANADA
+#EXTINF:-1 tvg-id="APTN.ca" tvg-name="APTN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/5992.jpg?68765" group-title="CANADA GENERAL",APTN
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498793.ts
+#EXTINF:-1 tvg-id="" tvg-name="BBC CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/364.png?64956" group-title="CANADA GENERAL",BBC CANADA
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498791.ts
-#EXTINF:-1 tvg-id="BBCWorld.ca" tvg-name="BBC WORLD NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/364.png?64956" group-title="CANADA GENERAL 2" channel-studio-id="WyJCQkNXb3JsZC5jYSIsIkJCQyBXT1JMRCBORVdTIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJCQkMgV09STEQgTkVXUyIsIiIsMF0",BBC WORLD NEWS
+#EXTINF:-1 tvg-id="BBCWorld.ca" tvg-name="BBC WORLD NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/364.png?64956" group-title="CANADA GENERAL",BBC WORLD NEWS
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498790.ts
-#EXTINF:-1 tvg-id="" tvg-name="Best Hits Radio 80's" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7684.jpg?21225" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJCZXN0IEhpdHMgUmFkaW8gODAncyIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQmVzdCBIaXRzIFJhZGlvIDgwJ3MiLCIiLDBd",Best Hits Radio 80's
+#EXTINF:-1 tvg-id="" tvg-name="Best Hits Radio 80's" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7684.jpg?21225" group-title="CANADA GENERAL",Best Hits Radio 80's
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498611.ts
-#EXTINF:-1 tvg-id="BET.ca" tvg-name="BET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8291.jpg?77138" group-title="CANADA GENERAL 2" channel-studio-id="WyJCRVQuY2EiLCJCRVQiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkJFVCIsIiIsMF0",BET
+#EXTINF:-1 tvg-id="BET.ca" tvg-name="BET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8291.jpg?77138" group-title="CANADA GENERAL",BET
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498788.ts
-#EXTINF:-1 tvg-id="BusinessNewsNetworkBloomberg.ca" tvg-name="BNN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3067.png?15549" group-title="CANADA GENERAL 2" channel-studio-id="WyJCdXNpbmVzc05ld3NOZXR3b3JrQmxvb21iZXJnLmNhIiwiQk5OIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJCTk4iLCIiLDBd",BNN
+#EXTINF:-1 tvg-id="BusinessNewsNetworkBloomberg.ca" tvg-name="BNN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3067.png?15549" group-title="CANADA GENERAL",BNN
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498787.ts
-#EXTINF:-1 tvg-id="Bravo.us" tvg-name="BRAVO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8297.jpg?27964" group-title="CANADA GENERAL 2" channel-studio-id="WyJCcmF2by51cyIsIkJSQVZPIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJCUkFWTyIsIiIsMF0",BRAVO
+#EXTINF:-1 tvg-id="Bravo.us" tvg-name="BRAVO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8297.jpg?27964" group-title="CANADA GENERAL",BRAVO
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498785.ts
-#EXTINF:-1 tvg-id="" tvg-name="CTV LETHBRIDGE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6489.png?68479" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJDVFYgTEVUSEJSSURHRSIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ1RWIExFVEhCUklER0UiLCIiLDBd",CTV LETHBRIDGE
+#EXTINF:-1 tvg-id="CanalD.ca" tvg-name="CANAL D" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6028.jpg?45230" group-title="CANADA GENERAL",CANAL D
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498784.ts
+#EXTINF:-1 tvg-id="" tvg-name="CTV LETHBRIDGE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6489.png?68479" group-title="CANADA GENERAL",CTV LETHBRIDGE
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498783.ts
-#EXTINF:-1 tvg-id="CartoonNetwork.ca" tvg-name="CARTOON NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/633.png?93519" group-title="CANADA GENERAL 2" channel-studio-id="WyJDYXJ0b29uTmV0d29yay5jYSIsIkNBUlRPT04gTkVUV09SSyIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ0FSVE9PTiBORVRXT1JLIiwiIiwwXQ",CARTOON NETWORK
+#EXTINF:-1 tvg-id="CartoonNetwork.ca" tvg-name="CARTOON NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/633.png?93519" group-title="CANADA GENERAL",CARTOON NETWORK
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498782.ts
-#EXTINF:-1 tvg-id="CBRT.ca" tvg-name="CBC CALGARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?19676" group-title="CANADA GENERAL 2" channel-studio-id="WyJDQlJULmNhIiwiQ0JDIENBTEdBUlkiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNCQyBDQUxHQVJZIiwiIiwwXQ",CBC CALGARY
+#EXTINF:-1 tvg-id="CBRT.ca" tvg-name="CBC CALGARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?19676" group-title="CANADA GENERAL",CBC CALGARY
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498636.ts
-#EXTINF:-1 tvg-id="globalnewsbc1.ca" tvg-name="GLOBAL NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96492" group-title="CANADA GENERAL 2" channel-studio-id="WyJnbG9iYWxuZXdzYmMxLmNhIiwiR0xPQkFMIE5FV1MiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkdMT0JBTCBORVdTIiwiIiwwXQ",GLOBAL NEWS
+#EXTINF:-1 tvg-id="globalnewsbc1.ca" tvg-name="GLOBAL NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96492" group-title="CANADA GENERAL",GLOBAL NEWS
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1754412.ts
-#EXTINF:-1 tvg-id="" tvg-name="ZEE TV CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10628.jpg?67753" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJaRUUgVFYgQ0FOQURBIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJaRUUgVFYgQ0FOQURBIiwiIiwwXQ",ZEE TV CANADA
+#EXTINF:-1 tvg-id="" tvg-name="ZEE TV CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10628.jpg?67753" group-title="CANADA GENERAL",ZEE TV CANADA
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498781.ts
-#EXTINF:-1 tvg-id="CBMT.ca" tvg-name="CBC MONTREAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL 2" channel-studio-id="WyJDQk1ULmNhIiwiQ0JDIE1PTlRSRUFMIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDQkMgTU9OVFJFQUwiLCIiLDBd",CBC MONTREAL
+#EXTINF:-1 tvg-id="CBMT.ca" tvg-name="CBC MONTREAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL",CBC MONTREAL
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498780.ts
-#EXTINF:-1 tvg-id="CBCNews.ca" tvg-name="CBC NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL 2" channel-studio-id="WyJDQkNOZXdzLmNhIiwiQ0JDIE5FV1MiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNCQyBORVdTIiwiIiwwXQ",CBC NEWS
+#EXTINF:-1 tvg-id="CBCNews.ca" tvg-name="CBC NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL",CBC NEWS
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498779.ts
-#EXTINF:-1 tvg-id="CBCOttawa.ca" tvg-name="CBC OTTAWA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL 2" channel-studio-id="WyJDQkNPdHRhd2EuY2EiLCJDQkMgT1RUQVdBIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDQkMgT1RUQVdBIiwiIiwwXQ",CBC OTTAWA
+#EXTINF:-1 tvg-id="CBCOttawa.ca" tvg-name="CBC OTTAWA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL",CBC OTTAWA
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498778.ts
-#EXTINF:-1 tvg-id="CBC.ca" tvg-name="CBC TORONTO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL 2" channel-studio-id="WyJDQkMuY2EiLCJDQkMgVE9ST05UTyIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ0JDIFRPUk9OVE8iLCIiLDBd",CBC TORONTO
+#EXTINF:-1 tvg-id="CBC.ca" tvg-name="CBC TORONTO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL",CBC TORONTO
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498777.ts
-#EXTINF:-1 tvg-id="CBUT.ca" tvg-name="CBC VANCOUVER" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL 2" channel-studio-id="WyJDQlVULmNhIiwiQ0JDIFZBTkNPVVZFUiIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ0JDIFZBTkNPVVZFUiIsIiIsMF0",CBC VANCOUVER
+#EXTINF:-1 tvg-id="CBUT.ca" tvg-name="CBC VANCOUVER" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL",CBC VANCOUVER
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498776.ts
-#EXTINF:-1 tvg-id="" tvg-name="CBS EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJDQlMgRUFTVCIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ0JTIEVBU1QiLCIiLDBd",CBS EAST
+#EXTINF:-1 tvg-id="" tvg-name="CBS EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL",CBS EAST
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498775.ts
-#EXTINF:-1 tvg-id="" tvg-name="CBS WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJDQlMgV0VTVCIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ0JTIFdFU1QiLCIiLDBd",CBS WEST
+#EXTINF:-1 tvg-id="" tvg-name="CBS WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL",CBS WEST
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498774.ts
-#EXTINF:-1 tvg-id="CHCH.ca" tvg-name="CHCH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1025.jpg?23916" group-title="CANADA GENERAL 2" channel-studio-id="WyJDSENILmNhIiwiQ0hDSCIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ0hDSCIsIiIsMF0",CHCH
+#EXTINF:-1 tvg-id="CHCH.ca" tvg-name="CHCH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1025.jpg?23916" group-title="CANADA GENERAL",CHCH
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498773.ts
-#EXTINF:-1 tvg-id="Cinepop.ca" tvg-name="CINEPOP" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3866.jpg?41386" group-title="CANADA GENERAL 2" channel-studio-id="WyJDaW5lcG9wLmNhIiwiQ0lORVBPUCIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ0lORVBPUCIsIiIsMF0",CINEPOP
+#EXTINF:-1 tvg-id="Cinepop.ca" tvg-name="CINEPOP" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3866.jpg?41386" group-title="CANADA GENERAL",CINEPOP
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498772.ts
-#EXTINF:-1 tvg-id="" tvg-name="CITY TV CALGARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3325.jpg?7928" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJDSVRZIFRWIENBTEdBUlkiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNJVFkgVFYgQ0FMR0FSWSIsIiIsMF0",CITY TV CALGARY
+#EXTINF:-1 tvg-id="" tvg-name="CITY TV CALGARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3325.jpg?7928" group-title="CANADA GENERAL",CITY TV CALGARY
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498635.ts
-#EXTINF:-1 tvg-id="" tvg-name="CITY TV MONTREAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3325.jpg?90393" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJDSVRZIFRWIE1PTlRSRUFMIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDSVRZIFRWIE1PTlRSRUFMIiwiIiwwXQ",CITY TV MONTREAL
+#EXTINF:-1 tvg-id="" tvg-name="CITY TV MONTREAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3325.jpg?90393" group-title="CANADA GENERAL",CITY TV MONTREAL
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498771.ts
-#EXTINF:-1 tvg-id="" tvg-name="CITY TV TORONTO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3325.jpg?90393" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJDSVRZIFRWIFRPUk9OVE8iLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNJVFkgVFYgVE9ST05UTyIsIiIsMF0",CITY TV TORONTO
+#EXTINF:-1 tvg-id="" tvg-name="CITY TV TORONTO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3325.jpg?90393" group-title="CANADA GENERAL",CITY TV TORONTO
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498770.ts
-#EXTINF:-1 tvg-id="" tvg-name="CJWV Oldies 96.7 FM" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12551.jpg?43179" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJDSldWIE9sZGllcyA5Ni43IEZNIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDSldWIE9sZGllcyA5Ni43IEZNIiwiIiwwXQ",CJWV Oldies 96.7 FM
+#EXTINF:-1 tvg-id="" tvg-name="CJWV Oldies 96.7 FM" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12551.jpg?43179" group-title="CANADA GENERAL",CJWV Oldies 96.7 FM
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498612.ts
-#EXTINF:-1 tvg-id="" tvg-name="CITY TV WINNIPEG" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3325.jpg?25098" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJDSVRZIFRWIFdJTk5JUEVHIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDSVRZIFRWIFdJTk5JUEVHIiwiIiwwXQ",CITY TV WINNIPEG
+#EXTINF:-1 tvg-id="" tvg-name="CITY TV WINNIPEG" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3325.jpg?25098" group-title="CANADA GENERAL",CITY TV WINNIPEG
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/704101.ts
-#EXTINF:-1 tvg-id="" tvg-name="CITY TV SASKATCHEWAN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3325.jpg?25098" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJDSVRZIFRWIFNBU0tBVENIRVdBTiIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ0lUWSBUViBTQVNLQVRDSEVXQU4iLCIiLDBd",CITY TV SASKATCHEWAN
+#EXTINF:-1 tvg-id="" tvg-name="CITY TV SASKATCHEWAN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3325.jpg?25098" group-title="CANADA GENERAL",CITY TV SASKATCHEWAN
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/704100.ts
-#EXTINF:-1 tvg-id="CityTVVancouver.ca" tvg-name="CITY TV VANCOUVER" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3325.jpg?90393" group-title="CANADA GENERAL 2" channel-studio-id="WyJDaXR5VFZWYW5jb3V2ZXIuY2EiLCJDSVRZIFRWIFZBTkNPVVZFUiIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ0lUWSBUViBWQU5DT1VWRVIiLCIiLDBd",CITY TV VANCOUVER
+#EXTINF:-1 tvg-id="CityTVVancouver.ca" tvg-name="CITY TV VANCOUVER" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3325.jpg?90393" group-title="CANADA GENERAL",CITY TV VANCOUVER
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498769.ts
-#EXTINF:-1 tvg-id="CMT.ca" tvg-name="CMT CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11185.jpg?93176" group-title="CANADA GENERAL 2" channel-studio-id="WyJDTVQuY2EiLCJDTVQgQ0FOQURBIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDTVQgQ0FOQURBIiwiIiwwXQ",CMT CANADA
+#EXTINF:-1 tvg-id="CMT.ca" tvg-name="CMT CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11185.jpg?93176" group-title="CANADA GENERAL",CMT CANADA
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498768.ts
 #EXTINF:-1 tvg-id="" tvg-name="CNBC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11398.png?78074" group-title="CANADA News",CNBC
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498813.ts
@@ -175,9 +181,9 @@ http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498813.ts
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498815.ts
 #EXTINF:-1 tvg-id="" tvg-name="CNN INTERNATIONAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14016.png?52952" group-title="CANADA News",CNN INTERNATIONAL
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498814.ts
-#EXTINF:-1 tvg-id="CookingChannel.ca" tvg-name="COOKING CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8272.jpg?43738" group-title="CANADA GENERAL 2" channel-studio-id="WyJDb29raW5nQ2hhbm5lbC5jYSIsIkNPT0tJTkcgQ0hBTk5FTCIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ09PS0lORyBDSEFOTkVMIiwiIiwwXQ",COOKING CHANNEL
+#EXTINF:-1 tvg-id="CookingChannel.ca" tvg-name="COOKING CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8272.jpg?43738" group-title="CANADA GENERAL",COOKING CHANNEL
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498767.ts
-#EXTINF:-1 tvg-id="cottagelife.ca" tvg-name="COTTAGE LIFE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13628.png?64315" group-title="CANADA GENERAL 2" channel-studio-id="WyJjb3R0YWdlbGlmZS5jYSIsIkNPVFRBR0UgTElGRSIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ09UVEFHRSBMSUZFIiwiIiwwXQ",COTTAGE LIFE
+#EXTINF:-1 tvg-id="cottagelife.ca" tvg-name="COTTAGE LIFE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13628.png?64315" group-title="CANADA GENERAL",COTTAGE LIFE
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498766.ts
 #EXTINF:-1 tvg-id="Cp24.ca" tvg-name="CP24" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13329.jpg?3299" group-title="CANADA News",CP24
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498816.ts
@@ -185,235 +191,283 @@ http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498816.ts
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498765.ts
 #EXTINF:-1 tvg-id="CPAC.ca" tvg-name="CPAC FRENCH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1014.png?23337" group-title="CANADA News",CPAC FRENCH
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498764.ts
-#EXTINF:-1 tvg-id="Crave1.ca" tvg-name="CRAVE 1 / TMN 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?12842" group-title="CANADA GENERAL 2" channel-studio-id="WyJDcmF2ZTEuY2EiLCJDUkFWRSAxIC8gVE1OIDEiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNSQVZFIDEgLyBUTU4gMSIsIiIsMF0",CRAVE 1 / TMN 1
+#EXTINF:-1 tvg-id="Crave1.ca" tvg-name="CRAVE 1 / TMN 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?12842" group-title="CANADA GENERAL",CRAVE 1 / TMN 1
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498634.ts
-#EXTINF:-1 tvg-id="Crave2.ca" tvg-name="CRAVE 2 / TMN 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?12842" group-title="CANADA GENERAL 2" channel-studio-id="WyJDcmF2ZTIuY2EiLCJDUkFWRSAyIC8gVE1OIDIiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNSQVZFIDIgLyBUTU4gMiIsIiIsMF0",CRAVE 2 / TMN 2
+#EXTINF:-1 tvg-id="Crave2.ca" tvg-name="CRAVE 2 / TMN 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?12842" group-title="CANADA GENERAL",CRAVE 2 / TMN 2
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498633.ts
-#EXTINF:-1 tvg-id="Crave3.ca" tvg-name="CRAVE 3 / TMN 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?12842" group-title="CANADA GENERAL 2" channel-studio-id="WyJDcmF2ZTMuY2EiLCJDUkFWRSAzIC8gVE1OIDMiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNSQVZFIDMgLyBUTU4gMyIsIiIsMF0",CRAVE 3 / TMN 3
+#EXTINF:-1 tvg-id="Crave3.ca" tvg-name="CRAVE 3 / TMN 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?12842" group-title="CANADA GENERAL",CRAVE 3 / TMN 3
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498632.ts
-#EXTINF:-1 tvg-id="Crave4.ca" tvg-name="CRAVE 4 / TMN 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?12842" group-title="CANADA GENERAL 2" channel-studio-id="WyJDcmF2ZTQuY2EiLCJDUkFWRSA0IC8gVE1OIDQiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNSQVZFIDQgLyBUTU4gNCIsIiIsMF0",CRAVE 4 / TMN 4
+#EXTINF:-1 tvg-id="Crave4.ca" tvg-name="CRAVE 4 / TMN 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?12842" group-title="CANADA GENERAL",CRAVE 4 / TMN 4
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498631.ts
-#EXTINF:-1 tvg-id="CTVDrama.ca" tvg-name="CTV Drama Channel" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8460.jpg?49894" group-title="CANADA GENERAL 2" channel-studio-id="WyJDVFZEcmFtYS5jYSIsIkNUViBEcmFtYSBDaGFubmVsIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDVFYgRHJhbWEgQ2hhbm5lbCIsIiIsMF0",CTV Drama Channel
+#EXTINF:-1 tvg-id="CTVDrama.ca" tvg-name="CTV Drama Channel" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8460.jpg?49894" group-title="CANADA GENERAL",CTV Drama Channel
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/611721.ts
-#EXTINF:-1 tvg-id="" tvg-name="CTV News Edmonton" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6449.png?56278" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJDVFYgTmV3cyBFZG1vbnRvbiIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ1RWIE5ld3MgRWRtb250b24iLCIiLDBd",CTV News Edmonton
+#EXTINF:-1 tvg-id="" tvg-name="CTV News Edmonton" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6449.png?56278" group-title="CANADA GENERAL",CTV News Edmonton
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/706429.ts
-#EXTINF:-1 tvg-id="CHRO.ca" tvg-name="CTV 2 OTTAWA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?31230" group-title="CANADA GENERAL 2" channel-studio-id="WyJDSFJPLmNhIiwiQ1RWIDIgT1RUQVdBIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDVFYgMiBPVFRBV0EiLCIiLDBd",CTV 2 OTTAWA
+#EXTINF:-1 tvg-id="CHRO.ca" tvg-name="CTV 2 OTTAWA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?31230" group-title="CANADA GENERAL",CTV 2 OTTAWA
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498756.ts
-#EXTINF:-1 tvg-id="CrimeInvestigation.ca" tvg-name="CRIME & INVESTIGATION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7953.jpg?23469" group-title="CANADA GENERAL 2" channel-studio-id="WyJDcmltZUludmVzdGlnYXRpb24uY2EiLCJDUklNRSAmIElOVkVTVElHQVRJT04iLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNSSU1FICYgSU5WRVNUSUdBVElPTiIsIiIsMF0",CRIME & INVESTIGATION
+#EXTINF:-1 tvg-id="CrimeInvestigation.ca" tvg-name="CRIME & INVESTIGATION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7953.jpg?23469" group-title="CANADA GENERAL",CRIME & INVESTIGATION
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498763.ts
-#EXTINF:-1 tvg-id="" tvg-name="CTV NEWS MONTREAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6453.png?86206" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJDVFYgTkVXUyBNT05UUkVBTCIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ1RWIE5FV1MgTU9OVFJFQUwiLCIiLDBd",CTV NEWS MONTREAL
+#EXTINF:-1 tvg-id="" tvg-name="CTV NEWS MONTREAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6453.png?86206" group-title="CANADA GENERAL",CTV NEWS MONTREAL
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498629.ts
-#EXTINF:-1 tvg-id="CTVNC.ca" tvg-name="CTV NEWS NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?61312" group-title="CANADA GENERAL 2" channel-studio-id="WyJDVFZOQy5jYSIsIkNUViBORVdTIE5FVFdPUksiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNUViBORVdTIE5FVFdPUksiLCIiLDBd",CTV NEWS NETWORK
+#EXTINF:-1 tvg-id="CTVNC.ca" tvg-name="CTV NEWS NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?61312" group-title="CANADA GENERAL",CTV NEWS NETWORK
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498760.ts
-#EXTINF:-1 tvg-id="CKCK.ca" tvg-name="CTV News Regina" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10739.png?1909" group-title="CANADA GENERAL 2" channel-studio-id="WyJDS0NLLmNhIiwiQ1RWIE5ld3MgUmVnaW5hIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDVFYgTmV3cyBSZWdpbmEiLCIiLDBd",CTV News Regina
+#EXTINF:-1 tvg-id="CKCK.ca" tvg-name="CTV News Regina" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10739.png?1909" group-title="CANADA GENERAL",CTV News Regina
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/813889.ts
-#EXTINF:-1 tvg-id="CFCF.ca" tvg-name="CTV MONTREAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10739.png?1909" group-title="CANADA GENERAL 2" channel-studio-id="WyJDRkNGLmNhIiwiQ1RWIE1PTlRSRUFMIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDVFYgTU9OVFJFQUwiLCIiLDBd",CTV MONTREAL
+#EXTINF:-1 tvg-id="CFCF.ca" tvg-name="CTV MONTREAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10739.png?1909" group-title="CANADA GENERAL",CTV MONTREAL
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1245815.ts
-#EXTINF:-1 tvg-id="ctvsudbury.ca" tvg-name="CTV Sudbury" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6382.jpg?7869" group-title="CANADA GENERAL 2" channel-studio-id="WyJjdHZzdWRidXJ5LmNhIiwiQ1RWIFN1ZGJ1cnkiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNUViBTdWRidXJ5IiwiIiwwXQ",CTV Sudbury
+#EXTINF:-1 tvg-id="ctvsudbury.ca" tvg-name="CTV Sudbury" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6382.jpg?7869" group-title="CANADA GENERAL",CTV Sudbury
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/771089.ts
-#EXTINF:-1 tvg-id="OneSoccer.ca" tvg-name="ONE SOCCER" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3326.png?26626" group-title="CANADA GENERAL 2" channel-studio-id="WyJPbmVTb2NjZXIuY2EiLCJPTkUgU09DQ0VSIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJPTkUgU09DQ0VSIiwiIiwwXQ",ONE SOCCER
+#EXTINF:-1 tvg-id="OneSoccer.ca" tvg-name="ONE SOCCER" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3326.png?26626" group-title="CANADA GENERAL",ONE SOCCER
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/751301.ts
-#EXTINF:-1 tvg-id="" tvg-name="CTV Timmins" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6460.jpg?51427" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJDVFYgVGltbWlucyIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ1RWIFRpbW1pbnMiLCIiLDBd",CTV Timmins
+#EXTINF:-1 tvg-id="" tvg-name="CTV Timmins" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6460.jpg?51427" group-title="CANADA GENERAL",CTV Timmins
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/771088.ts
-#EXTINF:-1 tvg-id="CTVOH.ca" tvg-name="CTV OTTAWA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?61312" group-title="CANADA GENERAL 2" channel-studio-id="WyJDVFZPSC5jYSIsIkNUViBPVFRBV0EiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNUViBPVFRBV0EiLCIiLDBd",CTV OTTAWA
+#EXTINF:-1 tvg-id="CTVOH.ca" tvg-name="CTV OTTAWA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?61312" group-title="CANADA GENERAL",CTV OTTAWA
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498759.ts
-#EXTINF:-1 tvg-id="CTVHT.ca" tvg-name="CTV TORONTO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?61312" group-title="CANADA GENERAL 2" channel-studio-id="WyJDVFZIVC5jYSIsIkNUViBUT1JPTlRPIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDVFYgVE9ST05UTyIsIiIsMF0",CTV TORONTO
+#EXTINF:-1 tvg-id="CTVHT.ca" tvg-name="CTV TORONTO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?61312" group-title="CANADA GENERAL",CTV TORONTO
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498758.ts
-#EXTINF:-1 tvg-id="CTVComedy.ca" tvg-name="CTV Comedy" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11011.jpg?98576" group-title="CANADA GENERAL 2" channel-studio-id="WyJDVFZDb21lZHkuY2EiLCJDVFYgQ29tZWR5IiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDVFYgQ29tZWR5IiwiIiwwXQ",CTV Comedy
+#EXTINF:-1 tvg-id="CTVComedy.ca" tvg-name="CTV Comedy" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11011.jpg?98576" group-title="CANADA GENERAL",CTV Comedy
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/744354.ts
-#EXTINF:-1 tvg-id="CFQC.ca" tvg-name="CTV SASKATOON SASKATCHEWAN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11075.png?299" group-title="CANADA GENERAL 2" channel-studio-id="WyJDRlFDLmNhIiwiQ1RWIFNBU0tBVE9PTiBTQVNLQVRDSEVXQU4iLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNUViBTQVNLQVRPT04gU0FTS0FUQ0hFV0FOIiwiIiwwXQ",CTV SASKATOON SASKATCHEWAN
+#EXTINF:-1 tvg-id="CFQC.ca" tvg-name="CTV SASKATOON SASKATCHEWAN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11075.png?299" group-title="CANADA GENERAL",CTV SASKATOON SASKATCHEWAN
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1196705.ts
-#EXTINF:-1 tvg-id="KSTW.us" tvg-name="CW 11" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13624.png?4186" group-title="CANADA GENERAL 2" channel-studio-id="WyJLU1RXLnVzIiwiQ1cgMTEiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNXIDExIiwiIiwwXQ",CW 11
+#EXTINF:-1 tvg-id="KSTW.us" tvg-name="CW 11" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13624.png?4186" group-title="CANADA GENERAL",CW 11
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498755.ts
-#EXTINF:-1 tvg-id="" tvg-name="GLOBAL CALGARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7816.png?76919" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJHTE9CQUwgQ0FMR0FSWSIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiR0xPQkFMIENBTEdBUlkiLCIiLDBd",GLOBAL CALGARY
+#EXTINF:-1 tvg-id="" tvg-name="GLOBAL CALGARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7816.png?76919" group-title="CANADA GENERAL",GLOBAL CALGARY
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1260958.ts
-#EXTINF:-1 tvg-id="globaltoronto.ca" tvg-name="GLOBAL TORONTO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA GENERAL 2" channel-studio-id="WyJnbG9iYWx0b3JvbnRvLmNhIiwiR0xPQkFMIFRPUk9OVE8iLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkdMT0JBTCBUT1JPTlRPIiwiIiwwXQ",GLOBAL TORONTO
+#EXTINF:-1 tvg-id="globaltoronto.ca" tvg-name="GLOBAL TORONTO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA GENERAL",GLOBAL TORONTO
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1709470.ts
-#EXTINF:-1 tvg-id="CITV.ca" tvg-name="GlLOBL EDMONTON" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7816.png?76919" group-title="CANADA GENERAL 2" channel-studio-id="WyJDSVRWLmNhIiwiR2xMT0JMIEVETU9OVE9OIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJHbExPQkwgRURNT05UT04iLCIiLDBd",GlLOBL EDMONTON
+#EXTINF:-1 tvg-id="CITV.ca" tvg-name="GlLOBL EDMONTON" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7816.png?76919" group-title="CANADA GENERAL",GlLOBL EDMONTON
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1260957.ts
-#EXTINF:-1 tvg-id="Daystar.us" tvg-name="DAYSTAR TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12077.jpg?47599" group-title="CANADA GENERAL 2" channel-studio-id="WyJEYXlzdGFyLnVzIiwiREFZU1RBUiBUViIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiREFZU1RBUiBUViIsIiIsMF0",DAYSTAR TV
+#EXTINF:-1 tvg-id="Daystar.us" tvg-name="DAYSTAR TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12077.jpg?47599" group-title="CANADA GENERAL",DAYSTAR TV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498754.ts
-#EXTINF:-1 tvg-id="DejaView.ca" tvg-name="DEJAVIEW" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8101.jpg?25236" group-title="CANADA GENERAL 2" channel-studio-id="WyJEZWphVmlldy5jYSIsIkRFSkFWSUVXIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJERUpBVklFVyIsIiIsMF0",DEJAVIEW
+#EXTINF:-1 tvg-id="DejaView.ca" tvg-name="DEJAVIEW" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8101.jpg?25236" group-title="CANADA GENERAL",DEJAVIEW
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498753.ts
-#EXTINF:-1 tvg-id="DiscoveryChannel.ca" tvg-name="DISCOVERY CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14077.png?26906" group-title="CANADA GENERAL 2" channel-studio-id="WyJEaXNjb3ZlcnlDaGFubmVsLmNhIiwiRElTQ09WRVJZIENBTkFEQSIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiRElTQ09WRVJZIENBTkFEQSIsIiIsMF0",DISCOVERY CANADA
+#EXTINF:-1 tvg-id="DiscoveryChannel.ca" tvg-name="DISCOVERY CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14077.png?26906" group-title="CANADA GENERAL",DISCOVERY CANADA
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498752.ts
-#EXTINF:-1 tvg-id="DiscoveryScience.ca" tvg-name="CTV NATURE CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?31025" group-title="CANADA GENERAL 2" channel-studio-id="WyJEaXNjb3ZlcnlTY2llbmNlLmNhIiwiQ1RWIE5BVFVSRSBDQU5BREEiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNUViBOQVRVUkUgQ0FOQURBIiwiIiwwXQ",CTV NATURE CANADA
+#EXTINF:-1 tvg-id="DiscoveryScience.ca" tvg-name="CTV NATURE CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?31025" group-title="CANADA GENERAL",CTV NATURE CANADA
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498751.ts
-#EXTINF:-1 tvg-id="DisneyChannel.ca" tvg-name="DISNEY CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/634.jpg?92922" group-title="CANADA GENERAL 2" channel-studio-id="WyJEaXNuZXlDaGFubmVsLmNhIiwiRElTTkVZIENIQU5ORUwiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkRJU05FWSBDSEFOTkVMIiwiIiwwXQ",DISNEY CHANNEL
+#EXTINF:-1 tvg-id="DisneyChannel.ca" tvg-name="DISNEY CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/634.jpg?92922" group-title="CANADA GENERAL",DISNEY CHANNEL
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498750.ts
-#EXTINF:-1 tvg-id="DisneyJunior.ca" tvg-name="DISNEY JUNIOR" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/748.png?90527" group-title="CANADA GENERAL 2" channel-studio-id="WyJEaXNuZXlKdW5pb3IuY2EiLCJESVNORVkgSlVOSU9SIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJESVNORVkgSlVOSU9SIiwiIiwwXQ",DISNEY JUNIOR
+#EXTINF:-1 tvg-id="DisneyJunior.ca" tvg-name="DISNEY JUNIOR" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/748.png?90527" group-title="CANADA GENERAL",DISNEY JUNIOR
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498748.ts
-#EXTINF:-1 tvg-id="DisneyJunior.ca" tvg-name="DISNEY JUNIOR FRANCE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/748.png?90527" group-title="CANADA GENERAL 2" channel-studio-id="WyJEaXNuZXlKdW5pb3IuY2EiLCJESVNORVkgSlVOSU9SIEZSQU5DRSIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiRElTTkVZIEpVTklPUiBGUkFOQ0UiLCIiLDBd",DISNEY JUNIOR FRANCE
+#EXTINF:-1 tvg-id="DisneyJunior.ca" tvg-name="DISNEY JUNIOR FRANCE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/748.png?90527" group-title="CANADA GENERAL",DISNEY JUNIOR FRANCE
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498749.ts
-#EXTINF:-1 tvg-id="" tvg-name="DIY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13320.jpg?85662" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJESVkiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkRJWSIsIiIsMF0",DIY
+#EXTINF:-1 tvg-id="" tvg-name="DIY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13320.jpg?85662" group-title="CANADA GENERAL",DIY
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498747.ts
-#EXTINF:-1 tvg-id="DocumentaryChannel.ca" tvg-name="DOCUMENTARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12440.png?38880" group-title="CANADA GENERAL 2" channel-studio-id="WyJEb2N1bWVudGFyeUNoYW5uZWwuY2EiLCJET0NVTUVOVEFSWSIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiRE9DVU1FTlRBUlkiLCIiLDBd",DOCUMENTARY
+#EXTINF:-1 tvg-id="DocumentaryChannel.ca" tvg-name="DOCUMENTARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12440.png?38880" group-title="CANADA GENERAL",DOCUMENTARY
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498746.ts
-#EXTINF:-1 tvg-id="Dtour.ca" tvg-name="DTOUR" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1948.jpg?94580" group-title="CANADA GENERAL 2" channel-studio-id="WyJEdG91ci5jYSIsIkRUT1VSIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJEVE9VUiIsIiIsMF0",DTOUR
+#EXTINF:-1 tvg-id="Dtour.ca" tvg-name="DTOUR" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1948.jpg?94580" group-title="CANADA GENERAL",DTOUR
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498745.ts
-#EXTINF:-1 tvg-id="EEntertainment.ca" tvg-name="E! ENTERTAINMENT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6000.jpg?68928" group-title="CANADA GENERAL 2" channel-studio-id="WyJFRW50ZXJ0YWlubWVudC5jYSIsIkUhIEVOVEVSVEFJTk1FTlQiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkUhIEVOVEVSVEFJTk1FTlQiLCIiLDBd",E! ENTERTAINMENT
+#EXTINF:-1 tvg-id="EEntertainment.ca" tvg-name="E! ENTERTAINMENT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6000.jpg?68928" group-title="CANADA GENERAL",E! ENTERTAINMENT
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498744.ts
-#EXTINF:-1 tvg-id="" tvg-name="FAMILY CHRGD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3298.jpg?16323" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJGQU1JTFkgQ0hSR0QiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkZBTUlMWSBDSFJHRCIsIiIsMF0",FAMILY CHRGD
+#EXTINF:-1 tvg-id="CanalEvasion.ca" tvg-name="EVASION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8475.jpg?20267" group-title="CANADA GENERAL",EVASION
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498743.ts
+#EXTINF:-1 tvg-id="" tvg-name="FAMILY CHRGD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3298.jpg?16323" group-title="CANADA GENERAL",FAMILY CHRGD
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498742.ts
-#EXTINF:-1 tvg-id="" tvg-name="FAMILY EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3298.jpg?16323" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJGQU1JTFkgRUFTVCIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiRkFNSUxZIEVBU1QiLCIiLDBd",FAMILY EAST
+#EXTINF:-1 tvg-id="" tvg-name="FAMILY EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3298.jpg?16323" group-title="CANADA GENERAL",FAMILY EAST
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498741.ts
-#EXTINF:-1 tvg-id="FamilyJr.ca" tvg-name="FAMILY JR" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3298.jpg?16323" group-title="CANADA GENERAL 2" channel-studio-id="WyJGYW1pbHlKci5jYSIsIkZBTUlMWSBKUiIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiRkFNSUxZIEpSIiwiIiwwXQ",FAMILY JR
+#EXTINF:-1 tvg-id="FamilyJr.ca" tvg-name="FAMILY JR" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3298.jpg?16323" group-title="CANADA GENERAL",FAMILY JR
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498740.ts
-#EXTINF:-1 tvg-id="" tvg-name="FAMILY WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3298.jpg?16323" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJGQU1JTFkgV0VTVCIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiRkFNSUxZIFdFU1QiLCIiLDBd",FAMILY WEST
+#EXTINF:-1 tvg-id="" tvg-name="FAMILY WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3298.jpg?16323" group-title="CANADA GENERAL",FAMILY WEST
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498739.ts
-#EXTINF:-1 tvg-id="FightNetwork.ca" tvg-name="FIGHT NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3942.png?19306" group-title="CANADA GENERAL 2" channel-studio-id="WyJGaWdodE5ldHdvcmsuY2EiLCJGSUdIVCBORVRXT1JLIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJGSUdIVCBORVRXT1JLIiwiIiwwXQ",FIGHT NETWORK
+#EXTINF:-1 tvg-id="FightNetwork.ca" tvg-name="FIGHT NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3942.png?19306" group-title="CANADA GENERAL",FIGHT NETWORK
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498738.ts
-#EXTINF:-1 tvg-id="FoodNetwork.ca" tvg-name="FOOD NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3936.jpg?91255" group-title="CANADA GENERAL 2" channel-studio-id="WyJGb29kTmV0d29yay5jYSIsIkZPT0QgTkVUV09SSyIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiRk9PRCBORVRXT1JLIiwiIiwwXQ",FOOD NETWORK
+#EXTINF:-1 tvg-id="FoodNetwork.ca" tvg-name="FOOD NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3936.jpg?91255" group-title="CANADA GENERAL",FOOD NETWORK
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498737.ts
-#EXTINF:-1 tvg-id="" tvg-name="FOX EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13625.png?93035" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJGT1ggRUFTVCIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiRk9YIEVBU1QiLCIiLDBd",FOX EAST
+#EXTINF:-1 tvg-id="" tvg-name="FOX EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13625.png?93035" group-title="CANADA GENERAL",FOX EAST
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498736.ts
-#EXTINF:-1 tvg-id="" tvg-name="FOX NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13625.png?93035" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJGT1ggTkVXUyIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiRk9YIE5FV1MiLCIiLDBd",FOX NEWS
+#EXTINF:-1 tvg-id="" tvg-name="FOX NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13625.png?93035" group-title="CANADA GENERAL",FOX NEWS
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498735.ts
-#EXTINF:-1 tvg-id="" tvg-name="INVESTIGATION DISCOVERY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/738.png?8921" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJJTlZFU1RJR0FUSU9OIERJU0NPVkVSWSIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiSU5WRVNUSUdBVElPTiBESVNDT1ZFUlkiLCIiLDBd",INVESTIGATION DISCOVERY
+#EXTINF:-1 tvg-id="" tvg-name="INVESTIGATION DISCOVERY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/738.png?8921" group-title="CANADA GENERAL",INVESTIGATION DISCOVERY
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498734.ts
-#EXTINF:-1 tvg-id="ctvscifichannel.ca" tvg-name="CTV SCIFI" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8413.jpg?53051" group-title="CANADA GENERAL 2" channel-studio-id="WyJjdHZzY2lmaWNoYW5uZWwuY2EiLCJDVFYgU0NJRkkiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNUViBTQ0lGSSIsIiIsMF0",CTV SCIFI
+#EXTINF:-1 tvg-id="FrissonsTV.ca" tvg-name="FRISSON" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8313.jpg?46514" group-title="CANADA GENERAL",FRISSON
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498628.ts
+#EXTINF:-1 tvg-id="ctvscifichannel.ca" tvg-name="CTV SCIFI" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8413.jpg?53051" group-title="CANADA GENERAL",CTV SCIFI
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498733.ts
-#EXTINF:-1 tvg-id="GameTV.ca" tvg-name="GAMETV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1962.jpg?3191" group-title="CANADA GENERAL 2" channel-studio-id="WyJHYW1lVFYuY2EiLCJHQU1FVFYiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkdBTUVUViIsIiIsMF0",GAMETV
+#EXTINF:-1 tvg-id="GameTV.ca" tvg-name="GAMETV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1962.jpg?3191" group-title="CANADA GENERAL",GAMETV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498731.ts
-#EXTINF:-1 tvg-id="GINXeSportsTVCanada.ca" tvg-name="GINX ESPORTS TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/726.png?90641" group-title="CANADA GENERAL 2" channel-studio-id="WyJHSU5YZVNwb3J0c1RWQ2FuYWRhLmNhIiwiR0lOWCBFU1BPUlRTIFRWIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJHSU5YIEVTUE9SVFMgVFYiLCIiLDBd",GINX ESPORTS TV
+#EXTINF:-1 tvg-id="GINXeSportsTVCanada.ca" tvg-name="GINX ESPORTS TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/726.png?90641" group-title="CANADA GENERAL",GINX ESPORTS TV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498730.ts
-#EXTINF:-1 tvg-id="GlobalBC.ca" tvg-name="GLOBAL BC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?93026" group-title="CANADA GENERAL 2" channel-studio-id="WyJHbG9iYWxCQy5jYSIsIkdMT0JBTCBCQyIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiR0xPQkFMIEJDIiwiIiwwXQ",GLOBAL BC
+#EXTINF:-1 tvg-id="GlobalBC.ca" tvg-name="GLOBAL BC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?93026" group-title="CANADA GENERAL",GLOBAL BC
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498729.ts
-#EXTINF:-1 tvg-id="CIII.ca" tvg-name="GLOBAL TORONTO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?93026" group-title="CANADA GENERAL 2" channel-studio-id="WyJDSUlJLmNhIiwiR0xPQkFMIFRPUk9OVE8iLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkdMT0JBTCBUT1JPTlRPIiwiIiwwXQ",GLOBAL TORONTO
+#EXTINF:-1 tvg-id="CIII.ca" tvg-name="GLOBAL TORONTO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?93026" group-title="CANADA GENERAL",GLOBAL TORONTO
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498728.ts
-#EXTINF:-1 tvg-id="" tvg-name="GLOBAL VANCOUVER" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11188.png?16436" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJHTE9CQUwgVkFOQ09VVkVSIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJHTE9CQUwgVkFOQ09VVkVSIiwiIiwwXQ",GLOBAL VANCOUVER
+#EXTINF:-1 tvg-id="" tvg-name="GLOBAL VANCOUVER" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11188.png?16436" group-title="CANADA GENERAL",GLOBAL VANCOUVER
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498726.ts
-#EXTINF:-1 tvg-id="" tvg-name="GOLF" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14410.jpg?20635" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJHT0xGIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJHT0xGIiwiIiwwXQ",GOLF
+#EXTINF:-1 tvg-id="" tvg-name="GOLF" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14410.jpg?20635" group-title="CANADA GENERAL",GOLF
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498727.ts
-#EXTINF:-1 tvg-id="" tvg-name="GSN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8231.png?69946" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJHU04iLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkdTTiIsIiIsMF0",GSN
+#EXTINF:-1 tvg-id="" tvg-name="GSN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8231.png?69946" group-title="CANADA GENERAL",GSN
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498725.ts
-#EXTINF:-1 tvg-id="" tvg-name="GUSTO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2307.png?86847" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJHVVNUTyIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiR1VTVE8iLCIiLDBd",GUSTO
+#EXTINF:-1 tvg-id="" tvg-name="GUSTO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2307.png?86847" group-title="CANADA GENERAL",GUSTO
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498724.ts
-#EXTINF:-1 tvg-id="" tvg-name="H2 CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9715.jpg?59526" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJIMiBDQU5BREEiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkgyIENBTkFEQSIsIiIsMF0",H2 CANADA
+#EXTINF:-1 tvg-id="" tvg-name="H2 CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9715.jpg?59526" group-title="CANADA GENERAL",H2 CANADA
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498723.ts
-#EXTINF:-1 tvg-id="HBO.ca" tvg-name="HBO 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1916.jpg?86674" group-title="CANADA GENERAL 2" channel-studio-id="WyJIQk8uY2EiLCJIQk8gMSIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiSEJPIDEiLCIiLDBd",HBO 1
+#EXTINF:-1 tvg-id="HBO.ca" tvg-name="HBO 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1916.jpg?86674" group-title="CANADA GENERAL",HBO 1
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498722.ts
-#EXTINF:-1 tvg-id="HBO2.ca" tvg-name="HBO 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3267.jpg?81566" group-title="CANADA GENERAL 2" channel-studio-id="WyJIQk8yLmNhIiwiSEJPIDIiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkhCTyAyIiwiIiwwXQ",HBO 2
+#EXTINF:-1 tvg-id="HBO2.ca" tvg-name="HBO 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3267.jpg?81566" group-title="CANADA GENERAL",HBO 2
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498721.ts
-#EXTINF:-1 tvg-id="HGTV.ca" tvg-name="HGTV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13003.jpg?28759" group-title="CANADA GENERAL 2" channel-studio-id="WyJIR1RWLmNhIiwiSEdUViIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiSEdUViIsIiIsMF0",HGTV
+#EXTINF:-1 tvg-id="HGTV.ca" tvg-name="HGTV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13003.jpg?28759" group-title="CANADA GENERAL",HGTV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498720.ts
-#EXTINF:-1 tvg-id="HistoryChannel.ca" tvg-name="HISTORIA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/621.jpg?91230" group-title="CANADA GENERAL 2" channel-studio-id="WyJIaXN0b3J5Q2hhbm5lbC5jYSIsIkhJU1RPUklBIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJISVNUT1JJQSIsIiIsMF0",HISTORIA
+#EXTINF:-1 tvg-id="HistoryChannel.ca" tvg-name="HISTORIA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/621.jpg?91230" group-title="CANADA GENERAL",HISTORIA
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498719.ts
-#EXTINF:-1 tvg-id="HistoryChannel.ca" tvg-name="HISTORY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/621.jpg?91230" group-title="CANADA GENERAL 2" channel-studio-id="WyJIaXN0b3J5Q2hhbm5lbC5jYSIsIkhJU1RPUlkiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkhJU1RPUlkiLCIiLDBd",HISTORY
+#EXTINF:-1 tvg-id="HistoryChannel.ca" tvg-name="HISTORY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/621.jpg?91230" group-title="CANADA GENERAL",HISTORY
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498718.ts
-#EXTINF:-1 tvg-id="HLN.ca" tvg-name="HLN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7862.jpg?96426" group-title="CANADA GENERAL 2" channel-studio-id="WyJITE4uY2EiLCJITE4iLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkhMTiIsIiIsMF0",HLN
+#EXTINF:-1 tvg-id="HLN.ca" tvg-name="HLN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7862.jpg?96426" group-title="CANADA GENERAL",HLN
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498717.ts
-#EXTINF:-1 tvg-id="" tvg-name="IFC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8212.png?39066" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJJRkMiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIklGQyIsIiIsMF0",IFC
+#EXTINF:-1 tvg-id="ICITeleMontreal.ca" tvg-name="ICI MONTREAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11448.jpg?37310" group-title="CANADA GENERAL",ICI MONTREAL
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498715.ts
+#EXTINF:-1 tvg-id="" tvg-name="ICI VANCOUVER" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11448.jpg?37310" group-title="CANADA GENERAL",ICI VANCOUVER
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498716.ts
+#EXTINF:-1 tvg-id="" tvg-name="IFC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8212.png?39066" group-title="CANADA GENERAL",IFC
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498713.ts
-#EXTINF:-1 tvg-id="" tvg-name="KNOWLEDGE KIDS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/351.png?68319" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJLTk9XTEVER0UgS0lEUyIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiS05PV0xFREdFIEtJRFMiLCIiLDBd",KNOWLEDGE KIDS
+#EXTINF:-1 tvg-id="" tvg-name="KNOWLEDGE KIDS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/351.png?68319" group-title="CANADA GENERAL",KNOWLEDGE KIDS
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498712.ts
-#EXTINF:-1 tvg-id="" tvg-name="VTM" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12748.jpg?66411" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJWVE0iLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlZUTSIsIiIsMF0",VTM
+#EXTINF:-1 tvg-id="" tvg-name="VTM" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12748.jpg?66411" group-title="CANADA GENERAL",VTM
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498711.ts
+#EXTINF:-1 tvg-id="LeCanalNouvelles.ca" tvg-name="LCN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1867.jpg?10030" group-title="CANADA GENERAL",LCN
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498710.ts
 #EXTINF:-1 tvg-id="LifetimeTV.ca" tvg-name="LIFETIME" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8213.jpg?61430" group-title="CANADA Documentary",LIFETIME
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498709.ts
-#EXTINF:-1 tvg-id="Makeful.ca" tvg-name="MAKEFUL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/905.jpg?32011" group-title="CANADA GENERAL 2" channel-studio-id="WyJNYWtlZnVsLmNhIiwiTUFLRUZVTCIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiTUFLRUZVTCIsIiIsMF0",MAKEFUL
+#EXTINF:-1 tvg-id="Makeful.ca" tvg-name="MAKEFUL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/905.jpg?32011" group-title="CANADA GENERAL",MAKEFUL
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498708.ts
-#EXTINF:-1 tvg-id="" tvg-name="MAX" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10173.png?97054" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJNQVgiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIk1BWCIsIiIsMF0",MAX
+#EXTINF:-1 tvg-id="" tvg-name="MAX" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10173.png?97054" group-title="CANADA GENERAL",MAX
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498707.ts
-#EXTINF:-1 tvg-id="MovieTime.ca" tvg-name="MOVIETIME" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10636.jpg?10954" group-title="CANADA GENERAL 2" channel-studio-id="WyJNb3ZpZVRpbWUuY2EiLCJNT1ZJRVRJTUUiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIk1PVklFVElNRSIsIiIsMF0",MOVIETIME
+#EXTINF:-1 tvg-id="" tvg-name="MIRACLE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/4761.png?54778" group-title="CANADA GENERAL",MIRACLE
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498706.ts
+#EXTINF:-1 tvg-id="MovieTime.ca" tvg-name="MOVIETIME" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10636.jpg?10954" group-title="CANADA GENERAL",MOVIETIME
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498704.ts
-#EXTINF:-1 tvg-id="MTV.ca" tvg-name="MTV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6534.jpg?53552" group-title="CANADA GENERAL 2" channel-studio-id="WyJNVFYuY2EiLCJNVFYiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIk1UViIsIiIsMF0",MTV
+#EXTINF:-1 tvg-id="MTV.ca" tvg-name="MTV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6534.jpg?53552" group-title="CANADA GENERAL",MTV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498703.ts
-#EXTINF:-1 tvg-id="MTV2.ca" tvg-name="MTV 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6534.jpg?53552" group-title="CANADA GENERAL 2" channel-studio-id="WyJNVFYyLmNhIiwiTVRWIDIiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIk1UViAyIiwiIiwwXQ",MTV 2
+#EXTINF:-1 tvg-id="MTV2.ca" tvg-name="MTV 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6534.jpg?53552" group-title="CANADA GENERAL",MTV 2
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498702.ts
-#EXTINF:-1 tvg-id="MuchMusic.ca" tvg-name="MUCH MUSIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3912.png?10133" group-title="CANADA GENERAL 2" channel-studio-id="WyJNdWNoTXVzaWMuY2EiLCJNVUNIIE1VU0lDIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJNVUNIIE1VU0lDIiwiIiwwXQ",MUCH MUSIC
+#EXTINF:-1 tvg-id="MuchMusic.ca" tvg-name="MUCH MUSIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3912.png?10133" group-title="CANADA GENERAL",MUCH MUSIC
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498701.ts
-#EXTINF:-1 tvg-id="NatGeo.ca" tvg-name="NAT GEO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6656.png?16505" group-title="CANADA GENERAL 2" channel-studio-id="WyJOYXRHZW8uY2EiLCJOQVQgR0VPIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJOQVQgR0VPIiwiIiwwXQ",NAT GEO
+#EXTINF:-1 tvg-id="NatGeo.ca" tvg-name="NAT GEO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6656.png?16505" group-title="CANADA GENERAL",NAT GEO
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498699.ts
-#EXTINF:-1 tvg-id="NBATV.ca" tvg-name="NBA TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/4727.jpg?29801" group-title="CANADA GENERAL 2" channel-studio-id="WyJOQkFUVi5jYSIsIk5CQSBUViIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiTkJBIFRWIiwiIiwwXQ",NBA TV
+#EXTINF:-1 tvg-id="NBATV.ca" tvg-name="NBA TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/4727.jpg?29801" group-title="CANADA GENERAL",NBA TV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498698.ts
-#EXTINF:-1 tvg-id="" tvg-name="NBC EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?5413" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJOQkMgRUFTVCIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiTkJDIEVBU1QiLCIiLDBd",NBC EAST
+#EXTINF:-1 tvg-id="" tvg-name="NBC EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?5413" group-title="CANADA GENERAL",NBC EAST
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498697.ts
-#EXTINF:-1 tvg-id="" tvg-name="NBC WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?5413" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJOQkMgV0VTVCIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiTkJDIFdFU1QiLCIiLDBd",NBC WEST
+#EXTINF:-1 tvg-id="" tvg-name="NBC WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?5413" group-title="CANADA GENERAL",NBC WEST
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498696.ts
-#EXTINF:-1 tvg-id="" tvg-name="NICK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3795.jpg?65136" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJOSUNLIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJOSUNLIiwiIiwwXQ",NICK
+#EXTINF:-1 tvg-id="" tvg-name="NICK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3795.jpg?65136" group-title="CANADA GENERAL",NICK
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498695.ts
-#EXTINF:-1 tvg-id="" tvg-name="NTV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14133.png?21632" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJOVFYiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIk5UViIsIiIsMF0",NTV
+#EXTINF:-1 tvg-id="" tvg-name="NTV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14133.png?21632" group-title="CANADA GENERAL",NTV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498694.ts
-#EXTINF:-1 tvg-id="OutdoorLifeNetwork.ca" tvg-name="OLN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1868.png?41510" group-title="CANADA GENERAL 2" channel-studio-id="WyJPdXRkb29yTGlmZU5ldHdvcmsuY2EiLCJPTE4iLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIk9MTiIsIiIsMF0",OLN
+#EXTINF:-1 tvg-id="OutdoorLifeNetwork.ca" tvg-name="OLN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1868.png?41510" group-title="CANADA GENERAL",OLN
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498693.ts
-#EXTINF:-1 tvg-id="" tvg-name="ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3326.png?75355" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJPTkUiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIk9ORSIsIiIsMF0",ONE
+#EXTINF:-1 tvg-id="omni1.ca" tvg-name="OMNI 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1015.jpg?77407" group-title="CANADA GENERAL",OMNI 1
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498692.ts
+#EXTINF:-1 tvg-id="OMNI2.ca" tvg-name="OMNI 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1015.jpg?77407" group-title="CANADA GENERAL",OMNI 2
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498691.ts
+#EXTINF:-1 tvg-id="" tvg-name="ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3326.png?75355" group-title="CANADA GENERAL",ONE
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498690.ts
-#EXTINF:-1 tvg-id="OutTV.ca" tvg-name="OUT TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/636.jpg?86052" group-title="CANADA GENERAL 2" channel-studio-id="WyJPdXRUVi5jYSIsIk9VVCBUViIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiT1VUIFRWIiwiIiwwXQ",OUT TV
+#EXTINF:-1 tvg-id="OutTV.ca" tvg-name="OUT TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/636.jpg?86052" group-title="CANADA GENERAL",OUT TV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498689.ts
-#EXTINF:-1 tvg-id="OprahWinfreyNetwork.ca" tvg-name="OWN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8197.jpg?57682" group-title="CANADA GENERAL 2" channel-studio-id="WyJPcHJhaFdpbmZyZXlOZXR3b3JrLmNhIiwiT1dOIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJPV04iLCIiLDBd",OWN
+#EXTINF:-1 tvg-id="OprahWinfreyNetwork.ca" tvg-name="OWN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8197.jpg?57682" group-title="CANADA GENERAL",OWN
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498688.ts
-#EXTINF:-1 tvg-id="" tvg-name="PBS EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11254.png?86479" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJQQlMgRUFTVCIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiUEJTIEVBU1QiLCIiLDBd",PBS EAST
+#EXTINF:-1 tvg-id="" tvg-name="PBS EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11254.png?86479" group-title="CANADA GENERAL",PBS EAST
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498687.ts
-#EXTINF:-1 tvg-id="" tvg-name="PEACH TREE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9360.jpg?34250" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJQRUFDSCBUUkVFIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJQRUFDSCBUUkVFIiwiIiwwXQ",PEACH TREE
+#EXTINF:-1 tvg-id="" tvg-name="PEACH TREE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9360.jpg?34250" group-title="CANADA GENERAL",PEACH TREE
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498686.ts
-#EXTINF:-1 tvg-id="" tvg-name="SHOWCASE EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8539.jpg?25200" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJTSE9XQ0FTRSBFQVNUIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTSE9XQ0FTRSBFQVNUIiwiIiwwXQ",SHOWCASE EAST
+#EXTINF:-1 tvg-id="Prise2.ca" tvg-name="PRISE 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1895.jpg?39256" group-title="CANADA GENERAL",PRISE 2
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498685.ts
+#EXTINF:-1 tvg-id="RDINews.ca" tvg-name="ICI RDI" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14822.jpg?81237" group-title="CANADA GENERAL",ICI RDI
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498684.ts
+#EXTINF:-1 tvg-id="RDS.ca" tvg-name="RDS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12359.jpg?61473" group-title="CANADA GENERAL",RDS
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498683.ts
+#EXTINF:-1 tvg-id="" tvg-name="RDS 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12359.jpg?61473" group-title="CANADA GENERAL",RDS 1
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1976910.ts
+#EXTINF:-1 tvg-id="RDS2.ca" tvg-name="RDS 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12549.jpg?36672" group-title="CANADA GENERAL",RDS 2
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498682.ts
+#EXTINF:-1 tvg-id="RDSInfo.ca" tvg-name="RDS INFO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11431.jpg?30745" group-title="CANADA GENERAL",RDS INFO
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498681.ts
+#EXTINF:-1 tvg-id="SeriesPlus.ca" tvg-name="SERIES PLUS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1243.jpg?16172" group-title="CANADA GENERAL",SERIES PLUS
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498680.ts
+#EXTINF:-1 tvg-id="" tvg-name="SHOPPING" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8106.jpg?74402" group-title="CANADA GENERAL",SHOPPING
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498679.ts
+#EXTINF:-1 tvg-id="" tvg-name="SHOWCASE EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8539.jpg?25200" group-title="CANADA GENERAL",SHOWCASE EAST
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498678.ts
-#EXTINF:-1 tvg-id="SilverScreenClassics.ca" tvg-name="SILVER SCREEN CLASSICS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7743.jpg?34362" group-title="CANADA GENERAL 2" channel-studio-id="WyJTaWx2ZXJTY3JlZW5DbGFzc2ljcy5jYSIsIlNJTFZFUiBTQ1JFRU4gQ0xBU1NJQ1MiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlNJTFZFUiBTQ1JFRU4gQ0xBU1NJQ1MiLCIiLDBd",SILVER SCREEN CLASSICS
+#EXTINF:-1 tvg-id="SilverScreenClassics.ca" tvg-name="SILVER SCREEN CLASSICS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7743.jpg?34362" group-title="CANADA GENERAL",SILVER SCREEN CLASSICS
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498677.ts
-#EXTINF:-1 tvg-id="Slice.ca" tvg-name="SLICE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6419.jpg?15374" group-title="CANADA GENERAL 2" channel-studio-id="WyJTbGljZS5jYSIsIlNMSUNFIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTTElDRSIsIiIsMF0",SLICE
+#EXTINF:-1 tvg-id="Slice.ca" tvg-name="SLICE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6419.jpg?15374" group-title="CANADA GENERAL",SLICE
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498676.ts
-#EXTINF:-1 tvg-id="" tvg-name="SPACE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11388.png?81532" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJTUEFDRSIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiU1BBQ0UiLCIiLDBd",SPACE
+#EXTINF:-1 tvg-id="" tvg-name="SPACE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11388.png?81532" group-title="CANADA GENERAL",SPACE
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498674.ts
-#EXTINF:-1 tvg-id="" tvg-name="SPIKE TV / PARAMOUNT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/766.png?75278" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJTUElLRSBUViAvIFBBUkFNT1VOVCIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiU1BJS0UgVFYgLyBQQVJBTU9VTlQiLCIiLDBd",SPIKE TV / PARAMOUNT
+#EXTINF:-1 tvg-id="" tvg-name="SPIKE TV / PARAMOUNT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/766.png?75278" group-title="CANADA GENERAL",SPIKE TV / PARAMOUNT
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498673.ts
-#EXTINF:-1 tvg-id="" tvg-name="SUPER CHANNEL VAULT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3100.jpg?62229" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJTVVBFUiBDSEFOTkVMIFZBVUxUIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTVVBFUiBDSEFOTkVMIFZBVUxUIiwiIiwwXQ",SUPER CHANNEL VAULT
+#EXTINF:-1 tvg-id="" tvg-name="SUPER CHANNEL VAULT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3100.jpg?62229" group-title="CANADA GENERAL",SUPER CHANNEL VAULT
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498665.ts
-#EXTINF:-1 tvg-id="" tvg-name="TCM" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11321.png?24710" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJUQ00iLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRDTSIsIiIsMF0",TCM
+#EXTINF:-1 tvg-id="SuperEcran2.ca" tvg-name="SUPER ECRAN 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3104.jpg?38491" group-title="CANADA GENERAL",SUPER ECRAN 2
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498663.ts
+#EXTINF:-1 tvg-id="" tvg-name="TCM" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11321.png?24710" group-title="CANADA GENERAL",TCM
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498660.ts
-#EXTINF:-1 tvg-id="Smithsonian.ca" tvg-name="SMITHSONIAN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3051.png?98911" group-title="CANADA GENERAL 2" channel-studio-id="WyJTbWl0aHNvbmlhbi5jYSIsIlNNSVRIU09OSUFOIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTTUlUSFNPTklBTiIsIiIsMF0",SMITHSONIAN
+#EXTINF:-1 tvg-id="SuperEcran4.ca" tvg-name="SUPER ECRAN 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3104.jpg?38491" group-title="CANADA GENERAL",SUPER ECRAN 4
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498661.ts
+#EXTINF:-1 tvg-id="Smithsonian.ca" tvg-name="SMITHSONIAN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3051.png?98911" group-title="CANADA GENERAL",SMITHSONIAN
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/695096.ts
-#EXTINF:-1 tvg-id="ICITeleToronto.ca" tvg-name="TELE TOON EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14823.jpg?27587" group-title="CANADA GENERAL 2" channel-studio-id="WyJJQ0lUZWxlVG9yb250by5jYSIsIlRFTEUgVE9PTiBFQVNUIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJURUxFIFRPT04gRUFTVCIsIiIsMF0",TELE TOON EAST
+#EXTINF:-1 tvg-id="" tvg-name="TELE QUEBEC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3076.png?87713" group-title="CANADA GENERAL",TELE QUEBEC
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498659.ts
+#EXTINF:-1 tvg-id="ICITeleToronto.ca" tvg-name="TELE TOON EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14823.jpg?27587" group-title="CANADA GENERAL",TELE TOON EAST
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498658.ts
-#EXTINF:-1 tvg-id="" tvg-name="TFO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8341.jpg?49976" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJURk8iLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRGTyIsIiIsMF0",TFO
+#EXTINF:-1 tvg-id="" tvg-name="TELE TOON FRENCH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14823.jpg?27587" group-title="CANADA GENERAL",TELE TOON FRENCH
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498657.ts
+#EXTINF:-1 tvg-id="Telemagino.ca" tvg-name="TELEMAGINO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14823.jpg?27587" group-title="CANADA GENERAL",TELEMAGINO
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498656.ts
+#EXTINF:-1 tvg-id="" tvg-name="TFO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8341.jpg?49976" group-title="CANADA GENERAL",TFO
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498655.ts
-#EXTINF:-1 tvg-id="" tvg-name="W NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9935.jpg?10658" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJXIE5FVFdPUksiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlcgTkVUV09SSyIsIiIsMF0",W NETWORK
+#EXTINF:-1 tvg-id="" tvg-name="W NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9935.jpg?10658" group-title="CANADA GENERAL",W NETWORK
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498654.ts
-#EXTINF:-1 tvg-id="tlc.ca" tvg-name="TLC CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/604.png?53267" group-title="CANADA GENERAL 2" channel-studio-id="WyJ0bGMuY2EiLCJUTEMgQ0FOQURBIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJUTEMgQ0FOQURBIiwiIiwwXQ",TLC CANADA
+#EXTINF:-1 tvg-id="tlc.ca" tvg-name="TLC CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/604.png?53267" group-title="CANADA GENERAL",TLC CANADA
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498653.ts
-#EXTINF:-1 tvg-id="" tvg-name="TLN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12534.jpg?80370" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJUTE4iLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRMTiIsIiIsMF0",TLN
+#EXTINF:-1 tvg-id="" tvg-name="TLN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12534.jpg?80370" group-title="CANADA GENERAL",TLN
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498789.ts
-#EXTINF:-1 tvg-id="TM.mn" tvg-name="TMN 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1116.png?59690" group-title="CANADA GENERAL 2" channel-studio-id="WyJUTS5tbiIsIlRNTiAxIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJUTU4gMSIsIiIsMF0",TMN 1
+#EXTINF:-1 tvg-id="TM.mn" tvg-name="TMN 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1116.png?59690" group-title="CANADA GENERAL",TMN 1
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498805.ts
-#EXTINF:-1 tvg-id="" tvg-name="TMN 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1116.png?59690" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJUTU4gMiIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVE1OIDIiLCIiLDBd",TMN 2
+#EXTINF:-1 tvg-id="" tvg-name="TMN 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1116.png?59690" group-title="CANADA GENERAL",TMN 2
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498804.ts
-#EXTINF:-1 tvg-id="" tvg-name="TMN 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14810.png?16359" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJUTU4gMyIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVE1OIDMiLCIiLDBd",TMN 3
+#EXTINF:-1 tvg-id="" tvg-name="TMN 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14810.png?16359" group-title="CANADA GENERAL",TMN 3
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498803.ts
-#EXTINF:-1 tvg-id="" tvg-name="CTV LIFE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14810.png?16359" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJDVFYgTElGRSIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ1RWIExJRkUiLCIiLDBd",CTV LIFE
+#EXTINF:-1 tvg-id="" tvg-name="CTV LIFE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14810.png?16359" group-title="CANADA GENERAL",CTV LIFE
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498802.ts
-#EXTINF:-1 tvg-id="" tvg-name="TRAVEL AND ESCAPE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7959.jpg?98964" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJUUkFWRUwgQU5EIEVTQ0FQRSIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVFJBVkVMIEFORCBFU0NBUEUiLCIiLDBd",TRAVEL AND ESCAPE
+#EXTINF:-1 tvg-id="" tvg-name="TRAVEL AND ESCAPE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7959.jpg?98964" group-title="CANADA GENERAL",TRAVEL AND ESCAPE
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498624.ts
-#EXTINF:-1 tvg-id="Treehouse.ca" tvg-name="TREEHOUSE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6603.jpg?14399" group-title="CANADA GENERAL 2" channel-studio-id="WyJUcmVlaG91c2UuY2EiLCJUUkVFSE9VU0UiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRSRUVIT1VTRSIsIiIsMF0",TREEHOUSE
+#EXTINF:-1 tvg-id="Treehouse.ca" tvg-name="TREEHOUSE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6603.jpg?14399" group-title="CANADA GENERAL",TREEHOUSE
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498652.ts
-#EXTINF:-1 tvg-id="TVASports.ca" tvg-name="TVA SPORTS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10179.jpg?62861" group-title="CANADA GENERAL 2" channel-studio-id="WyJUVkFTcG9ydHMuY2EiLCJUVkEgU1BPUlRTIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJUVkEgU1BPUlRTIiwiIiwwXQ",TVA SPORTS
+#EXTINF:-1 tvg-id="" tvg-name="TV5 QUEBEC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8484.jpg?18873" group-title="CANADA GENERAL",TV5 QUEBEC
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498807.ts
+#EXTINF:-1 tvg-id="TVASports.ca" tvg-name="TVA SPORTS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10179.jpg?62861" group-title="CANADA GENERAL",TVA SPORTS
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498806.ts
-#EXTINF:-1 tvg-id="" tvg-name="TVA SPORTS 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10179.jpg?31608" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJUVkEgU1BPUlRTIDIiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRWQSBTUE9SVFMgMiIsIiIsMF0",TVA SPORTS 2
+#EXTINF:-1 tvg-id="" tvg-name="TVA SPORTS 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10179.jpg?31608" group-title="CANADA GENERAL",TVA SPORTS 2
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1044084.ts
-#EXTINF:-1 tvg-id="" tvg-name="TVO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13007.png?84385" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJUVk8iLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRWTyIsIiIsMF0",TVO
+#EXTINF:-1 tvg-id="" tvg-name="TVO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13007.png?84385" group-title="CANADA GENERAL",TVO
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498651.ts
-#EXTINF:-1 tvg-id="UnisTV.ca" tvg-name="UNIS TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1944.png?62738" group-title="CANADA GENERAL 2" channel-studio-id="WyJVbmlzVFYuY2EiLCJVTklTIFRWIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJVTklTIFRWIiwiIiwwXQ",UNIS TV
+#EXTINF:-1 tvg-id="TodaysShoppingChoice.ca" tvg-name="TSC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3297.jpg?73033" group-title="CANADA GENERAL",TSC
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/643336.ts
+#EXTINF:-1 tvg-id="UnisTV.ca" tvg-name="UNIS TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1944.png?62738" group-title="CANADA GENERAL",UNIS TV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498650.ts
-#EXTINF:-1 tvg-id="" tvg-name="VIE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10833.jpg?5155" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJWSUUiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlZJRSIsIiIsMF0",VIE
+#EXTINF:-1 tvg-id="" tvg-name="VIE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10833.jpg?5155" group-title="CANADA GENERAL",VIE
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498649.ts
-#EXTINF:-1 tvg-id="" tvg-name="VRAK TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7746.jpg?39787" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJWUkFLIFRWIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJWUkFLIFRWIiwiIiwwXQ",VRAK TV
+#EXTINF:-1 tvg-id="Vision.ca" tvg-name="VISION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14483.png?16158" group-title="CANADA GENERAL",VISION
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498648.ts
+#EXTINF:-1 tvg-id="" tvg-name="VRAK TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7746.jpg?39787" group-title="CANADA GENERAL",VRAK TV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498647.ts
-#EXTINF:-1 tvg-id="" tvg-name="WFN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13799.jpg?85248" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJXRk4iLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIldGTiIsIiIsMF0",WFN
+#EXTINF:-1 tvg-id="" tvg-name="WFN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13799.jpg?85248" group-title="CANADA GENERAL",WFN
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498645.ts
-#EXTINF:-1 tvg-id="" tvg-name="WGN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12645.jpg?51000" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJXR04iLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIldHTiIsIiIsMF0",WGN
+#EXTINF:-1 tvg-id="" tvg-name="WGN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12645.jpg?51000" group-title="CANADA GENERAL",WGN
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498644.ts
-#EXTINF:-1 tvg-id="NatGeoWild.ca" tvg-name="WILD TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1395.png?15154" group-title="CANADA GENERAL 2" channel-studio-id="WyJOYXRHZW9XaWxkLmNhIiwiV0lMRCBUViIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiV0lMRCBUViIsIiIsMF0",WILD TV
+#EXTINF:-1 tvg-id="NatGeoWild.ca" tvg-name="WILD TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1395.png?15154" group-title="CANADA GENERAL",WILD TV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498643.ts
-#EXTINF:-1 tvg-id="" tvg-name="WSBK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1072.jpg?15545" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJXU0JLIiwiQ0FOQURBIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJXU0JLIiwiIiwwXQ",WSBK
+#EXTINF:-1 tvg-id="" tvg-name="WSBK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1072.jpg?15545" group-title="CANADA GENERAL",WSBK
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498642.ts
-#EXTINF:-1 tvg-id="yestv.ca" tvg-name="YES TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14744.png?25573" group-title="CANADA GENERAL 2" channel-studio-id="WyJ5ZXN0di5jYSIsIllFUyBUViIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiWUVTIFRWIiwiIiwwXQ",YES TV
+#EXTINF:-1 tvg-id="yestv.ca" tvg-name="YES TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14744.png?25573" group-title="CANADA GENERAL",YES TV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498641.ts
-#EXTINF:-1 tvg-id="" tvg-name="YOOPA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8373.jpg?78988" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJZT09QQSIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiWU9PUEEiLCIiLDBd",YOOPA
+#EXTINF:-1 tvg-id="" tvg-name="YOOPA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8373.jpg?78988" group-title="CANADA GENERAL",YOOPA
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498640.ts
-#EXTINF:-1 tvg-id="" tvg-name="YTV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3339.jpg?87482" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJZVFYiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIllUViIsIiIsMF0",YTV
+#EXTINF:-1 tvg-id="" tvg-name="YTV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3339.jpg?87482" group-title="CANADA GENERAL",YTV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498639.ts
-#EXTINF:-1 tvg-id="" tvg-name="YTV E" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3339.jpg?96330" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJZVFYgRSIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiWVRWIEUiLCIiLDBd",YTV E
+#EXTINF:-1 tvg-id="" tvg-name="YTV E" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3339.jpg?96330" group-title="CANADA GENERAL",YTV E
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498623.ts
-#EXTINF:-1 tvg-id="" tvg-name="Z TELE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2325.png?42615" group-title="CANADA GENERAL 2" channel-studio-id="WyIiLCJaIFRFTEUiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlogVEVMRSIsIiIsMF0",Z TELE
+#EXTINF:-1 tvg-id="" tvg-name="Z TELE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2325.png?42615" group-title="CANADA GENERAL",Z TELE
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498638.ts
 #EXTINF:-1 tvg-id="GlobalNewsBC1.ca" tvg-name="GLOBAL NEWS BC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS BC
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498329.ts
@@ -451,7 +505,7 @@ http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/574201.ts
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498314.ts
 #EXTINF:-1 tvg-id="BNNBloomberg.ca" tvg-name="BUSINESS NEWS NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8250.png?28505" group-title="CANADA NEWS",BUSINESS NEWS NETWORK
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498312.ts
-#EXTINF:-1 tvg-id="ctvcalgary.ca" tvg-name="CTV CALGARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?39673" group-title="CANADA GENERAL 2" channel-studio-id="WyJjdHZjYWxnYXJ5LmNhIiwiQ1RWIENBTEdBUlkiLCJDQU5BREEg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNUViBDQUxHQVJZIiwiIiwwXQ",CTV CALGARY
+#EXTINF:-1 tvg-id="ctvcalgary.ca" tvg-name="CTV CALGARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?39673" group-title="CANADA GENERAL",CTV CALGARY
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1231872.ts
 #EXTINF:-1 tvg-id="" tvg-name="CTV CALARY NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14682.jpg?3621" group-title="CANADA NEWS",CTV CALARY NEWS
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1683571.ts
@@ -541,7 +595,9 @@ http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/414185.ts
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/414098.ts
 #EXTINF:-1 tvg-id="" tvg-name="CTV VANCOUVER" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?327" group-title="CANADA GENERAL",CTV VANCOUVER
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/414181.ts
-#EXTINF:-1 tvg-id="ctvwinnipeg.ca" tvg-name="CTV WINNIPEG" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6453.png?53317" group-title="CANADA GENERAL 2" channel-studio-id="WyJjdHZ3aW5uaXBlZy5jYSIsIkNUViBXSU5OSVBFRyIsIkNBTkFEQSDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ1RWIFdJTk5JUEVHIiwiIiwwXQ",CTV WINNIPEG
+#EXTINF:-1 tvg-id="" tvg-name="UNIVISION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6453.png?53317" group-title="CANADA GENERAL",UNIVISION
+http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/722119.ts
+#EXTINF:-1 tvg-id="ctvwinnipeg.ca" tvg-name="CTV WINNIPEG" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6453.png?53317" group-title="CANADA GENERAL",CTV WINNIPEG
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1148306.ts
 #EXTINF:-1 tvg-id="CKVR.ca" tvg-name="CTV2 BARRIE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6061.png?88580" group-title="CANADA GENERAL",CTV2 BARRIE
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498300.ts
@@ -751,11 +807,11 @@ http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1939948.ts
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1939947.ts
 #EXTINF:-1 tvg-id="" tvg-name="End | Bayern München vs. Slavia Praha | all | 08-12-2026 | 20:47 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 10" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | Bayern München vs. Slavia Praha | all | 08-12-2026 | 20:47 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 10
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1939946.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Men's: Canada vs. United States | all | 08-12-2026 | 23:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 11" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Men's: Canada vs. United States | all | 08-12-2026 | 23:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 11
+#EXTINF:-1 tvg-id="" tvg-name="Live | Men's: Canada vs. United States | all | 8K EXCLUSIVE | CA: SOCCER PPV 11" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Live | Men's: Canada vs. United States | all | 8K EXCLUSIVE | CA: SOCCER PPV 11
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1939945.ts
 #EXTINF:-1 tvg-id="" tvg-name="End | AEK Athens vs. Galatasaray | all | 08-12-2026 | 20:47 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 12" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | AEK Athens vs. Galatasaray | all | 08-12-2026 | 20:47 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 12
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1939944.ts
-#EXTINF:-1 tvg-id="" tvg-name="Live | West Ham vs. Middlesbrough | all | 8K EXCLUSIVE | CA: SOCCER PPV 13" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Live | West Ham vs. Middlesbrough | all | 8K EXCLUSIVE | CA: SOCCER PPV 13
+#EXTINF:-1 tvg-id="" tvg-name="End | West Ham vs. Middlesbrough | all | 08-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 13" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | West Ham vs. Middlesbrough | all | 08-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 13
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1939943.ts
 #EXTINF:-1 tvg-id="" tvg-name="Next | Seton Hall vs. Rutgers | all | 08-12-2026 | 23:57 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 14" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Seton Hall vs. Rutgers | all | 08-12-2026 | 23:57 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 14
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1939942.ts
@@ -8381,7 +8437,7 @@ http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1924722.ts
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1924721.ts
 #EXTINF:-1 tvg-id="game.1924720" tvg-name="ENDED | OMAHA VS. CAL STATE BAKERSFIELD | Tue 08 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 10" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",ENDED | OMAHA VS. CAL STATE BAKERSFIELD | Tue 08 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 10
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1924720.ts
-#EXTINF:-1 tvg-id="game.1924719" tvg-name="LIVE | TUE, 12/8 - ESPN FC | Tue 08 Dec 17:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 11" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | TUE, 12/8 - ESPN FC | Tue 08 Dec 17:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 11
+#EXTINF:-1 tvg-id="game.1924719" tvg-name="ENDED | TUE, 12/8 - ESPN FC | Tue 08 Dec 17:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 11" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",ENDED | TUE, 12/8 - ESPN FC | Tue 08 Dec 17:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 11
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1924719.ts
 #EXTINF:-1 tvg-id="game.1924718" tvg-name="NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 12" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NO EVENT STREAMING - | 8K EXCLUSIVE | US: ESPN+ PPV 12
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1924718.ts
