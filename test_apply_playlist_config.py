@@ -73,7 +73,7 @@ class ApplyPlaylistConfigTests(unittest.TestCase):
 
         self.assertEqual(apply_config(self.playlist, self.config), (1, 0))
         result = self.playlist.read_text(encoding="utf-8")
-        self.assertIn('group-title="Renamed Group"', result)
+        self.assertIn('group-title="RENAMED GROUP"', result)
         self.assertIn("channel-studio-id=", result)
 
     def test_can_clear_epg_id_and_restore_primary_source(self):

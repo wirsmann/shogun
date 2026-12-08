@@ -24,6 +24,8 @@ class TidyGroupTests(unittest.TestCase):
         self.assertEqual(Xtream2m3u.normalize_group(source), "CANADA GENERAL")
         self.assertEqual(Xtream2m3u.tidy_group(source), "CANADA GENERAL")
         self.assertIn('group-title="CANADA GENERAL"', Xtream2m3u.extinf("Channel", source))
+        self.assertIn('group-title="CANADA DOCUMENTARY"',
+                      Xtream2m3u.extinf("Channel", "CANADA Documentary"))
 
     def test_category_map_normalizes_group_aliases_when_loaded(self):
         category = {"category_id": "1", "category_name": "CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"}

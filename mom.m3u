@@ -111,12 +111,10 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498800.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498797.ts
 #EXTINF:-1 tvg-id="" tvg-name="AHC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11097.jpg?49878" group-title="CANADA GENERAL",AHC
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498796.ts
-#EXTINF:-1 tvg-id="AMC.ca" tvg-name="AMC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6164.png?98728" group-title="CANADA Cinema",AMC
+#EXTINF:-1 tvg-id="AMC.ca" tvg-name="AMC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6164.png?98728" group-title="CANADA CINEMA",AMC
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498795.ts
 #EXTINF:-1 tvg-id="AnimalPlanet.ca" tvg-name="ANIMAL PLANET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6704.png?16128" group-title="CANADA GENERAL",ANIMAL PLANET
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498794.ts
-#EXTINF:-1 tvg-id="APTN.ca" tvg-name="APTN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/5992.jpg?68765" group-title="CANADA GENERAL",APTN
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498793.ts
 #EXTINF:-1 tvg-id="" tvg-name="BBC CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/364.png?64956" group-title="CANADA GENERAL",BBC CANADA
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498791.ts
 #EXTINF:-1 tvg-id="BBCWorld.ca" tvg-name="BBC WORLD NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/364.png?64956" group-title="CANADA GENERAL",BBC WORLD NEWS
@@ -175,21 +173,21 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/704100.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498769.ts
 #EXTINF:-1 tvg-id="CMT.ca" tvg-name="CMT CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11185.jpg?93176" group-title="CANADA GENERAL",CMT CANADA
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498768.ts
-#EXTINF:-1 tvg-id="" tvg-name="CNBC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11398.png?78074" group-title="CANADA News",CNBC
+#EXTINF:-1 tvg-id="" tvg-name="CNBC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11398.png?78074" group-title="CANADA NEWS",CNBC
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498813.ts
-#EXTINF:-1 tvg-id="" tvg-name="CNN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?95426" group-title="CANADA News",CNN
+#EXTINF:-1 tvg-id="" tvg-name="CNN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?95426" group-title="CANADA NEWS",CNN
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498815.ts
-#EXTINF:-1 tvg-id="" tvg-name="CNN INTERNATIONAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14016.png?52952" group-title="CANADA News",CNN INTERNATIONAL
+#EXTINF:-1 tvg-id="" tvg-name="CNN INTERNATIONAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14016.png?52952" group-title="CANADA NEWS",CNN INTERNATIONAL
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498814.ts
 #EXTINF:-1 tvg-id="CookingChannel.ca" tvg-name="COOKING CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8272.jpg?43738" group-title="CANADA GENERAL",COOKING CHANNEL
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498767.ts
 #EXTINF:-1 tvg-id="cottagelife.ca" tvg-name="COTTAGE LIFE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13628.png?64315" group-title="CANADA GENERAL",COTTAGE LIFE
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498766.ts
-#EXTINF:-1 tvg-id="Cp24.ca" tvg-name="CP24" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13329.jpg?3299" group-title="CANADA News",CP24
+#EXTINF:-1 tvg-id="Cp24.ca" tvg-name="CP24" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13329.jpg?3299" group-title="CANADA NEWS",CP24
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498816.ts
-#EXTINF:-1 tvg-id="" tvg-name="CPAC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1014.png?23337" group-title="CANADA News",CPAC
+#EXTINF:-1 tvg-id="" tvg-name="CPAC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1014.png?23337" group-title="CANADA NEWS",CPAC
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498765.ts
-#EXTINF:-1 tvg-id="CPAC.ca" tvg-name="CPAC FRENCH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1014.png?23337" group-title="CANADA News",CPAC FRENCH
+#EXTINF:-1 tvg-id="CPAC.ca" tvg-name="CPAC FRENCH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1014.png?23337" group-title="CANADA NEWS",CPAC FRENCH
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498764.ts
 #EXTINF:-1 tvg-id="Crave1.ca" tvg-name="CRAVE 1 / TMN 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?12842" group-title="CANADA GENERAL",CRAVE 1 / TMN 1
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498634.ts
@@ -325,7 +323,7 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498712.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498711.ts
 #EXTINF:-1 tvg-id="LeCanalNouvelles.ca" tvg-name="LCN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1867.jpg?10030" group-title="CANADA GENERAL",LCN
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498710.ts
-#EXTINF:-1 tvg-id="LifetimeTV.ca" tvg-name="LIFETIME" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8213.jpg?61430" group-title="CANADA Documentary",LIFETIME
+#EXTINF:-1 tvg-id="LifetimeTV.ca" tvg-name="LIFETIME" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8213.jpg?61430" group-title="CANADA DOCUMENTARY",LIFETIME
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498709.ts
 #EXTINF:-1 tvg-id="Makeful.ca" tvg-name="MAKEFUL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/905.jpg?32011" group-title="CANADA GENERAL",MAKEFUL
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498708.ts
@@ -355,10 +353,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498695.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498694.ts
 #EXTINF:-1 tvg-id="OutdoorLifeNetwork.ca" tvg-name="OLN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1868.png?41510" group-title="CANADA GENERAL",OLN
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498693.ts
-#EXTINF:-1 tvg-id="omni1.ca" tvg-name="OMNI 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1015.jpg?77407" group-title="CANADA GENERAL",OMNI 1
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498692.ts
-#EXTINF:-1 tvg-id="OMNI2.ca" tvg-name="OMNI 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1015.jpg?77407" group-title="CANADA GENERAL",OMNI 2
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498691.ts
 #EXTINF:-1 tvg-id="" tvg-name="ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3326.png?75355" group-title="CANADA GENERAL",ONE
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498690.ts
 #EXTINF:-1 tvg-id="OutTV.ca" tvg-name="OUT TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/636.jpg?86052" group-title="CANADA GENERAL",OUT TV
@@ -525,10 +519,12 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498305.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498304.ts
 #EXTINF:-1 tvg-id="" tvg-name="CITY NEWS TORONTO ON" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12515.png?99827" group-title="CANADA NEWS",CITY NEWS TORONTO ON
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498303.ts
-#EXTINF:-1 tvg-id="AMC.ca" tvg-name="AMC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6164.png?33217" group-title="CANADA Cinema",AMC
+#EXTINF:-1 tvg-id="AMC.ca" tvg-name="AMC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6164.png?33217" group-title="CANADA CINEMA",AMC
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414092.ts
 #EXTINF:-1 tvg-id="" tvg-name="FOX NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3263.png?89247" group-title="CANADA NEWS",FOX NEWS
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498302.ts
+#EXTINF:-1 tvg-id="APTN.ca" tvg-name="APTN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/5992.jpg?91481" group-title="CANADA GENERAL",APTN
+http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414213.ts
 #EXTINF:-1 tvg-id="" tvg-name="BBC CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/192.png?34224" group-title="CANADA GENERAL",BBC CANADA
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414210.ts
 #EXTINF:-1 tvg-id="CBRT.ca" tvg-name="CBC CALGARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2331.jpg?55365" group-title="CANADA GENERAL",CBC CALGARY
@@ -559,25 +555,25 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414094.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414095.ts
 #EXTINF:-1 tvg-id="CityTVToronto.ca" tvg-name="CITYTV VANCOUVER" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3325.jpg?14391" group-title="CANADA GENERAL",CITYTV VANCOUVER
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414096.ts
-#EXTINF:-1 tvg-id="" tvg-name="CNBC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/404.png?78974" group-title="CANADA News",CNBC
+#EXTINF:-1 tvg-id="" tvg-name="CNBC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/404.png?78974" group-title="CANADA NEWS",CNBC
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414166.ts
-#EXTINF:-1 tvg-id="" tvg-name="CNN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?16339" group-title="CANADA News",CNN
+#EXTINF:-1 tvg-id="" tvg-name="CNN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?16339" group-title="CANADA NEWS",CNN
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414165.ts
-#EXTINF:-1 tvg-id="Cp24.ca" tvg-name="CP24" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13329.jpg?33456" group-title="CANADA News",CP24
+#EXTINF:-1 tvg-id="Cp24.ca" tvg-name="CP24" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13329.jpg?33456" group-title="CANADA NEWS",CP24
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414149.ts
-#EXTINF:-1 tvg-id="Cp24.ca" tvg-name="CP24 BACKUP" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13329.jpg?33456" group-title="CANADA News",CP24 BACKUP
+#EXTINF:-1 tvg-id="Cp24.ca" tvg-name="CP24 BACKUP" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13329.jpg?33456" group-title="CANADA NEWS",CP24 BACKUP
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414150.ts
 #EXTINF:-1 tvg-id="CBAT.ca" tvg-name="CBC FREDERICTON" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2331.jpg?55365" group-title="CANADA GENERAL",CBC FREDERICTON
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414173.ts
-#EXTINF:-1 tvg-id="CPAC.ca" tvg-name="CPAC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1014.png?55854" group-title="CANADA News",CPAC
+#EXTINF:-1 tvg-id="CPAC.ca" tvg-name="CPAC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1014.png?55854" group-title="CANADA NEWS",CPAC
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414208.ts
-#EXTINF:-1 tvg-id="Crave1.ca" tvg-name="CRAVE1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?94704" group-title="CANADA Cinema",CRAVE1
+#EXTINF:-1 tvg-id="Crave1.ca" tvg-name="CRAVE1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?94704" group-title="CANADA CINEMA",CRAVE1
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414054.ts
-#EXTINF:-1 tvg-id="Crave2.ca" tvg-name="CRAVE2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?94704" group-title="CANADA Cinema",CRAVE2
+#EXTINF:-1 tvg-id="Crave2.ca" tvg-name="CRAVE2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?94704" group-title="CANADA CINEMA",CRAVE2
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414055.ts
-#EXTINF:-1 tvg-id="Crave3.ca" tvg-name="CRAVE3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?94704" group-title="CANADA Cinema",CRAVE3
+#EXTINF:-1 tvg-id="Crave3.ca" tvg-name="CRAVE3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?94704" group-title="CANADA CINEMA",CRAVE3
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414056.ts
-#EXTINF:-1 tvg-id="Crave4.ca" tvg-name="CRAVE4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?94704" group-title="CANADA Cinema",CRAVE4
+#EXTINF:-1 tvg-id="Crave4.ca" tvg-name="CRAVE4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?94704" group-title="CANADA CINEMA",CRAVE4
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414057.ts
 #EXTINF:-1 tvg-id="CJCH.ca" tvg-name="CTV ATLANTIC (ATV MONCTON)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?39673" group-title="CANADA GENERAL",CTV ATLANTIC (ATV MONCTON)
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414105.ts
@@ -645,6 +641,10 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414167.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414136.ts
 #EXTINF:-1 tvg-id="MuchMusic.ca" tvg-name="MUCH_MUSIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3912.png?78434" group-title="CANADA GENERAL",MUCH_MUSIC
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414135.ts
+#EXTINF:-1 tvg-id="omni1.ca" tvg-name="OMNI 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1015.jpg?77407" group-title="CANADA GENERAL",OMNI 1
+http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414134.ts
+#EXTINF:-1 tvg-id="OMNI2.ca" tvg-name="OMNI 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1015.jpg?77407" group-title="CANADA GENERAL",OMNI 2
+http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414133.ts
 #EXTINF:-1 tvg-id="OprahWinfreyNetwork.ca" tvg-name="OWN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8197.jpg?33814" group-title="CANADA GENERAL",OWN
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414203.ts
 #EXTINF:-1 tvg-id="ParamountNetwork.ca" tvg-name="PARAMOUNT NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/766.png?38051" group-title="CANADA GENERAL",PARAMOUNT NETWORK
@@ -665,13 +665,13 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414106.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414193.ts
 #EXTINF:-1 tvg-id="yestv.ca" tvg-name="YES TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3318.jpg?42789" group-title="CANADA GENERAL",YES TV
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414191.ts
-#EXTINF:-1 tvg-id="AandE.ca" tvg-name="A&E CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9712.jpg?88579" group-title="CANADA Documentary",A&E CANADA
+#EXTINF:-1 tvg-id="AandE.ca" tvg-name="A&E CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9712.jpg?88579" group-title="CANADA DOCUMENTARY",A&E CANADA
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414082.ts
-#EXTINF:-1 tvg-id="ABCSpark.ca" tvg-name="ABC SPARK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12725.jpg?47891" group-title="CANADA Documentary",ABC SPARK
+#EXTINF:-1 tvg-id="ABCSpark.ca" tvg-name="ABC SPARK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12725.jpg?47891" group-title="CANADA DOCUMENTARY",ABC SPARK
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414156.ts
 #EXTINF:-1 tvg-id="ctvsudbury.ca" tvg-name="CTV Sudbury" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?65288" group-title="CANADA CINEMA",CTV Sudbury
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/655948.ts
-#EXTINF:-1 tvg-id="LifetimeTV.ca" tvg-name="LIFETIME" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8213.jpg?83946" group-title="CANADA Documentary",LIFETIME
+#EXTINF:-1 tvg-id="LifetimeTV.ca" tvg-name="LIFETIME" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8213.jpg?83946" group-title="CANADA DOCUMENTARY",LIFETIME
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414084.ts
 #EXTINF:-1 tvg-id="CMT.ca" tvg-name="CMT SD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1872.jpg?27539" group-title="CANADA CINEMA",CMT SD
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414209.ts
@@ -787,406 +787,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414091.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414080.ts
 #EXTINF:-1 tvg-id="NatGeoWild.ca" tvg-name="NATIONAL GEOGRAPHIC WILD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/625.png?10713" group-title="CANADA DOCUMENTARY" channel-studio-id="WyJuYXRnZW93aWxkLmNhIiwiTkFUSU9OQUwgR0VPR1JBUEhJQyBXSUxEIiwiQ0FOQURBIERPQ1VNRU5UQVJZIiwiTkFUSU9OQUwgR0VPR1JBUEhJQyBXSUxEIiwiIiwwXQ",NATIONAL GEOGRAPHIC WILD
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414081.ts
-#EXTINF:-1 tvg-id="" tvg-name="End | International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz | all | 08-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz | all | 08-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 1
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939955.ts
-#EXTINF:-1 tvg-id="" tvg-name="End | Bayern Munich U19 vs. Slavia Prague U19 | all | 08-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | Bayern Munich U19 vs. Slavia Prague U19 | all | 08-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 2
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939954.ts
-#EXTINF:-1 tvg-id="" tvg-name="End | Viking FK vs. Feyenoord | all | 08-12-2026 | 18:32 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | Viking FK vs. Feyenoord | all | 08-12-2026 | 18:32 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 3
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939953.ts
-#EXTINF:-1 tvg-id="" tvg-name="End | Villarreal vs. Sabah | all | 08-12-2026 | 18:32 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | Villarreal vs. Sabah | all | 08-12-2026 | 18:32 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 4
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939952.ts
-#EXTINF:-1 tvg-id="" tvg-name="End | Barcelona vs. Manchester City | all | 08-12-2026 | 20:47 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 5" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | Barcelona vs. Manchester City | all | 08-12-2026 | 20:47 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 5
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939951.ts
-#EXTINF:-1 tvg-id="" tvg-name="End | Aston Villa vs. PSG | all | 08-12-2026 | 20:47 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 6" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | Aston Villa vs. PSG | all | 08-12-2026 | 20:47 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 6
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939950.ts
-#EXTINF:-1 tvg-id="" tvg-name="End | Roma vs. Sporting CP | all | 08-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 7" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | Roma vs. Sporting CP | all | 08-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 7
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939949.ts
-#EXTINF:-1 tvg-id="" tvg-name="End | Manchester United vs. RB Leipzig | all | 08-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 8" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | Manchester United vs. RB Leipzig | all | 08-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 8
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939948.ts
-#EXTINF:-1 tvg-id="" tvg-name="End | Napoli vs. Club Brugge | all | 08-12-2026 | 20:47 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 9" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | Napoli vs. Club Brugge | all | 08-12-2026 | 20:47 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 9
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939947.ts
-#EXTINF:-1 tvg-id="" tvg-name="End | Bayern München vs. Slavia Praha | all | 08-12-2026 | 20:47 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 10" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | Bayern München vs. Slavia Praha | all | 08-12-2026 | 20:47 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 10
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939946.ts
-#EXTINF:-1 tvg-id="" tvg-name="Live | Men's: Canada vs. United States | all | 8K EXCLUSIVE | CA: SOCCER PPV 11" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Live | Men's: Canada vs. United States | all | 8K EXCLUSIVE | CA: SOCCER PPV 11
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939945.ts
-#EXTINF:-1 tvg-id="" tvg-name="End | AEK Athens vs. Galatasaray | all | 08-12-2026 | 20:47 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 12" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | AEK Athens vs. Galatasaray | all | 08-12-2026 | 20:47 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 12
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939944.ts
-#EXTINF:-1 tvg-id="" tvg-name="End | West Ham vs. Middlesbrough | all | 08-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 13" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | West Ham vs. Middlesbrough | all | 08-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 13
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939943.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Seton Hall vs. Rutgers | all | 08-12-2026 | 23:57 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 14" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Seton Hall vs. Rutgers | all | 08-12-2026 | 23:57 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 14
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939942.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 15" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 15
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939941.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 16" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 16
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939940.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 17" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 17
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939939.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 18" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 18
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939938.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 19" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 19
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939937.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 20" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 20
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939936.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 21" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 21
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939935.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 22" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 22
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939934.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 23" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 23
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939933.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 24" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 24
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939932.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 25" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 25
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939931.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 26" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 26
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939930.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 27" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 27
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939929.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 28" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 28
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939928.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 29" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 29
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939927.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 30" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 30
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939926.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 31" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 31
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939925.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 32" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 32
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939924.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 33" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 33
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939923.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 34" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 34
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939922.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 35" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 35
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939921.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 36" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 36
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939920.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 37" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 37
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939919.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 38" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 38
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939918.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 39" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 39
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939917.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 40" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 40
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939916.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 41" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 41
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939915.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 42" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 42
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939914.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 43" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 43
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939913.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 44" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 44
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939912.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 45" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 45
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939911.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 46" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 46
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939910.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 47" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 47
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939909.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 48" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 48
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939908.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 49" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 49
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939907.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 50" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 50
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939906.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 51" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 51
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939905.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 52" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 52
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939904.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 53" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 53
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939903.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 54" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 54
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939902.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 55" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 55
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939901.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 56" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 56
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939900.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 57" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 57
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939899.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 58" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 58
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939898.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 59" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 59
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939897.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 60" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 60
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939896.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 61" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 61
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939895.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 62" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 62
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939894.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 63" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 63
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939893.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 64" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 64
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939892.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 65" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 65
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939891.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 66" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 66
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939890.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 67" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 67
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939889.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 68" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 68
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939888.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 69" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 69
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939887.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 70" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 70
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939886.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 71" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 71
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939885.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 72" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 72
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939884.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 73" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 73
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939883.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 74" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 74
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939882.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 75" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 75
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939881.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 76" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 76
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939880.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 77" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 77
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939879.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 78" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 78
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939878.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 79" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 79
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939877.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 80" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 80
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939876.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 81" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 81
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939875.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 82" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 82
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939874.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 83" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 83
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939873.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 84" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 84
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939872.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 85" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 85
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939871.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 86" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 86
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939870.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 87" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 87
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939869.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 88" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 88
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939868.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 89" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 89
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939867.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 90
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939866.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 91" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 91
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939865.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 92" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 92
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939864.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 93" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 93
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939863.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 94" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 94
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939862.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 95" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 95
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939861.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 96" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 96
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939860.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 97" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 97
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939859.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 98" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 98
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939858.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 99" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 99
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939857.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 100" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 100
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939856.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 101" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 101
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939855.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 102" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 102
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939854.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 103" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 103
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939853.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 104" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 104
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939852.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 105" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 105
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939851.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 106" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 106
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939850.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 107" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 107
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939849.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 108" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 108
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939848.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 109" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 109
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939847.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 110" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 110
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939846.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 111" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 111
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939845.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 112" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 112
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939844.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 113" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 113
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939843.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 114" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 114
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939842.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 115" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 115
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939841.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 116" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 116
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939840.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 117" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 117
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939839.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 118" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 118
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939838.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 119" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 119
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939837.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 120" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 120
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939836.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 121" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 121
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939835.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 122" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 122
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939834.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 123" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 123
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939833.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 124" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 124
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939832.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 125" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 125
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939831.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 126" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 126
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939830.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 127" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 127
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939829.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 128" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 128
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939828.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 129" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 129
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939827.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 130" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 130
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939826.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 131" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 131
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939825.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 132" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 132
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939824.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 133" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 133
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939823.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 134" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 134
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939822.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 135" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 135
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939821.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 136" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 136
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939820.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 137" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 137
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939819.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 138" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 138
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939818.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 139" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 139
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939817.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 140" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 140
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939816.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 141" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 141
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939815.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 142" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 142
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939814.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 143" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 143
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939813.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 144" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 144
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939812.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 145" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 145
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939811.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 146" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 146
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939810.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 147" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 147
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939809.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 148" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 148
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939808.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 149" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 149
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939807.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 150" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 150
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939806.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 151" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 151
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939805.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 152" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 152
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939804.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 153" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 153
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939803.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 154" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 154
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939802.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 155" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 155
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939801.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 156" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 156
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939800.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 157" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 157
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939799.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 158" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 158
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939798.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 159" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 159
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939797.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 160" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 160
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939796.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 161" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 161
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939795.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 162" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 162
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939794.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 163" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 163
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939793.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 164" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 164
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939792.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 165" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 165
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939791.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 166" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 166
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939790.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 167" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 167
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939789.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 168" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 168
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939788.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 169" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 169
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939787.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 170" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 170
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939786.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 171" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 171
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939785.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 172" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 172
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939784.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 173" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 173
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939783.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 174" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 174
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939782.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 175" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 175
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939781.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 176" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 176
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939780.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 177" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 177
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939779.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 178" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 178
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939778.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 179" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 179
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939777.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 180" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 180
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939776.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 181" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 181
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939775.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 182" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 182
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939774.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 183" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 183
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939773.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 184" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 184
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939772.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 185" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 185
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939771.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 186" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 186
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939770.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 187" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 187
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939769.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 188" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 188
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939768.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 189" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 189
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939767.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 190" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 190
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939766.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 191" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 191
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939765.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 192" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 192
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939764.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 193" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 193
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939763.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 194" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 194
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939762.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 195" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 195
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939761.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 196" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 196
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939760.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 197" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 197
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939759.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 198" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 198
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939758.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 199" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 199
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939757.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 200" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 200
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1939756.ts
 #EXTINF:-1 tvg-id="game.1611057" tvg-name="SPORTSCENTRE A @ Dec 8 09:30 :TSN+ 01" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14409.png?ver=39128" group-title="CANADA TSN+ PPV",SPORTSCENTRE A @ Dec 8 09:30 :TSN+ 01
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1611057.ts
 #EXTINF:-1 tvg-id="game.1611056" tvg-name="SC with Jay Onrait A @ Dec 8 10:00 :TSN+ 02" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14409.png?ver=39128" group-title="CANADA TSN+ PPV",SC with Jay Onrait A @ Dec 8 10:00 :TSN+ 02
@@ -6113,13 +5713,13 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1499276.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1499277.ts
 #EXTINF:-1 tvg-id="" tvg-name="BIG BROTHER QUAD VIEW" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14407.png?91697" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",BIG BROTHER QUAD VIEW
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1499278.ts
-#EXTINF:-1 tvg-id="AandE.us" tvg-name="A&E" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1877.jpg?33312" group-title="USA Documentary",A&E
+#EXTINF:-1 tvg-id="AandE.us" tvg-name="A&E" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1877.jpg?33312" group-title="USA DOCUMENTARY",A&E
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325830.ts
 #EXTINF:-1 tvg-id="ACCNetwork.us" tvg-name="ACC NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8230.png?74859" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",ACC NETWORK
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325834.ts
-#EXTINF:-1 tvg-id="AMC.us" tvg-name="AMC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6164.png?84800" group-title="USA Cinema",AMC
+#EXTINF:-1 tvg-id="AMC.us" tvg-name="AMC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6164.png?84800" group-title="USA CINEMA",AMC
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325778.ts
-#EXTINF:-1 tvg-id="AMC.us" tvg-name="AMC PLUS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1114.png?6385" group-title="USA Cinema",AMC PLUS
+#EXTINF:-1 tvg-id="AMC.us" tvg-name="AMC PLUS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1114.png?6385" group-title="USA CINEMA",AMC PLUS
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325934.ts
 #EXTINF:-1 tvg-id="" tvg-name="AMERICA HEROES" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11036.png?16340" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AMERICA HEROES
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325828.ts
@@ -6315,11 +5915,11 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325896.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325900.ts
 #EXTINF:-1 tvg-id="JusticeCentral.us" tvg-name="JUSTICE CENTRAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3252.jpg?88743" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",JUSTICE CENTRAL
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325908.ts
-#EXTINF:-1 tvg-id="LifetimeNetwork.us" tvg-name="LIFETIME" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8213.jpg?31619" group-title="USA Documentary",LIFETIME
+#EXTINF:-1 tvg-id="LifetimeNetwork.us" tvg-name="LIFETIME" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8213.jpg?31619" group-title="USA DOCUMENTARY",LIFETIME
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325815.ts
-#EXTINF:-1 tvg-id="LifetimeMovieNetwork.us" tvg-name="LIFETIME MOVIE NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8213.jpg?90786" group-title="USA Documentary",LIFETIME MOVIE NETWORK
+#EXTINF:-1 tvg-id="LifetimeMovieNetwork.us" tvg-name="LIFETIME MOVIE NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8213.jpg?90786" group-title="USA DOCUMENTARY",LIFETIME MOVIE NETWORK
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325788.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIFETIME REAL WOMEN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8213.jpg?18452" group-title="USA Documentary",LIFETIME REAL WOMEN
+#EXTINF:-1 tvg-id="" tvg-name="LIFETIME REAL WOMEN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8213.jpg?18452" group-title="USA DOCUMENTARY",LIFETIME REAL WOMEN
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325920.ts
 #EXTINF:-1 tvg-id="" tvg-name="LOCAL NOW" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/925.jpg?35651" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",LOCAL NOW
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325892.ts
@@ -6537,7 +6137,7 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325972.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325990.ts
 #EXTINF:-1 tvg-id="HBOLatino.us" tvg-name="HBO LATINO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1916.jpg?29487" group-title="USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HBO LATINO
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/436156.ts
-#EXTINF:-1 tvg-id="AMCThrillers.us" tvg-name="AMC THRILLERS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1988.png?56007" group-title="USA Cinema",AMC THRILLERS
+#EXTINF:-1 tvg-id="AMCThrillers.us" tvg-name="AMC THRILLERS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1988.png?56007" group-title="USA CINEMA",AMC THRILLERS
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/436157.ts
 #EXTINF:-1 tvg-id="HBOZone.us" tvg-name="HBO ZONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8216.jpg?30214" group-title="USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HBO ZONE
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325971.ts

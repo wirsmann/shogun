@@ -70,9 +70,9 @@ def clean(s):
 
 
 def extinf(name, group, logo="", tvg_id=""):
-    group = normalize_group(group)
+    group = clean(normalize_group(group)).upper()
     return (f'#EXTINF:-1 tvg-id="{clean(tvg_id)}" tvg-name="{clean(name)}" '
-            f'tvg-logo="{clean(logo)}" group-title="{clean(group)}",{clean(name)}')
+            f'tvg-logo="{clean(logo)}" group-title="{group}",{clean(name)}')
 
 
 def format_expiry(exp):
@@ -462,7 +462,7 @@ AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS = (
     "CANADA DAZN",
     "CANADA FUBO",
     "CANADA ROGERS SUPER SPORTS PACK",
-    "CANADA SOCCCER",
+    "CANADA SOCCER",
     "CANADA VICTORY"
     "CANADA WEST",
     "CANADA WHL",

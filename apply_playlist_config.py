@@ -167,7 +167,7 @@ def apply_changes(line, changes):
     # The source records the Studio preview guide; players match against the combined XML via tvg-id.
     content = remove_attribute(content, "epg-source")
     if "group_title" in changes:
-        content = set_attribute(content, "group-title", changes["group_title"])
+        content = set_attribute(content, "group-title", changes["group_title"].upper())
     return content + ending
 
 
