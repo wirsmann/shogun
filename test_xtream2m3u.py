@@ -47,11 +47,12 @@ class HiddenGroupTests(unittest.TestCase):
                 self.assertTrue(Xtream2m3u.hidden_group(group, "josh.m3u"))
                 self.assertTrue(Xtream2m3u.hidden_group(group, "mom.m3u"))
                 self.assertFalse(Xtream2m3u.hidden_group(group, "wes.m3u"))
+        self.assertTrue(Xtream2m3u.hidden_group("US| MLS PPV ⁽ᴮᴷ⁾", "josh.m3u"))
+        self.assertFalse(Xtream2m3u.hidden_group("US| MLS PPV ⁽ᴮᴷ⁾", "wes.m3u"))
 
-    def test_flo_filter_matches_only_a_group_prefix(self):
+    def test_flo_filter_matches_anywhere_in_the_group_title(self):
         self.assertTrue(Xtream2m3u.hidden_group("USA FLO COLLEGE PPV", "josh.m3u"))
-        self.assertTrue(Xtream2m3u.hidden_group("  USA FLO RACING PPV", "mom.m3u"))
-        self.assertFalse(Xtream2m3u.hidden_group("SPECIAL USA FLO", "josh.m3u"))
+        self.assertTrue(Xtream2m3u.hidden_group("SPECIAL USA FLO RACING PPV", "mom.m3u"))
 
 
 class TidyNameTests(unittest.TestCase):

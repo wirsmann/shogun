@@ -459,12 +459,12 @@ JOSH_MOM_HIDDEN_GROUP_SUBSTRINGS = (
     "USA 24/7",
     "USA B/R MAX SPORTS",
     "USA BTN+ PPV",
+    "USA FLO",
     "USA GOLF PPV",
     "USA MATCHROOM",
     "USA MLB",
     "USA MLS",
 )
-JOSH_MOM_HIDDEN_GROUP_PREFIXES = ("USA FLO",)
 
 
 def hidden_group(group, playlist=None):
@@ -473,10 +473,12 @@ def hidden_group(group, playlist=None):
         return True
     if os.path.basename(str(playlist or "")).casefold() not in JOSH_MOM_PLAYLISTS:
         return False
-    if any(term.upper() in up for term in JOSH_MOM_HIDDEN_GROUP_SUBSTRINGS):
-        return True
-    return any(up.lstrip().startswith(prefix.upper())
-               for prefix in JOSH_MOM_HIDDEN_GROUP_PREFIXES)
+    normalized = str(tidy_group(group) or "").upper()
+    return any(
+        term.upper() in candidate
+        for term in JOSH_MOM_HIDDEN_GROUP_SUBSTRINGS
+        for candidate in (up, normalized)
+    )
 
 
 # Replace matching text in all emitted live, movie, and series group titles.
