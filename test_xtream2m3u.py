@@ -41,6 +41,7 @@ class HiddenGroupTests(unittest.TestCase):
             "USA MATCHROOM PPV",
             "USA MLB TEAM PPV",
             "USA MLS PPV",
+            "USA NCAAF PPV",
         )
         for group in groups:
             with self.subTest(group=group):

@@ -454,8 +454,8 @@ def foreign_name(name):
 HIDDEN_GROUP_SUBSTRINGS = ("TELEMUNDO NETWORK", " UNIMAS", "UNIVISION",)
 
 # Additional group filters for these playlists only. Update these lists as needed.
-JOSH_MOM_PLAYLISTS = frozenset(("josh.m3u", "mom.m3u"))
-JOSH_MOM_HIDDEN_GROUP_SUBSTRINGS = (
+AGGRESSIVE_FILTER_PLAYLISTS = frozenset(("josh.m3u", "mom.m3u"))
+AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS = (
     "CANADA CBC",
     "CANADA CFL",
     "CANADA DAZN",
@@ -479,10 +479,11 @@ JOSH_MOM_HIDDEN_GROUP_SUBSTRINGS = (
     "USA MATCHROOM",
     "USA MAX PPV",
     "USA MIAMI",
+    "USA MLB",
     "USA MILB",
     "USA MLS",
     "USA NBA",
-    "USA NBC"
+    "USA NBC",
     "USA NCAA",
     "USA NETFLIX",
     "USA NEWS",
@@ -504,7 +505,7 @@ JOSH_MOM_HIDDEN_GROUP_SUBSTRINGS = (
     "USA UFC",
     "USA VIAPLAY",
     "USA WNBA",
-    "USA HULU"
+    "USA HULU",
 )
 
 
@@ -512,12 +513,12 @@ def hidden_group(group, playlist=None):
     up = str(group or "").upper()
     if any(term.upper() in up for term in HIDDEN_GROUP_SUBSTRINGS if term):
         return True
-    if os.path.basename(str(playlist or "")).casefold() not in JOSH_MOM_PLAYLISTS:
+    if os.path.basename(str(playlist or "")).casefold() not in AGGRESSIVE_FILTER_PLAYLISTS:
         return False
     normalized = str(tidy_group(group) or "").upper()
     return any(
         term.upper() in candidate
-        for term in JOSH_MOM_HIDDEN_GROUP_SUBSTRINGS
+        for term in AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS
         for candidate in (up, normalized)
     )
 
