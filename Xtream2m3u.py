@@ -535,6 +535,10 @@ GROUP_REPLACEMENTS = {
     "UK|": "UK",
 }
 
+GROUP_ALIASES = {
+    "CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ": "CANADA GENERAL",
+}
+
 # Live channel names to move into corrected group suffixes.
 CHANNEL_GROUP_MOVES = {
     "Documentary": ("A&E", "ABC SPARK", "LIFETIME"),
@@ -543,9 +547,17 @@ CHANNEL_GROUP_MOVES = {
 }
 
 
+def normalize_group(group):
+    value = str(group or "").strip()
+    for alias, normalized in GROUP_ALIASES.items():
+        if value.casefold() == alias.casefold():
+            return normalized
+    return value or group
+
+
 def tidy_group(group):
     # "CA| GENERAL EN" -> "CA| GENERAL"
-    result = re.sub(r"\s+EN\s*$", "", str(group or ""), flags=re.I).strip()
+    result = re.sub(r"\s+EN\s*$", "", str(normalize_group(group) or ""), flags=re.I).strip()
     for old, new in GROUP_REPLACEMENTS.items():
         result = result.replace(old, new)
     return result or group
@@ -666,7 +678,10 @@ def is_separator(name):
 
 def cat_map(base, user, pw, action):
     try:
-        return {str(c["category_id"]): c["category_name"] for c in api(base, user, pw, action) or []}
+        return {
+            str(c["category_id"]): normalize_group(c["category_name"])
+            for c in api(base, user, pw, action) or []
+        }
     except Exception:
         return {}
 

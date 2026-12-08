@@ -19,6 +19,11 @@ class TidyGroupTests(unittest.TestCase):
         with patch.dict(Xtream2m3u.GROUP_REPLACEMENTS, {"NZ|": "NEW ZEALAND"}):
             self.assertEqual(Xtream2m3u.tidy_group("NZ| SPORTS"), "NEW ZEALAND SPORTS")
 
+    def test_group_alias_is_normalized_before_other_group_rules(self):
+        source = "CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+        self.assertEqual(Xtream2m3u.normalize_group(source), "CANADA GENERAL")
+        self.assertEqual(Xtream2m3u.tidy_group(source), "CANADA GENERAL")
+
     def test_channel_group_moves_keep_the_source_country(self):
         examples = (
             ("A&E", "USA ENTERTAINMENT", "USA Documentary"),
