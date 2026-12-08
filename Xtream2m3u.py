@@ -461,21 +461,23 @@ AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS = (
     "CANADA DAZN",
     "CANADA FUBO",
     "CANADA ROGERS SUPER SPORTS PACK",
+    "CANADA SOCCCER",
     "CANADA VICTORY"
     "CANADA WEST",
     "CANADA WHL",
+    "USA 24/7",
     "USA ABC",
     "USA APPLE",
     "USA BALLY SPORTS",
+    "USA B/R MAX SPORTS",
+    "USA BTN+",
     "USA CBS",
     "USA CW",
     "USA FIFA",
-    "USA FOX",
-    "USA 24/7",
-    "USA B/R MAX SPORTS",
-    "USA BTN+",
     "USA FLO",
+    "USA FOX",
     "USA GOLF",
+    "USA HULU",
     "USA MATCHROOM",
     "USA MAX PPV",
     "USA MIAMI",
@@ -505,7 +507,7 @@ AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS = (
     "USA UFC",
     "USA VIAPLAY",
     "USA WNBA",
-    "USA HULU",
+    
 )
 
 
@@ -533,6 +535,13 @@ GROUP_REPLACEMENTS = {
     "UK|": "UK",
 }
 
+# Live channel names to move into corrected group suffixes.
+CHANNEL_GROUP_MOVES = {
+    "Documentary": ("A&E", "ABC SPARK", "LIFETIME"),
+    "Cinema": ("AMC", "CRAVE1", "CRAVE2", "CRAVE3", "CRAVE4"),
+    "News": ("CNBC", "CNN", "CP24", "CPAC"),
+}
+
 
 def tidy_group(group):
     # "CA| GENERAL EN" -> "CA| GENERAL"
@@ -540,6 +549,20 @@ def tidy_group(group):
     for old, new in GROUP_REPLACEMENTS.items():
         result = result.replace(old, new)
     return result or group
+
+
+def move_channel_group(name, group):
+    normalized_group = tidy_group(group)
+    country = re.match(r"^\s*(USA|CANADA)(?=\s|$)", str(normalized_group), re.I)
+    if not country:
+        return normalized_group
+
+    channel_name = str(name or "").strip().upper()
+    for suffix, channel_prefixes in CHANNEL_GROUP_MOVES.items():
+        if any(re.match(re.escape(prefix) + r"(?=$|[^A-Z0-9])", channel_name)
+               for prefix in channel_prefixes):
+            return country.group(1).upper() + " " + suffix
+    return normalized_group
 
 
 # ---------------------------------------------------------------- filters
@@ -788,7 +811,7 @@ def main():
             tvg_id = f"game.{s['stream_id']}"
             game_chans.append((tvg_id, show, s.get("stream_icon"), game_groups[group.upper()]))
         out = adult_lines if is_adult(group) else lines
-        out.append(extinf(show, tidy_group(group), s.get("stream_icon"), tvg_id))
+        out.append(extinf(show, move_channel_group(show, group), s.get("stream_icon"), tvg_id))
         out.append(f"{base}/live/{U}/{P}/{s['stream_id']}.{a.format}")
         if s.get("epg_channel_id") and tvg_id == s.get("epg_channel_id"):
             epg_ids.add(str(s["epg_channel_id"]).lower())

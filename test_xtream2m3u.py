@@ -19,6 +19,31 @@ class TidyGroupTests(unittest.TestCase):
         with patch.dict(Xtream2m3u.GROUP_REPLACEMENTS, {"NZ|": "NEW ZEALAND"}):
             self.assertEqual(Xtream2m3u.tidy_group("NZ| SPORTS"), "NEW ZEALAND SPORTS")
 
+    def test_channel_group_moves_keep_the_source_country(self):
+        examples = (
+            ("A&E", "USA ENTERTAINMENT", "USA Documentary"),
+            ("ABC Spark", "CA| CANADA GENERAL", "CANADA Documentary"),
+            ("LifeTime", "CANADA GENERAL 2", "CANADA Documentary"),
+            ("AMC", "USA ENTERTAINMENT", "USA Cinema"),
+            ("crave3", "CANADA GENERAL", "CANADA Cinema"),
+            ("CNN", "USA GENERAL", "USA News"),
+            ("CP24 BACKUP", "CANADA GENERAL", "CANADA News"),
+            ("CPAC", "CANADA GENERAL 2", "CANADA News"),
+        )
+        for name, group, expected in examples:
+            with self.subTest(name=name, group=group):
+                self.assertEqual(Xtream2m3u.move_channel_group(name, group), expected)
+
+    def test_channel_group_moves_ignore_unlisted_channels_and_countries(self):
+        self.assertEqual(
+            Xtream2m3u.move_channel_group("PRIME: CHAOS ON CAM BY A&E", "USA PRIME"),
+            "USA PRIME",
+        )
+        self.assertEqual(
+            Xtream2m3u.move_channel_group("CNN", "UK NEWS"),
+            "UK NEWS",
+        )
+
 
 class HiddenGroupTests(unittest.TestCase):
     def test_hides_matching_group_substrings_case_insensitively(self):
