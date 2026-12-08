@@ -453,10 +453,30 @@ def foreign_name(name):
 # Add more strings here to hide additional groups.
 HIDDEN_GROUP_SUBSTRINGS = ("TELEMUNDO NETWORK", " UNIMAS", "UNIVISION",)
 
+# Additional group filters for these playlists only. Update these lists as needed.
+JOSH_MOM_PLAYLISTS = frozenset(("josh.m3u", "mom.m3u"))
+JOSH_MOM_HIDDEN_GROUP_SUBSTRINGS = (
+    "USA 24/7",
+    "USA B/R MAX SPORTS",
+    "USA BTN+ PPV",
+    "USA GOLF PPV",
+    "USA MATCHROOM",
+    "USA MLB",
+    "USA MLS",
+)
+JOSH_MOM_HIDDEN_GROUP_PREFIXES = ("USA FLO",)
 
-def hidden_group(group):
+
+def hidden_group(group, playlist=None):
     up = str(group or "").upper()
-    return any(term.upper() in up for term in HIDDEN_GROUP_SUBSTRINGS if term)
+    if any(term.upper() in up for term in HIDDEN_GROUP_SUBSTRINGS if term):
+        return True
+    if os.path.basename(str(playlist or "")).casefold() not in JOSH_MOM_PLAYLISTS:
+        return False
+    if any(term.upper() in up for term in JOSH_MOM_HIDDEN_GROUP_SUBSTRINGS):
+        return True
+    return any(up.lstrip().startswith(prefix.upper())
+               for prefix in JOSH_MOM_HIDDEN_GROUP_PREFIXES)
 
 
 # Replace matching text in all emitted live, movie, and series group titles.
@@ -632,7 +652,7 @@ def main():
         drop.append("uk")
 
     def keep_live(group):
-        if hidden_group(group) or excluded(group, drop) or is_french_canada(group):
+        if hidden_group(group, a.output) or excluded(group, drop) or is_french_canada(group):
             return False
         if a.all:
             return True
@@ -643,7 +663,7 @@ def main():
     def keep_vod(group):
         # Movie/series categories: keep only VOD_ALLOW names, minus VOD_DENY
         up = str(group or "").upper()
-        if hidden_group(group):
+        if hidden_group(group, a.output):
             return False
         if is_adult(group):
             return a.keep_adult  # adult categories: only with --keep-adult
@@ -703,7 +723,7 @@ def main():
     for s in live:
         name = clean(s.get("name"))
         group = cats.get(str(s.get("category_id")), "Live")
-        if hidden_group(group):
+        if hidden_group(group, a.output):
             continue
         if adult(group):  # adult filtering looks at the category only
             continue

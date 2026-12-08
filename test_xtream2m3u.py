@@ -32,6 +32,27 @@ class HiddenGroupTests(unittest.TestCase):
                           ("TELEMUNDO NETWORK", "LOCAL SPORTS")):
             self.assertTrue(Xtream2m3u.hidden_group("US LOCAL SPORTS HD"))
 
+    def test_josh_and_mom_filters_apply_only_to_their_playlists(self):
+        groups = (
+            "USA 24/7 ACTION",
+            "USA B/R MAX SPORTS PPV",
+            "USA BTN+ PPV",
+            "USA GOLF PPV",
+            "USA MATCHROOM PPV",
+            "USA MLB TEAM PPV",
+            "USA MLS PPV",
+        )
+        for group in groups:
+            with self.subTest(group=group):
+                self.assertTrue(Xtream2m3u.hidden_group(group, "josh.m3u"))
+                self.assertTrue(Xtream2m3u.hidden_group(group, "mom.m3u"))
+                self.assertFalse(Xtream2m3u.hidden_group(group, "wes.m3u"))
+
+    def test_flo_filter_matches_only_a_group_prefix(self):
+        self.assertTrue(Xtream2m3u.hidden_group("USA FLO COLLEGE PPV", "josh.m3u"))
+        self.assertTrue(Xtream2m3u.hidden_group("  USA FLO RACING PPV", "mom.m3u"))
+        self.assertFalse(Xtream2m3u.hidden_group("SPECIAL USA FLO", "josh.m3u"))
+
 
 class TidyNameTests(unittest.TestCase):
     def test_removes_quality_and_region_markers(self):
