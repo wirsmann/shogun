@@ -94,7 +94,7 @@ Write-Host "Created wes.m3u from strong.m3u; strong.m3u remains the unedited bas
 $PlaylistEdits = Join-Path $Repo "edits.json"
 if (Test-Path -LiteralPath $PlaylistEdits) {
     $Playlists = @(Get-ChildItem -LiteralPath $Repo -Filter "*.m3u" -File |
-        Where-Object { $_.Name -ine "strong.m3u" } |
+        Where-Object { $_.Name -ine "strong.m3u" -and $_.Name -ine "test.m3u" } |
         Sort-Object Name)
     if ($Playlists.Count -eq 0) {
         Write-Host "Can't apply $PlaylistEdits because no M3U playlists were found." -ForegroundColor Red
@@ -112,6 +112,23 @@ if (Test-Path -LiteralPath $PlaylistEdits) {
 } else {
     Write-Host "No edits.json found; leaving the generated playlists unchanged." -ForegroundColor Yellow
 }
+
+# ------------------------------------------------------------ create the local test playlist from the edited Josh playlist
+$JoshPlaylist = Join-Path $Repo "josh.m3u"
+$TestPlaylist = Join-Path $Repo "test.m3u"
+if (-not (Test-Path -LiteralPath $JoshPlaylist -PathType Leaf)) {
+    Write-Host "Can't create $TestPlaylist; Josh's playlist is missing: $JoshPlaylist" -ForegroundColor Red
+    exit 1
+}
+
+try {
+    Copy-Item -LiteralPath $JoshPlaylist -Destination $TestPlaylist -Force -ErrorAction Stop
+}
+catch {
+    Write-Host "Couldn't create $TestPlaylist from $JoshPlaylist`: $($_.Exception.Message)" -ForegroundColor Red
+    exit 1
+}
+Write-Host "Created test.m3u from the edited josh.m3u." -ForegroundColor Green
 
 # ------------------------------------------------------------ publish EPG source
 $EPGSource = Join-Path $Repo "EPG.xml"
