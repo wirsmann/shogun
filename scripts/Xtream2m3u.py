@@ -486,7 +486,7 @@ HIDDEN_GROUP_SUBSTRINGS = ("TELEMUNDO NETWORK", " UNIMAS", "UNIVISION",
 # Live channel names containing one of these complete words/phrases are removed.
 # Add exact channel names to the exception set to keep them.
 CHANNEL_NAME_REMOVAL_TERMS = (
-    "ADDIK TV", "APTN", "CANAL D", "CINEPOP", "OMNI", "EVASION", "ECRAN", "FRISSON",
+    "ADDIK TV", "APTN", "BIG BROTHER", "CANAL D", "CINEPOP", "OMNI", "EVASION", "ECRAN", "FRISSON",
     "ICI MONTREAL", "ICI RDI", "ICI VANCOUVER", "LCN", "MIRACLE", "PRISE 2",
     "RDS", "SERIES", "TELE QUEBEC", "TELE TOON FRENCH", "TELEMAGINO", "TFO",
     "TSC", "TV5 QUEBEC", "TVA", "UNIS TV", "UNIVISION", "VIE", "VRAK TV",
@@ -605,14 +605,15 @@ GROUP_REPLACEMENTS = {
     "UK|": "UK",
     "CANADA CINEMA": "CANADA MOVIES",   # provider's "CA| CINEMA EN"
     "USA CINEMA TV SHOWS": "USA 24/7 TV SHOWS",   # one show per channel; hidden in family playlists
+    "CANADA GENERAL": "CANADA ENTERTAINMENT",     # provider's "CA| GENERAL EN"; matches USA
 }
 
 GROUP_ALIASES = {
-    "CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ": "CANADA GENERAL",
+    "CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ": "CANADA ENTERTAINMENT",
 }
 
 # Live channels moved into "<COUNTRY> <category>" (see MOVE_SKIP_GROUPS below
-# for groups that are left alone), e.g. "HGTV" in CANADA GENERAL -> CANADA LIFESTYLE.
+# for groups that are left alone), e.g. "HGTV" in CANADA ENTERTAINMENT -> CANADA DOCUMENTARY.
 # Names match from the START of the channel name, on a whole word: "TMN" matches
 # "TMN 1" but not "TMNT", and "WILD TV" never matches "MINNESOTA WILD".
 # The first category that matches wins, so order matters (Movies is before
@@ -650,7 +651,7 @@ CHANNEL_GROUP_MOVES = {
                     "SMITHSONIAN", "DOCUMENTARY", "RT DOCUMENTARY", "DESTINATION AMERICA",
                     "MILITARY HISTORY", "AMERICA HEROES"),
     # Drama/entertainment channels: back to the country's general group
-    # (CANADA GENERAL / USA ENTERTAINMENT) wherever the provider filed them.
+    # (CANADA ENTERTAINMENT / USA ENTERTAINMENT) wherever the provider filed them.
     "General": ("LIFETIME", "ABC SPARK", "FOX SOUL", "FX", "FXX", "SHOWCASE", "ADULT SWIM",
                 "CTV DRAMA", "CTV COMEDY", "CTV SCIFI", "SPIKE", "FETV", "START TV",
                 "VISION", "INSP", "BYU TV"),
@@ -705,14 +706,15 @@ MOVE_TARGETS = {
     "USA FOX": "USA FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
     "USA CW": "USA CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
     "USA US LOCALS": "USA LOCALS",
-    # US networks/stations carried on Canadian cable stay in CANADA GENERAL
-    "CANADA ABC": "CANADA GENERAL",
-    "CANADA CBS": "CANADA GENERAL",
-    "CANADA NBC": "CANADA GENERAL",
-    "CANADA FOX": "CANADA GENERAL",
-    "CANADA CW": "CANADA GENERAL",
-    "CANADA US LOCALS": "CANADA GENERAL",
-    "CANADA 24/7": "CANADA GENERAL",
+    "CANADA GENERAL": "CANADA ENTERTAINMENT",
+    # US networks/stations carried on Canadian cable stay in CANADA ENTERTAINMENT
+    "CANADA ABC": "CANADA ENTERTAINMENT",
+    "CANADA CBS": "CANADA ENTERTAINMENT",
+    "CANADA NBC": "CANADA ENTERTAINMENT",
+    "CANADA FOX": "CANADA ENTERTAINMENT",
+    "CANADA CW": "CANADA ENTERTAINMENT",
+    "CANADA US LOCALS": "CANADA ENTERTAINMENT",
+    "CANADA 24/7": "CANADA ENTERTAINMENT",
 }
 
 _MOVE_PATTERNS = tuple(

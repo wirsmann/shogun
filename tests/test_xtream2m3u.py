@@ -12,7 +12,7 @@ import Xtream2m3u
 class TidyGroupTests(unittest.TestCase):
     def test_replaces_country_prefixes_in_group_titles(self):
         examples = {
-            "CA| GENERAL EN": "CANADA GENERAL",
+            "CA| GENERAL EN": "CANADA ENTERTAINMENT",
             "US| SPORTS": "USA SPORTS",
             "UK| NEWS": "UK NEWS",
         }
@@ -26,9 +26,9 @@ class TidyGroupTests(unittest.TestCase):
 
     def test_group_alias_is_normalized_before_other_group_rules(self):
         source = "CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
-        self.assertEqual(Xtream2m3u.normalize_group(source), "CANADA GENERAL")
-        self.assertEqual(Xtream2m3u.tidy_group(source), "CANADA GENERAL")
-        self.assertIn('group-title="CANADA GENERAL"', Xtream2m3u.extinf("Channel", source))
+        self.assertEqual(Xtream2m3u.normalize_group(source), "CANADA ENTERTAINMENT")
+        self.assertEqual(Xtream2m3u.tidy_group(source), "CANADA ENTERTAINMENT")
+        self.assertIn('group-title="CANADA ENTERTAINMENT"', Xtream2m3u.extinf("Channel", source))
         self.assertIn('group-title="CANADA DOCUMENTARY"',
                       Xtream2m3u.extinf("Channel", "CANADA Documentary"))
 
@@ -37,21 +37,21 @@ class TidyGroupTests(unittest.TestCase):
         with patch.object(Xtream2m3u, "api", return_value=[category]):
             self.assertEqual(
                 Xtream2m3u.cat_map("server", "user", "password", "categories"),
-                {"1": "CANADA GENERAL"},
+                {"1": "CANADA ENTERTAINMENT"},
             )
 
     def test_channel_group_moves_keep_the_source_country(self):
         examples = (
             ("A&E", "USA ENTERTAINMENT", "USA Documentary"),
-            ("ABC Spark", "CA| CANADA GENERAL", "CANADA General"),
-            ("LifeTime", "CANADA GENERAL 2", "CANADA General"),
+            ("ABC Spark", "CA| CANADA GENERAL", "CANADA ENTERTAINMENT"),
+            ("LifeTime", "CANADA GENERAL 2", "CANADA ENTERTAINMENT"),
             ("AMC", "USA ENTERTAINMENT", "USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"),
             ("crave3", "CANADA GENERAL", "CANADA Movies"),
             ("CNN", "USA GENERAL", "USA NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"),
             ("CP24 BACKUP", "CANADA GENERAL", "CANADA News"),
             ("HGTV", "CA| GENERAL EN", "CANADA DOCUMENTARY"),
             ("BBC WORLD NEWS", "CA| DOCUMENTARY EN", "CANADA News"),
-            ("LIFETIME", "CA| DOCUMENTARY EN", "CANADA General"),
+            ("LIFETIME", "CA| DOCUMENTARY EN", "CANADA ENTERTAINMENT"),
             ("LIFETIME", "USA DOCUMENTARY", "USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"),
             ("ANIMAL PLANET", "CA| DOCUMENTARY EN", "CANADA Documentary"),
             ("TMN 1", "CA| GENERAL EN", "CANADA Movies"),
