@@ -1,0 +1,515 @@
+#!/usr/bin/env python3
+"""
+build.py - one run builds every playlist and the combined TV guide.
+
+    python build.py                 build everything, copy to the web root
+    python build.py --no-publish    build into the repo folder only
+    python build.py --epg-report    also write WebGrabDuplicates.csv
+
+How it works
+  1. Log in with the Main account and download the live channel list ONCE.
+     All accounts are on the same server with the same catalogue, so the
+     other playlists reuse that download and only swap in their own login.
+  2. Filter it into the baseline (strong.m3u, unedited).
+  3. For each playlist in PLAYLISTS: apply the extra "family" filters if the
+     name is in Xtream2m3u.AGGRESSIVE_FILTER_PLAYLISTS, apply edits.json,
+     write it with that account's login in the stream URLs.
+  4. Build EPG.xml: WebGrab guides first, then the generated sports/PPV
+     event listings, then (optionally) the vendor's guide for anything
+     WebGrab doesn't cover. Duplicates and broken entries are dropped.
+
+Filters and name clean-up still live in Xtream2m3u.py; Channel Studio edits
+are still read from edits.json. Logins come from accounts.csv
+(Name,Server,User,Pass - any other columns are ignored).
+
+Only uses the Python standard library.
+"""
+import argparse
+import concurrent.futures
+import csv
+import glob
+import gzip
+import json
+import os
+import re
+import shutil
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+import Xtream2m3u as X
+import apply_playlist_config as APC
+
+HERE = Path(__file__).resolve().parent
+
+# ------------------------------------------------------------------ settings
+# playlist file -> account Name in accounts.csv.
+# josh/mom/test/tom get the extra group filters because they are listed in
+# AGGRESSIVE_FILTER_PLAYLISTS in Xtream2m3u.py; wes.m3u does not.
+PLAYLISTS = {
+    "wes.m3u": "Main",
+    "test.m3u": "Main",
+    "josh.m3u": "Josh",
+    "mom.m3u": "Mom",
+    "tom.m3u": "Tom",
+}
+MAIN_ACCOUNT = "Main"
+BASELINE = "strong.m3u"            # unedited Main playlist; set to None to stop writing it
+ACCOUNTS_FILE = HERE / "accounts.csv"
+EDITS_FILE = HERE / "edits.json"
+REMOVED_REPORT = HERE / "removed_channels.csv"
+EPG_FILE = HERE / "EPG.xml"
+STREAM_FORMAT = "ts"               # or "m3u8"
+
+# Live filter (same as the old "--no-uk" runs): US + Canada + sports, no UK.
+COUNTRIES = ["us", "ca"]
+EXCLUDE = [c.strip() for c in X.DEFAULT_EXCLUDE.split(",") if c.strip()] + ["uk"]
+KEEP_SPORTS = True
+
+# TV guide sources
+WEBGRAB_GUIDES = r"\\ragnar\f\WebGrabFiles\list*\guide.xml"
+# Extra XMLTV files merged after WebGrab. temp900.xml was being picked up by
+# the old BuildEPG.ps1 from the Temp folder; delete this line if it's stale.
+EXTRA_GUIDES = [r"\\ragnar\f\Temp\temp900.xml"]
+# The vendor's xmltv.php currently has channel names but no programmes, so
+# it adds nothing. Turn on if that changes.
+USE_VENDOR_EPG = False
+VENDOR_EPG_CACHE = HERE / "EPGStrong.xml"
+# True = only keep guide channels used by a playlist (much smaller file).
+# False = keep everything (what the old merge did; needed if you map guide
+# channels by hand in TiviMate).
+TRIM_EPG = False
+
+WEBROOT = r"\\ragnar\f\wwwroot"    # files are copied here after building
+SIZE_WARN_MB = 25
+
+
+def log(msg=""):
+    print(msg, flush=True)
+
+
+# ------------------------------------------------------------------ accounts
+def load_accounts():
+    if not ACCOUNTS_FILE.exists():
+        sys.exit(f"Can't find {ACCOUNTS_FILE} (columns: Name,Server,User,Pass)")
+    rows = {}
+    with open(ACCOUNTS_FILE, encoding="utf-8-sig", newline="") as f:
+        for r in csv.DictReader(f):
+            name = (r.get("Name") or "").strip()
+            if not name or name.startswith("#"):
+                continue
+            server = (r.get("Server") or "").strip().rstrip("/")
+            if server and not server.startswith("http"):
+                server = "http://" + server
+            rows[name.casefold()] = {
+                "name": name, "server": server,
+                "user": (r.get("User") or "").strip(), "pw": (r.get("Pass") or "").strip(),
+            }
+    return rows
+
+
+def api_retry(base, user, pw, action=None, tries=3, **extra):
+    for attempt in range(tries):
+        try:
+            return X.api(base, user, pw, action, **extra)
+        except Exception:
+            if attempt == tries - 1:
+                raise
+            time.sleep(3 * (attempt + 1))
+
+
+def check_login(acct):
+    """Returns (ok, message). One small API call."""
+    try:
+        info = api_retry(acct["server"], acct["user"], acct["pw"])
+    except Exception as e:
+        return False, f"couldn't reach server ({e})"
+    ui = info.get("user_info", {}) if isinstance(info, dict) else {}
+    if str(ui.get("auth")) != "1":
+        return False, "login failed"
+    return True, f"{ui.get('status')}, expires {X.format_expiry(ui.get('exp_date'))}"
+
+
+# ------------------------------------------------------------------ playlists
+def build_baseline(cats, live):
+    """Filter the Main account's channel list. Mirrors Xtream2m3u.main()."""
+    entries, removed, game_chans = [], [], []
+    seen = set()
+    game_groups = {g.upper(): label for g, label in X.GAME_EPG_GROUPS.items()}
+    for s in live:
+        name = X.clean(s.get("name"))
+        group = cats.get(str(s.get("category_id")), "Live")
+        rule = X.channel_name_removal_rule(name)
+        if rule:
+            removed.append((name, group, rule))
+            continue
+        if (X.hidden_group(group, BASELINE) or X.is_adult(group) or X.is_separator(name)
+                or X.foreign_name(name) or X.excluded(group, EXCLUDE)
+                or X.is_french_canada(group)):
+            continue
+        if not (X.country_of(group, COUNTRIES) or (KEEP_SPORTS and X.is_sports(group))):
+            continue
+        key = (group.lower(), name.lower())
+        if key in seen:
+            continue
+        seen.add(key)
+        tvg_id = s.get("epg_channel_id")
+        show = X.tidy_name(name)
+        if group.upper() in game_groups:
+            tvg_id = f"game.{s['stream_id']}"
+            game_chans.append((tvg_id, show, s.get("stream_icon"), game_groups[group.upper()]))
+        entries.append({
+            "group": group,
+            "extinf": X.extinf(show, X.move_channel_group(show, group), s.get("stream_icon"), tvg_id),
+            "path": f"{s['stream_id']}.{STREAM_FORMAT}",
+        })
+    return entries, removed, game_chans
+
+
+def render(entries, acct, playlist_name):
+    q = urllib.parse.quote
+    prefix = f"{acct['server']}/live/{q(acct['user'], safe='')}/{q(acct['pw'], safe='')}/"
+    lines = []
+    for e in entries:
+        if playlist_name and X.hidden_group(e["group"], playlist_name):
+            continue
+        lines.append(e["extinf"])
+        lines.append(prefix + e["path"])
+    return lines
+
+
+def load_edits():
+    if not EDITS_FILE.exists():
+        log("No edits.json - playlists are left as generated.")
+        return None
+    config = json.loads(EDITS_FILE.read_text(encoding="utf-8-sig"))
+    target = config.get("playlist")
+    edits = APC.validate_config(config, Path(target if target and target != "*" else "any.m3u"))
+    return config, edits
+
+
+def apply_edits(lines, edit_bundle, playlist_name):
+    """In-memory version of apply_playlist_config.apply_config."""
+    if not edit_bundle:
+        return 0, 0
+    config, edits = edit_bundle
+    if config["playlist"] != "*" and config["playlist"].casefold() != playlist_name.casefold():
+        return 0, 0
+    identities = APC.playlist_identities(lines)
+    removals, applied, missing = [], 0, 0
+    for entry, (identity, changes, remove) in zip(config["channels"], edits):
+        i = identities.get(identity)
+        if i is None:
+            missing += 1
+            continue
+        applied += 1
+        if remove:
+            removals.append((i, APC.channel_stream_line(lines, i)))
+            continue
+        line = APC.apply_changes(lines[i], changes)
+        lines[i] = APC.set_attribute(line, "channel-studio-id", entry["id"])
+    for start, end in sorted(removals, reverse=True):
+        del lines[start:end + 1]
+    return applied, missing
+
+
+def write_text(path, text):
+    tmp = Path(str(path) + ".tmp")
+    tmp.write_text(text, encoding="utf-8", newline="\n")
+    os.replace(tmp, path)
+
+
+def write_playlist(path, lines):
+    write_text(path, "#EXTM3U\n" + "\n".join(lines) + "\n")
+
+
+TVG_ID_RE = re.compile(r'tvg-id="([^"]*)"')
+
+
+# ------------------------------------------------------------------ TV guide
+CHAN_RE = re.compile(rb"<channel\b[^>]*?(?:/>|>.*?</channel\s*>)", re.S)
+PROG_RE = re.compile(rb"<programme\b[^>]*?(?:/>|>.*?</programme\s*>)", re.S)
+ID_RE = re.compile(rb"""\bid\s*=\s*(["'])(.*?)\1""", re.S)
+CHANNEL_ATTR_RE = re.compile(rb"""\bchannel\s*=\s*(["'])(.*?)\1""", re.S)
+START_RE = re.compile(rb"""\bstart\s*=\s*(["'])(.*?)\1""")
+STOP_RE = re.compile(rb"""\bstop\s*=\s*(["'])(.*?)\1""")
+TV_RE = re.compile(rb"<tv\b([^>]*)>")
+
+
+def _attr(regex, head):
+    m = regex.search(head)
+    return m.group(2).strip() if m else b""
+
+
+def _times_ok(start, stop):
+    if len(start) < 14 or not start[:14].isdigit():
+        return False
+    if not stop:
+        return True
+    if len(stop) >= 14 and stop[:14].isdigit() and start[14:].strip() == stop[14:].strip():
+        return stop[:14] > start[:14]            # same time zone: plain compare
+    a, b = X.xmltv_time(start.decode()), X.xmltv_time(stop.decode())
+    return bool(a and b and b > a)
+
+
+class Guide:
+    def __init__(self):
+        self.channels = {}      # low id -> (raw id, xml bytes)
+        self.programmes = []    # (low id, raw channel attr, xml bytes)
+        self.prog_keys = set()
+        self.tv_attrs = b' generator-info-name="build.py"'
+        self.dupes = []         # (type, channel, start, source) for --epg-report
+
+    def add(self, data, source, skip_ids=frozenset()):
+        """Add one XMLTV document. Returns the set of channel ids it declared."""
+        declared = set()
+        added_c = added_p = 0
+        for m in CHAN_RE.finditer(data):
+            block = m.group(0)
+            raw = _attr(ID_RE, block[:block.find(b">") + 1])
+            low = raw.lower()
+            if not raw or low in skip_ids:
+                continue
+            declared.add(low)
+            if low in self.channels:
+                self.dupes.append(("Channel", raw, b"", source))
+                continue
+            self.channels[low] = (raw, block)
+            added_c += 1
+        for m in PROG_RE.finditer(data):
+            block = m.group(0)
+            head = block[:block.find(b">") + 1]
+            raw = _attr(CHANNEL_ATTR_RE, head)
+            low = raw.lower()
+            if not raw or low in skip_ids:
+                continue
+            start, stop = _attr(START_RE, head), _attr(STOP_RE, head)
+            if not _times_ok(start, stop):
+                continue
+            key = (low, start[:14])
+            if key in self.prog_keys:
+                self.dupes.append(("Programme", raw, start, source))
+                continue
+            self.prog_keys.add(key)
+            self.programmes.append((low, raw, block))
+            added_p += 1
+        return declared, added_c, added_p
+
+    def write(self, path, keep_ids=None):
+        used = {low for low, _, _ in self.programmes if low in self.channels}
+        if keep_ids is not None:
+            used &= keep_ids
+        tmp = Path(str(path) + ".tmp")
+        progs = 0
+        with open(tmp, "wb") as out:
+            out.write(b'<?xml version="1.0" encoding="UTF-8"?>\n<tv' + self.tv_attrs + b">\n")
+            for low, (raw, block) in self.channels.items():
+                if low in used:
+                    out.write(block.strip() + b"\n")
+            for low, raw_chan, block in self.programmes:
+                if low not in used:
+                    continue
+                declared = self.channels[low][0]
+                if raw_chan != declared:   # make the case match the channel exactly
+                    block = CHANNEL_ATTR_RE.sub(
+                        lambda m: b'channel="' + declared + b'"', block, count=1)
+                out.write(block.strip() + b"\n")
+                progs += 1
+            out.write(b"</tv>\n")
+        os.replace(tmp, path)
+        return len(used), progs
+
+
+def read_xml_bytes(path):
+    with open(path, "rb") as f:
+        data = f.read()
+    if data[:2] == b"\x1f\x8b":
+        data = gzip.decompress(data)
+    return data
+
+
+def download_vendor_epg(acct):
+    """Save xmltv.php to VENDOR_EPG_CACHE. Falls back to the last good copy."""
+    params = urllib.parse.urlencode({"username": acct["user"], "password": acct["pw"]})
+    url = f"{acct['server']}/xmltv.php?{params}"
+    for attempt, wait in enumerate((0, 20, 60)):
+        time.sleep(wait)
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": X.UA})
+            with urllib.request.urlopen(req, timeout=180) as r:
+                data = r.read()
+            if data[:2] == b"\x1f\x8b":
+                data = gzip.decompress(data)
+            tmp = Path(str(VENDOR_EPG_CACHE) + ".tmp")
+            tmp.write_bytes(data)
+            os.replace(tmp, VENDOR_EPG_CACHE)
+            return data, "downloaded"
+        except Exception as e:
+            last = e
+    if VENDOR_EPG_CACHE.exists():
+        return read_xml_bytes(VENDOR_EPG_CACHE), f"download failed ({last}); using last saved copy"
+    return None, f"download failed ({last})"
+
+
+def guide_files():
+    def num(p):
+        m = re.search(r"list(\d+)", p, re.I)
+        return int(m.group(1)) if m else 10**9
+    files = sorted(glob.glob(WEBGRAB_GUIDES), key=num)
+    files += [p for p in EXTRA_GUIDES if os.path.exists(p)]
+    return files
+
+
+def build_epg(game_chans, vendor_future, keep_ids, report):
+    t0 = time.time()
+    g = Guide()
+    files = guide_files()
+    if not files:
+        log(f"  No WebGrab guides found at {WEBGRAB_GUIDES}")
+    # Read files in parallel (network share), parse in order so list1 wins over list2.
+    with concurrent.futures.ThreadPoolExecutor(8) as pool:
+        blobs = pool.map(lambda p: (p, _safe_read(p)), files)
+        webgrab_ids = set()
+        for path, data in blobs:
+            if data is None:
+                continue
+            ids, c, p = g.add(data, os.path.basename(os.path.dirname(path)) or path)
+            webgrab_ids |= ids
+    log(f"  WebGrab: {len(files)} files, {len(webgrab_ids)} channels ({time.time() - t0:.1f}s)")
+
+    chans, progs = X.game_epg_xml(game_chans)
+    g.add(b"".join(chans + progs), "generated")
+    log(f"  Generated event listings: {len(game_chans)} channels")
+
+    if vendor_future is not None:
+        data, how = vendor_future.result()
+        log(f"  Vendor guide: {how}")
+        if data:
+            m = TV_RE.search(data)
+            if m and m.group(1).strip():
+                g.tv_attrs = m.group(1)
+            _, c, p = g.add(data, "vendor", skip_ids=webgrab_ids)
+            log(f"  Vendor guide added {c} channels, {p} programmes")
+
+    chans_out, progs_out = g.write(EPG_FILE, keep_ids)
+    log(f"Saved EPG.xml ({chans_out} channels, {progs_out} programmes, "
+        f"{EPG_FILE.stat().st_size / 1048576:.1f} MB) in {time.time() - t0:.1f}s")
+    if keep_ids:
+        missing = keep_ids - {low for low, _, _ in g.programmes}
+        log(f"  Playlist guide IDs with no listings: {len(missing)}")
+    if report:
+        path = HERE / "WebGrabDuplicates.csv"
+        with open(path, "w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f)
+            w.writerow(("Type", "ChannelId", "Start", "Source"))
+            for t, c, s, src in g.dupes:
+                w.writerow((t, c.decode(errors="replace"), s.decode(errors="replace"), src))
+        log(f"  Wrote {len(g.dupes)} duplicates to {path.name}")
+
+
+def _safe_read(path):
+    try:
+        return read_xml_bytes(path)
+    except OSError as e:
+        log(f"  Skipping {path}: {e}")
+        return None
+
+
+# ------------------------------------------------------------------ main
+def main():
+    ap = argparse.ArgumentParser(description="Build all playlists and EPG.xml")
+    ap.add_argument("--no-publish", action="store_true", help="Don't copy files to the web root")
+    ap.add_argument("--no-epg", action="store_true", help="Skip the TV guide")
+    ap.add_argument("--epg-report", action="store_true", help="Write WebGrabDuplicates.csv")
+    a = ap.parse_args()
+    t0 = time.time()
+    os.chdir(HERE)
+
+    accounts = load_accounts()
+    main_acct = accounts.get(MAIN_ACCOUNT.casefold())
+    if not main_acct:
+        sys.exit(f"accounts.csv needs a '{MAIN_ACCOUNT}' row.")
+
+    # Log every needed account in at once; start the vendor guide download early.
+    needed = {PLAYLISTS[p].casefold() for p in PLAYLISTS} | {MAIN_ACCOUNT.casefold()}
+    pool = concurrent.futures.ThreadPoolExecutor(8)
+    logins = {}
+    for key in needed:
+        if key in accounts:
+            logins[key] = pool.submit(check_login, accounts[key])
+    ok, msg = logins[MAIN_ACCOUNT.casefold()].result()
+    log(f"{MAIN_ACCOUNT}: {msg}")
+    if not ok:
+        sys.exit("Main account login failed - nothing built.")
+    vendor = pool.submit(download_vendor_epg, main_acct) if (USE_VENDOR_EPG and not a.no_epg) else None
+
+    cats_f = pool.submit(X.cat_map, main_acct["server"], main_acct["user"], main_acct["pw"],
+                         "get_live_categories")
+    live_f = pool.submit(api_retry, main_acct["server"], main_acct["user"], main_acct["pw"],
+                         "get_live_streams")
+    cats, live = cats_f.result(), live_f.result() or []
+    if not cats or not live:
+        sys.exit("The server returned no live categories/channels - nothing built.")
+    entries, removed, game_chans = build_baseline(cats, live)
+    log(f"Baseline: kept {len(entries)} of {len(live)} live channels "
+        f"({time.time() - t0:.1f}s)")
+
+    if BASELINE:
+        write_playlist(HERE / BASELINE, render(entries, main_acct, None))
+        log(f"Saved {BASELINE} (unedited baseline)")
+    X.write_removed_channels_report(str(REMOVED_REPORT), "all playlists", removed, reset=True)
+
+    edit_bundle = load_edits()
+    written, skipped, keep_ids = [], [], set()
+    for playlist, acct_name in PLAYLISTS.items():
+        key = acct_name.casefold()
+        if key not in accounts:
+            skipped.append(f"{playlist}: no '{acct_name}' row in accounts.csv")
+            continue
+        ok, msg = logins[key].result()
+        if not ok:
+            skipped.append(f"{playlist}: {acct_name} {msg}")
+            continue
+        lines = render(entries, accounts[key], playlist)
+        applied, missing = apply_edits(lines, edit_bundle, playlist)
+        if playlist.casefold() in X.AGGRESSIVE_FILTER_PLAYLISTS:
+            APC.apply_playlist_rules(lines, playlist)   # re-check after edits move groups
+        write_playlist(HERE / playlist, lines)
+        keep_ids |= {i.lower() for i in TVG_ID_RE.findall("\n".join(lines[0::2])) if i}
+        written.append(playlist)
+        log(f"Saved {playlist} ({len(lines) // 2} channels, {acct_name}: {msg}; "
+            f"{applied} edits applied" + (f", {missing} not matched" if missing else "") + ")")
+
+    if not a.no_epg:
+        log("Building EPG.xml...")
+        build_epg(game_chans, vendor, {i.encode() for i in keep_ids} if TRIM_EPG else None,
+                  a.epg_report)
+    pool.shutdown(wait=False)
+
+    outputs = [HERE / p for p in written] + ([HERE / BASELINE] if BASELINE else [])
+    if not a.no_epg:
+        outputs.append(EPG_FILE)
+    for path in outputs:
+        mb = path.stat().st_size / 1048576
+        if mb > SIZE_WARN_MB:
+            log(f"WARNING: {path.name} is {mb:.1f} MB (over {SIZE_WARN_MB} MB)")
+
+    if not a.no_publish:
+        if os.path.isdir(WEBROOT):
+            for path in outputs:
+                shutil.copy2(path, os.path.join(WEBROOT, path.name))
+            log(f"Copied {len(outputs)} files to {WEBROOT}")
+        else:
+            log(f"WARNING: web root {WEBROOT} not reachable - files not copied there")
+
+    for s in skipped:
+        log(f"SKIPPED {s} (old file left as it was)")
+    log(f"Done in {time.time() - t0:.1f}s")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

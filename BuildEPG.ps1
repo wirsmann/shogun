@@ -1,7 +1,8 @@
-## Merge WebGrab fragments with the local EPG; WebGrab wins for duplicate channel IDs.
+## Merge WebGrab and generated game listings with the raw vendor EPG.
 param([switch]$ReportOnly)
 
 $EPGSource = "\\ragnar\f\wwwroot\EPGStrong.xml"
+$GeneratedGameEPGSource = Join-Path $PSScriptRoot "EPG.xml"
 
 $mytemp = "\\ragnar\f\Temp\mytemp.xml"
 $EPG = "\\ragnar\f\wwwroot\EPG.xml"
@@ -16,6 +17,9 @@ if (-not (Test-Path -LiteralPath $tempDirectory)) {
 }
 if (-not $ReportOnly -and -not (Test-Path -LiteralPath $outputDirectory)) {
 	throw "EPG output directory not found: $outputDirectory"
+}
+if (-not $ReportOnly -and -not (Test-Path -LiteralPath $GeneratedGameEPGSource -PathType Leaf)) {
+	throw "Generated game EPG source not found: $GeneratedGameEPGSource"
 }
 
 
@@ -208,8 +212,12 @@ if ($ReportOnly) {
 Write-Host "Loading EPGStrong.xml and preferring WebGrab for $($webGrabChannelIds.Count) channel IDs..."
 $localDocument = New-Object System.Xml.XmlDocument
 $localDocument.PreserveWhitespace = $true
+$localDocument.XmlResolver = $null
 $localDocument.Load($EPGSource)
 $localRoot = $localDocument.DocumentElement
+$gameDocument = New-Object System.Xml.XmlDocument
+$gameDocument.PreserveWhitespace = $true
+$gameDocument.Load($GeneratedGameEPGSource)
 
 $outputDocument = New-Object System.Xml.XmlDocument
 $xmlDeclaration = $outputDocument.CreateXmlDeclaration("1.0", "UTF-8", $null)
@@ -276,6 +284,24 @@ foreach ($fragment in $fragmentContents) {
 			-ChannelIds $channelIds -ProgrammeKeys $programmeKeys
 	}
 }
+
+$gameChannelCount = 0
+$gameProgrammeCount = 0
+foreach ($node in $gameDocument.DocumentElement.ChildNodes) {
+	if ($node -isnot [System.Xml.XmlElement]) { continue }
+	if ($node.Name -eq "channel" -and $node.GetAttribute("id").StartsWith("game.", [System.StringComparison]::OrdinalIgnoreCase)) {
+		$gameChannelCount++
+		Add-EpgNode -Node $node -TargetRoot $outputRoot -TargetDocument $outputDocument `
+			-ChannelIds $channelIds -ProgrammeKeys $programmeKeys
+		continue
+	}
+	if ($node.Name -eq "programme" -and $node.GetAttribute("channel").StartsWith("game.", [System.StringComparison]::OrdinalIgnoreCase)) {
+		$gameProgrammeCount++
+		Add-EpgNode -Node $node -TargetRoot $outputRoot -TargetDocument $outputDocument `
+			-ChannelIds $channelIds -ProgrammeKeys $programmeKeys
+	}
+}
+Write-Host "Added $gameChannelCount generated game channels and $gameProgrammeCount programmes."
 
 $removedStrongChannels = 0
 $removedStrongProgrammes = 0

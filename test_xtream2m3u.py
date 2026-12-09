@@ -1,4 +1,6 @@
 import csv
+import gzip
+import io
 import tempfile
 import unittest
 from pathlib import Path
@@ -111,6 +113,39 @@ class HiddenGroupTests(unittest.TestCase):
     def test_flo_filter_matches_anywhere_in_the_group_title(self):
         self.assertTrue(Xtream2m3u.hidden_group("USA FLO COLLEGE PPV", "josh.m3u"))
         self.assertTrue(Xtream2m3u.hidden_group("SPECIAL USA FLO RACING PPV", "mom.m3u"))
+
+
+class EpgDownloadTests(unittest.TestCase):
+    def test_saves_unfiltered_vendor_xmltv_before_filtering_the_regular_guide(self):
+        source = (
+            b'<?xml version="1.0" encoding="UTF-8"?>'
+            b'<tv generator-info-name="Vendor">'
+            b'<channel id="keep"><display-name>Keep</display-name></channel>'
+            b'<channel id="other"><display-name>Other</display-name></channel>'
+            b'<programme start="20261208200000 +0000" stop="20261208210000 +0000" '
+            b'channel="keep"><title>Keep listing</title></programme>'
+            b'<programme start="20261208200000 +0000" stop="20261208210000 +0000" '
+            b'channel="other"><title>Other listing</title></programme>'
+            b'</tv>'
+        )
+
+        class GzipResponse(io.BytesIO):
+            headers = {"Content-Encoding": "gzip"}
+
+        with tempfile.TemporaryDirectory() as directory:
+            raw_path = Path(directory) / "EPGStrong.xml"
+            filtered_path = Path(directory) / "EPG.xml"
+            response = GzipResponse(gzip.compress(source))
+            with patch.object(Xtream2m3u.urllib.request, "urlopen", return_value=response):
+                counts = Xtream2m3u.save_epg(
+                    "https://provider", "user", "password", {"keep"},
+                    str(filtered_path), raw_path=str(raw_path),
+                )
+
+            self.assertEqual(raw_path.read_bytes(), source)
+            self.assertEqual(counts, (1, 1))
+            self.assertIn(b'<channel id="keep">', filtered_path.read_bytes())
+            self.assertNotIn(b'<channel id="other">', filtered_path.read_bytes())
 
 
 class ChannelNameRemovalTests(unittest.TestCase):

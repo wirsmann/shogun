@@ -32,7 +32,8 @@ Edit CHANNEL_NAME_REMOVAL_TERMS to remove live channels by complete words/phrase
 gitScript.ps1 records matching removals in removed_channels.csv.
 
 The TV guide is saved to EPG.xml (--epg-file to rename, --no-epg to skip),
-trimmed to just the live channels kept in the playlist. Channels in the
+trimmed to just the live channels kept in the playlist. Use --raw-epg-file to
+also save the provider's unfiltered XMLTV feed. Channels in the
 groups listed in GAME_EPG_GROUPS (NHL, TSN+, Sportsnet, Sportsnet+,
 Paramount+, FIFA+, UFC, PPV EVENT, CBC and ESPN+ PPV) get guide entries made from
 their names, e.g. "NHL 01: 7pm Mammoth @ Canadiens".
@@ -43,6 +44,7 @@ import argparse
 import concurrent.futures
 import csv
 import datetime
+import functools
 import gzip
 import json
 import os
@@ -331,7 +333,36 @@ def game_epg_xml(extra):
     return chans, progs
 
 
-def save_epg(base, user, pw, keep_ids, path, extra=()):
+def parse_xmltv(src, keep_ids):
+    channels = {}
+    programmes = []
+    seen = set()
+    ctx = ET.iterparse(src, events=("start", "end"))
+    _, root = next(ctx)
+    attrs = "".join(f' {k}="{clean(v)}"' for k, v in root.attrib.items())
+    for ev, el in ctx:
+        if ev != "end" or el.tag not in ("channel", "programme"):
+            continue
+        if el.tag == "channel":
+            cid = str(el.get("id") or "").strip()
+            low = cid.lower()
+            if cid and (not keep_ids or low in keep_ids) and low not in channels:
+                el.tail = "\n"
+                channels[low] = (cid, ET.tostring(el, encoding="utf-8"))
+        else:
+            low = str(el.get("channel") or "").strip().lower()
+            start, stop = xmltv_time(el.get("start")), el.get("stop")
+            ok_time = start and (stop is None or ((xmltv_time(stop) or start) > start))
+            key = (low, el.get("start"))
+            if low and ok_time and (not keep_ids or low in keep_ids) and key not in seen:
+                seen.add(key)
+                el.tail = "\n"
+                programmes.append((low, el))
+        root.clear()
+    return attrs, channels, programmes
+
+
+def save_epg(base, user, pw, keep_ids, path, extra=(), raw_path=None):
     """Download xmltv.php and save a clean copy, keeping only channels in keep_ids.
 
     Cleans up common provider problems so strict players (e.g. TiviMate)
@@ -341,40 +372,32 @@ def save_epg(base, user, pw, keep_ids, path, extra=()):
     guide is kept. extra adds generated game channels (see game_epg_xml).
     Returns (channels, programmes) written.
     """
+    if raw_path and os.path.abspath(raw_path) == os.path.abspath(path):
+        raise ValueError("The raw EPG path must differ from the filtered EPG path.")
     params = urllib.parse.urlencode({"username": user, "password": pw})
     req = urllib.request.Request(f"{base}/xmltv.php?{params}", headers={"User-Agent": UA})
-    channels = {}      # lower id -> (real id, element bytes)
-    programmes = []    # (lower id, start, element)
-    seen = set()
     with urllib.request.urlopen(req, timeout=300) as r:
         src = r
         if (r.headers.get("Content-Encoding") or "").lower() == "gzip" or \
                 r.headers.get("Content-Type", "").endswith("gzip"):
             src = gzip.GzipFile(fileobj=r)
-        ctx = ET.iterparse(src, events=("start", "end"))
-        _, root = next(ctx)
-        attrs = "".join(f' {k}="{clean(v)}"' for k, v in root.attrib.items())
-        for ev, el in ctx:
-            if ev != "end" or el.tag not in ("channel", "programme"):
-                continue
-            if el.tag == "channel":
-                cid = str(el.get("id") or "").strip()
-                low = cid.lower()
-                if cid and (not keep_ids or low in keep_ids) and low not in channels:
-                    el.tail = "\n"
-                    channels[low] = (cid, ET.tostring(el, encoding="utf-8"))
-            else:
-                low = str(el.get("channel") or "").strip().lower()
-                start, stop = xmltv_time(el.get("start")), el.get("stop")
-                ok_time = start and (stop is None or ((xmltv_time(stop) or start) > start))
-                key = (low, el.get("start"))
-                if low and ok_time and (not keep_ids or low in keep_ids) and key not in seen:
-                    seen.add(key)
-                    el.tail = "\n"
-                    programmes.append((low, el))
-                    root.clear()
-                    continue
-            root.clear()  # free memory as we go
+        if raw_path:
+            raw_tmp = raw_path + ".tmp"
+            try:
+                with open(raw_tmp, "wb") as raw_file:
+                    while True:
+                        chunk = src.read(1024 * 1024)
+                        if not chunk:
+                            break
+                        raw_file.write(chunk)
+                os.replace(raw_tmp, raw_path)
+                with open(raw_path, "rb") as raw_file:
+                    attrs, channels, programmes = parse_xmltv(raw_file, keep_ids)
+            finally:
+                if os.path.exists(raw_tmp):
+                    os.remove(raw_tmp)
+        else:
+            attrs, channels, programmes = parse_xmltv(src, keep_ids)
 
     # Only keep channels that have programmes, and programmes whose channel is declared
     used = {low for low, _ in programmes if low in channels}
@@ -480,7 +503,7 @@ CHANNEL_NAME_REMOVAL_PATTERNS = tuple(
 )
 
 # Additional group filters for these playlists only. Update these lists as needed.
-AGGRESSIVE_FILTER_PLAYLISTS = frozenset(("josh.m3u", "mom.m3u", "test.m3u"))
+AGGRESSIVE_FILTER_PLAYLISTS = frozenset(("josh.m3u", "mom.m3u", "test.m3u", "tom.m3u"))
 AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS = (
     "CANADA CBC",
     "CANADA CFL",
@@ -540,19 +563,30 @@ AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS = (
 
 
 def hidden_group(group, playlist=None):
+    return _hidden_group(str(group or ""),
+                         os.path.basename(str(playlist or "")).casefold())
+
+
+@functools.lru_cache(maxsize=None)
+def _normalized_terms(terms):
+    return tuple(t for t in (normalized_group_text(term) for term in terms if term) if t)
+
+
+@functools.lru_cache(maxsize=None)
+def _hidden_group(group, playlist):
+    # Cached: the same few hundred group names are checked for every channel.
     up = normalized_group_text(group)
-    if any(normalized_group_text(term) in up for term in HIDDEN_GROUP_SUBSTRINGS if term):
+    if any(term in up for term in _normalized_terms(HIDDEN_GROUP_SUBSTRINGS)):
         return True
-    if os.path.basename(str(playlist or "")).casefold() not in AGGRESSIVE_FILTER_PLAYLISTS:
+    if playlist not in AGGRESSIVE_FILTER_PLAYLISTS:
         return False
     normalized = normalized_group_text(tidy_group(group))
-    return any(
-        normalized_group_text(term) in candidate
-        for term in AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS
-        for candidate in (up, normalized)
-    )
+    return any(term in candidate
+               for term in _normalized_terms(AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS)
+               for candidate in (up, normalized))
 
 
+@functools.lru_cache(maxsize=4096)
 def normalized_group_text(group):
     value = unicodedata.normalize("NFKC", str(group or ""))
     value = "".join(character for character in value
@@ -787,8 +821,12 @@ def main():
     p.add_argument("--list-categories", action="store_true",
                    help="Save all category names to categories.txt (KEEP/DROP) and stop")
     p.add_argument("--epg-file", default="EPG.xml", help="Where to save the TV guide (default EPG.xml)")
+    p.add_argument("--raw-epg-file",
+                   help="Also save the unfiltered vendor XMLTV feed to this file")
     p.add_argument("--no-epg", action="store_true", help="Don't download the TV guide")
     a = p.parse_args()
+    if a.raw_epg_file and a.no_epg:
+        p.error("--raw-epg-file cannot be used with --no-epg")
     if a.reset_removed_channels_report and not a.removed_channels_report:
         p.error("--reset-removed-channels-report requires --removed-channels-report")
 
@@ -1033,8 +1071,12 @@ def main():
         saved = False
         for attempt in range(4):  # initial attempt plus 3 retries
             try:
-                chans, progs = save_epg(base, u, pw, epg_ids, a.epg_file, game_chans)
+                chans, progs = save_epg(
+                    base, u, pw, epg_ids, a.epg_file, game_chans, a.raw_epg_file
+                )
                 print(f"Saved {a.epg_file} ({chans} channels, {progs} programmes)")
+                if a.raw_epg_file:
+                    print(f"Saved unfiltered vendor guide to {a.raw_epg_file}")
                 saved = True
                 break
             except urllib.error.HTTPError as e:
@@ -1051,6 +1093,8 @@ def main():
                 break
         if not saved and os.path.exists(a.epg_file + ".tmp"):
             os.remove(a.epg_file + ".tmp")
+        if not saved and a.raw_epg_file:
+            p.exit(1, f"Could not save required raw vendor guide: {a.raw_epg_file}\n")
     print(f"EPG guide URL: {base}/xmltv.php?username={U}&password={P}")
 
 
