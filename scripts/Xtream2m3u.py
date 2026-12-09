@@ -603,6 +603,8 @@ GROUP_REPLACEMENTS = {
     "CA|": "CANADA",
     "US|": "USA",
     "UK|": "UK",
+    "CANADA CINEMA": "CANADA MOVIES",   # provider's "CA| CINEMA EN"
+    "USA CINEMA TV SHOWS": "USA 24/7 TV SHOWS",   # one show per channel; hidden in family playlists
 }
 
 GROUP_ALIASES = {
@@ -613,10 +615,10 @@ GROUP_ALIASES = {
 # for groups that are left alone), e.g. "HGTV" in CANADA GENERAL -> CANADA LIFESTYLE.
 # Names match from the START of the channel name, on a whole word: "TMN" matches
 # "TMN 1" but not "TMNT", and "WILD TV" never matches "MINNESOTA WILD".
-# The first category that matches wins, so order matters (Cinema is before
+# The first category that matches wins, so order matters (Movies is before
 # Documentary so "LIFETIME MOVIE NETWORK" doesn't fall into "LIFETIME").
 CHANNEL_GROUP_MOVES = {
-    "Cinema": ("AMC", "CRAVE", "CRAVE1", "CRAVE2", "CRAVE3", "CRAVE4", "TMN", "HBO",
+    "Movies": ("AMC", "CRAVE", "CRAVE1", "CRAVE2", "CRAVE3", "CRAVE4", "TMN", "HBO",
                "MOVIETIME", "MOVIE TIME", "SUPER CHANNEL", "TCM", "IFC", "FXM", "MGM",
                "SUNDANCE", "HALLMARK MOVIES", "HALLMARK M & M", "SILVER SCREEN",
                "INDIEPLEX", "RETROPLEX", "NET MOVIES", "EL REY", "LIFETIME MOVIE",
@@ -692,7 +694,7 @@ MOVE_TARGETS = {
     "USA CRIME": "USA DOCUMENTARY",
     "USA LIFESTYLE": "USA DOCUMENTARY",
     "USA NEWS": "USA NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
-    "USA CINEMA": "USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+    "USA MOVIES": "USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
     "USA KIDS": "USA KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
     "USA SPORTS": "USA SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
     "USA GENERAL": "USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
