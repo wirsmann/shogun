@@ -65,6 +65,10 @@ EDITS_FILE = ROOT / "edits.json"
 REMOVED_REPORT = WORK / "removed_channels.csv"
 EPG_FILE = ROOT / "EPG.xml"
 STREAM_FORMAT = "ts"               # or "m3u8"
+# Strip "ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"-style decorations from channel and group names in the
+# published playlists. strong.m3u keeps the provider's names because Channel
+# Studio builds its edits from it.
+CLEAN_NAMES = True
 
 # Live filter (same as the old "--no-uk" runs): US + Canada + sports, no UK.
 COUNTRIES = ["us", "ca"]
@@ -235,6 +239,35 @@ def apply_edits(lines, edit_bundle, playlist_name):
     for start, end in sorted(removals, reverse=True):
         del lines[start:end + 1]
     return applied, missing
+
+
+def clean_display(lines):
+    """Last step: strip ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ-style decorations from channel and group names.
+    Runs after edits.json, so Channel Studio edits keep matching the provider names.
+    If stripping would give two different channels in a group the same name
+    (e.g. "NBA: ATLANTA HAWKS" and "NBA: ATLANTA HAWKS ᴴᴰ"), the tag is kept
+    as plain text instead ("NBA: ATLANTA HAWKS HD")."""
+    rows = []
+    for i, line in enumerate(lines):
+        if line.startswith("#EXTINF"):
+            meta, title = APC.split_extinf(line)
+            attrs = APC.parse_attributes(meta)
+            group = X.strip_decorations(attrs.get("group-title", ""))
+            rows.append((i, attrs, title, group))
+    originals = {}
+    for _, attrs, title, group in rows:
+        originals.setdefault((group, X.strip_decorations(title)), set()).add(title)
+    for i, attrs, title, group in rows:
+        keep = len(originals[(group, X.strip_decorations(title))]) > 1
+        line = lines[i]
+        if "group-title" in attrs and group != attrs["group-title"]:
+            line = APC.set_attribute(line, "group-title", group)
+        if "tvg-name" in attrs:
+            name = X.strip_decorations(attrs["tvg-name"], keep)
+            if name != attrs["tvg-name"]:
+                line = APC.set_attribute(line, "tvg-name", name)
+        meta, _ = APC.split_extinf(line)
+        lines[i] = meta + "," + X.strip_decorations(title, keep)
 
 
 def write_text(path, text):
@@ -499,6 +532,8 @@ def main():
         applied, missing = apply_edits(lines, edit_bundle, playlist)
         if playlist.casefold() in X.AGGRESSIVE_FILTER_PLAYLISTS:
             APC.apply_playlist_rules(lines, playlist)   # re-check after edits move groups
+        if CLEAN_NAMES:
+            clean_display(lines)
         write_playlist(ROOT / playlist, lines)
         keep_ids |= {i.lower() for i in TVG_ID_RE.findall("\n".join(lines[0::2])) if i}
         written.append(playlist)

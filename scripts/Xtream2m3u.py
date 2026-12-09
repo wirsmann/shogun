@@ -717,6 +717,39 @@ _MOVE_PATTERNS = tuple(
 )
 
 
+# ---------------------------------------------------------------- display clean-up
+# Provider decorations written in superscript letters. Quality tags are dropped
+# ("ᴴᴰ/ᴿᴬᵂ", "⁶⁰ᶠᵖˢ", "⁸ᴷ"); tags that tell channels apart are turned into plain
+# text ("⁽ᴮᴷ⁾" -> "(BK)" backup feed, "ⱽᴵᴾ" -> "VIP", "ᵁᴴᴰ" -> "UHD").
+DECORATIONS_DROPPED = {"HD", "RAW", "HD/RAW", "60FPS", "SD", "FHD", "8K", "4K"}
+
+
+def _plain_letter(c):
+    # Small-capital letters such as "Ɪ" survive NFKC; map them to A-Z.
+    if c.isascii():
+        return c
+    m = re.search(r"SMALL CAPITAL ([A-Z])$", unicodedata.name(c, ""))
+    return m.group(1) if m else c
+
+
+def strip_decorations(text, keep_tags=False):
+    """keep_tags=True turns dropped tags into plain text ("ᴴᴰ" -> "HD") instead."""
+    words = []
+    for word in str(text or "").split():
+        plain = unicodedata.normalize("NFKC", word)
+        plain = "".join(_plain_letter(c) for c in plain
+                        if unicodedata.category(c) not in ("Cf", "Mn"))
+        if plain != word:                     # had superscripts / invisible characters
+            plain = plain.upper()
+            if not plain or (plain.strip("()") in DECORATIONS_DROPPED and not keep_tags):
+                continue
+            word = plain
+        elif re.fullmatch(r"\d{3,4}P", word, re.I) and not keep_tags:   # "3840P" after "ᵁᴴᴰ"
+            continue
+        words.append(word)
+    return " ".join(words) or str(text or "").strip()
+
+
 def normalize_group(group):
     value = str(group or "").strip()
     for alias, normalized in GROUP_ALIASES.items():
