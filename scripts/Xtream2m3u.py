@@ -608,13 +608,64 @@ GROUP_ALIASES = {
     "CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ": "CANADA GENERAL",
 }
 
-# Live channel names to move into corrected group suffixes.
+# Live channels moved into "<COUNTRY> <category>" (see MOVE_SKIP_GROUPS below
+# for groups that are left alone), e.g. "HGTV" in CANADA GENERAL -> CANADA LIFESTYLE.
+# Names match from the START of the channel name, on a whole word: "TMN" matches
+# "TMN 1" but not "TMNT", and "WILD TV" never matches "MINNESOTA WILD".
+# The first category that matches wins, so order matters (Cinema is before
+# Documentary so "LIFETIME MOVIE NETWORK" doesn't fall into "LIFETIME").
 CHANNEL_GROUP_MOVES = {
-    "Documentary": ("A&E", "ABC SPARK", "COOKING","LIFETIME", "DISCOVERY", "DISCOVERY+", "HISTORY", "HISTORY2", "NATIONAL GEOGRAPHIC", "NAT GEO WILD",
-                    "ANIMAL PLANET", "BBC EARTH", "BBC FIRST", "BBC WORLD", "WILD TV"),
-    "Cinema": ("AMC", "CRAVE1", "CRAVE2", "CRAVE3", "CRAVE4"),
-    "News": ("CNBC", "CNN", "CP24", "CPAC"),
+    "Cinema": ("AMC", "CRAVE", "CRAVE1", "CRAVE2", "CRAVE3", "CRAVE4", "TMN", "HBO",
+               "MOVIETIME", "MOVIE TIME", "SUPER CHANNEL", "TCM", "IFC", "FXM", "MGM",
+               "SUNDANCE", "HALLMARK MOVIES", "HALLMARK M & M", "SILVER SCREEN",
+               "INDIEPLEX", "RETROPLEX", "NET MOVIES", "EL REY", "LIFETIME MOVIE"),
+    "News": ("CNBC", "CNN", "CP24", "CPAC", "HLN", "MSNBC", "FOX NEWS", "BNN",
+             "BUSINESS NEWS NETWORK", "CBC NEWS", "CTV NEWS", "GLOBAL NEWS", "CITY NEWS",
+             "WEATHER NETWORK", "THE WEATHER CHANNEL", "CHEDDAR", "LOCAL NOW",
+             "REAL AMERICA'S VOICE", "BLAZE TV", "NEWSMAX", "SPECTRUM BAY NEWS", "BBC WORLD"),
+    "Crime": ("CRIME", "INVESTIGATION DISCOVERY", "ID INVESTIGATION", "COURT TV",
+              "LAW & CRIME", "JUSTICE CENTRAL", "OXYGEN"),
+    "Documentary": ("A&E", "A & E", "DISCOVERY", "DISCOVERY+",
+                    "HISTORY", "HISTORY2", "HISTORIA", "H2", "AHC", "NATIONAL GEOGRAPHIC",
+                    "NAT GEO", "ANIMAL PLANET", "BBC EARTH", "BBC FIRST",
+                    "WILD TV", "CTV WILD", "CTV NATURE", "SMITHSONIAN", "DOCUMENTARY",
+                    "RT DOCUMENTARY", "DESTINATION AMERICA", "MILITARY HISTORY",
+                    "AMERICA HEROES"),
+    "Lifestyle": ("HGTV", "FOOD NETWORK", "COOKING", "THE COOKING CHANNEL", "DIY", "TLC",
+                  "TRAVEL", "W NETWORK", "W-NETWORK", "SLICE", "GUSTO", "MAKEFUL",
+                  "COTTAGE LIFE", "CTV LIFE", "DTOUR", "MAGNOLIA", "TASTEMADE", "FASHION ONE"),
+    "Kids": ("CARTOON NETWORK", "DISNEY", "NICK", "NICKELODEON", "TEEN NICK", "FAMILY",
+             "TREEHOUSE", "TREE HOUSE", "YTV", "TELE TOON", "TELETOON", "KNOWLEDGE KIDS",
+             "LUDIKIDS"),
+    "Music": ("MTV", "MUCH", "MUCH MUSIC", "MUCH_MUSIC", "CMT", "VH 1", "VH1", "BET JAMS",
+              "BET SOUL", "MUSIC CHOICE", "AXS TV", "REVOLT", "STINGRAY", "BEST HITS RADIO",
+              "CJWV"),
+    "Sports": ("GOLF", "NBA TV", "ONE SOCCER", "FIGHT NETWORK", "WFN", "WORLD FISHING NETWORK",
+               "GINX ESPORTS", "ACC NETWORK", "SEC NETWORK", "MSG", "CHICAGO SPORTS NETWORK",
+               "TVG", "RED BULL TV", "RALLY TV", "MAV TV", "MOTORTREND", "OUTDOOR CHANNEL",
+               "PURSUIT CHANNEL", "WIRED2FISH", "COWBOY CHANNEL", "OUTSIDE TV",
+               "SPACE CITY HOME NETWORK"),
+    "Faith": ("DAYSTAR", "TBN", "EWTN", "VISION", "HOPE CHANNEL", "BYU TV", "INSP",
+              "GREAT AMERICAN FAITH", "THE VICTORY CHANNEL", "BET GOSPEL"),
+    # Drama/entertainment channels sent back to the general group if the
+    # provider files them somewhere else (e.g. Lifetime in Documentary).
+    "General": ("LIFETIME", "ABC SPARK"),
 }
+
+# Where a moved channel lands when the provider already has that group under a
+# longer name. Anything not listed lands in "<COUNTRY> <CATEGORY>".
+MOVE_TARGETS = {
+    "USA NEWS": "USA NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+    "USA CINEMA": "USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+    "USA KIDS": "USA KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+    "USA SPORTS": "USA SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+    "USA GENERAL": "USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+}
+_MOVE_PATTERNS = tuple(
+    (suffix, tuple(re.compile(re.escape(prefix.upper()) + r"(?=$|[^A-Z0-9])")
+                   for prefix in prefixes))
+    for suffix, prefixes in CHANNEL_GROUP_MOVES.items()
+)
 
 
 def normalize_group(group):
@@ -633,18 +684,30 @@ def tidy_group(group):
     return result or group
 
 
+# Moves apply to every USA/CANADA group EXCEPT groups that are one service's or
+# network's own line-up, so e.g. HBO MAX NETWORK, PRIME and ROKU stay intact and
+# local affiliates stay in USA ABC/CBS/NBC/FOX/CW. A group is skipped if its
+# name contains any of these words (whole words, case-insensitive).
+MOVE_SKIP_GROUPS = ("PPV", "24/7", "PRIME", "ROKU", "AT&T", "TUBI", "PEACOCK", "HULU",
+                    "HBO MAX", "NETFLIX", "DISNEY+", "PARAMOUNT+", "CINEMANIA", "SPECTRUM",
+                    "MIAMI", "ABC", "CBS", "NBC", "FOX", "CW", "TV", "REPLAY", "VIP")
+_MOVE_SKIP_RE = re.compile(
+    r"(?<![A-Z0-9])(?:%s)(?![A-Z0-9])" % "|".join(map(re.escape, MOVE_SKIP_GROUPS)))
+
+
 def move_channel_group(name, group):
     normalized_group = tidy_group(group)
     country = re.match(r"^\s*(USA|CANADA)(?=\s|$)", str(normalized_group), re.I)
     if not country:
         return normalized_group
+    if _MOVE_SKIP_RE.search(normalized_group_text(normalized_group)):
+        return normalized_group
 
     channel_name = str(name or "").strip().upper()
-    for suffix, channel_prefixes in CHANNEL_GROUP_MOVES.items():
-        # Match only at the start; "WILD TV" must not match "MINNESOTA WILD".
-        if any(re.match(re.escape(prefix) + r"(?=$|[^A-Z0-9])", channel_name)
-               for prefix in channel_prefixes):
-            return country.group(1).upper() + " " + suffix
+    for suffix, patterns in _MOVE_PATTERNS:
+        if any(p.match(channel_name) for p in patterns):
+            target = country.group(1).upper() + " " + suffix
+            return MOVE_TARGETS.get(target.upper(), target)
     return normalized_group
 
 

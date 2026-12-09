@@ -43,12 +43,22 @@ class TidyGroupTests(unittest.TestCase):
     def test_channel_group_moves_keep_the_source_country(self):
         examples = (
             ("A&E", "USA ENTERTAINMENT", "USA Documentary"),
-            ("ABC Spark", "CA| CANADA GENERAL", "CANADA Documentary"),
-            ("LifeTime", "CANADA GENERAL 2", "CANADA Documentary"),
-            ("AMC", "USA ENTERTAINMENT", "USA Cinema"),
+            ("ABC Spark", "CA| CANADA GENERAL", "CANADA General"),
+            ("LifeTime", "CANADA GENERAL 2", "CANADA General"),
+            ("AMC", "USA ENTERTAINMENT", "USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"),
             ("crave3", "CANADA GENERAL", "CANADA Cinema"),
-            ("CNN", "USA GENERAL", "USA News"),
+            ("CNN", "USA GENERAL", "USA NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"),
             ("CP24 BACKUP", "CANADA GENERAL", "CANADA News"),
+            ("HGTV", "CA| GENERAL EN", "CANADA Lifestyle"),
+            ("BBC WORLD NEWS", "CA| DOCUMENTARY EN", "CANADA News"),
+            ("LIFETIME", "CA| DOCUMENTARY EN", "CANADA General"),
+            ("LIFETIME", "USA DOCUMENTARY", "USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"),
+            ("ANIMAL PLANET", "CA| DOCUMENTARY EN", "CANADA Documentary"),
+            ("TMN 1", "CA| GENERAL EN", "CANADA Cinema"),
+            ("HISTORIA", "CA| GENERAL EN", "CANADA Documentary"),
+            ("INVESTIGATION DISCOVERY", "CA| GENERAL EN", "CANADA Crime"),
+            ("HBO", "US| MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ", "USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"),
+            ("HBO MAX ORIGINAL 1", "US| HBO MAX NETWORK", "USA HBO MAX NETWORK"),
             ("CPAC", "CANADA GENERAL 2", "CANADA News"),
         )
         for name, group, expected in examples:

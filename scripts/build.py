@@ -138,7 +138,7 @@ def check_login(acct):
 # ------------------------------------------------------------------ playlists
 def build_baseline(cats, live):
     """Filter the Main account's channel list. Mirrors Xtream2m3u.main()."""
-    entries, removed, game_chans = [], [], []
+    entries, removed, game_chans, moves = [], [], [], {}
     seen = set()
     game_groups = {g.upper(): label for g, label in X.GAME_EPG_GROUPS.items()}
     for s in live:
@@ -163,11 +163,17 @@ def build_baseline(cats, live):
         if group.upper() in game_groups:
             tvg_id = f"game.{s['stream_id']}"
             game_chans.append((tvg_id, show, s.get("stream_icon"), game_groups[group.upper()]))
+        moved_to = X.move_channel_group(show, group)
+        if moved_to.upper() != X.tidy_group(group).upper():
+            moves[(X.tidy_group(group).upper(), moved_to.upper())] = \
+                moves.get((X.tidy_group(group).upper(), moved_to.upper()), 0) + 1
         entries.append({
             "group": group,
-            "extinf": X.extinf(show, X.move_channel_group(show, group), s.get("stream_icon"), tvg_id),
+            "extinf": X.extinf(show, moved_to, s.get("stream_icon"), tvg_id),
             "path": f"{s['stream_id']}.{STREAM_FORMAT}",
         })
+    for (src, dst), n in sorted(moves.items()):
+        log(f"  Moved {n} channel(s): {src} -> {dst}")
     return entries, removed, game_chans
 
 
@@ -201,12 +207,22 @@ def apply_edits(lines, edit_bundle, playlist_name):
     if config["playlist"] != "*" and config["playlist"].casefold() != playlist_name.casefold():
         return 0, 0
     identities = APC.playlist_identities(lines)
+    # Fallback for edits made before a channel changed group (e.g. a new move
+    # rule): match on everything except the group, if that's unambiguous.
+    loose = {}
+    for ident, line_index in identities.items():
+        key = (ident[0], ident[1], ident[3], ident[4])
+        loose[key] = None if key in loose else line_index
+    used = set()
     removals, applied, missing = [], 0, 0
     for entry, (identity, changes, remove) in zip(config["channels"], edits):
         i = identities.get(identity)
         if i is None:
+            i = loose.get((identity[0], identity[1], identity[3], identity[4]))
+        if i is None or i in used:
             missing += 1
             continue
+        used.add(i)
         applied += 1
         if remove:
             removals.append((i, APC.channel_stream_line(lines, i)))
