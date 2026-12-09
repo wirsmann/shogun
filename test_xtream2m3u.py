@@ -84,6 +84,11 @@ class HiddenGroupTests(unittest.TestCase):
                           ("TELEMUNDO NETWORK", "LOCAL SPORTS")):
             self.assertTrue(Xtream2m3u.hidden_group("US LOCAL SPORTS HD"))
 
+    def test_group_filter_ignores_invisible_unicode_markers(self):
+        group = "USA \ufe0fHULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
+        self.assertTrue(Xtream2m3u.hidden_group(group, "mom.m3u"))
+        self.assertFalse(Xtream2m3u.hidden_group(group, "wes.m3u"))
+
     def test_josh_and_mom_filters_apply_only_to_their_playlists(self):
         groups = (
             "USA 24/7 ACTION",

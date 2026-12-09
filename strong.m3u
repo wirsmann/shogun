@@ -169,7 +169,7 @@ http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/498813.ts
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/498815.ts
 #EXTINF:-1 tvg-id="" tvg-name="CNN INTERNATIONAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14016.png?52952" group-title="CANADA NEWS",CNN INTERNATIONAL
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/498814.ts
-#EXTINF:-1 tvg-id="CookingChannel.ca" tvg-name="COOKING CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8272.jpg?43738" group-title="CANADA GENERAL",COOKING CHANNEL
+#EXTINF:-1 tvg-id="CookingChannel.ca" tvg-name="COOKING CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8272.jpg?43738" group-title="CANADA DOCUMENTARY",COOKING CHANNEL
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/498767.ts
 #EXTINF:-1 tvg-id="cottagelife.ca" tvg-name="COTTAGE LIFE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13628.png?64315" group-title="CANADA GENERAL",COTTAGE LIFE
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/498766.ts
@@ -353,12 +353,8 @@ http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/498674.ts
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/498673.ts
 #EXTINF:-1 tvg-id="" tvg-name="SUPER CHANNEL VAULT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3100.jpg?62229" group-title="CANADA GENERAL",SUPER CHANNEL VAULT
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/498665.ts
-#EXTINF:-1 tvg-id="SuperEcran2.ca" tvg-name="SUPER ECRAN 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3104.jpg?38491" group-title="CANADA GENERAL",SUPER ECRAN 2
-http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/498663.ts
 #EXTINF:-1 tvg-id="" tvg-name="TCM" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11321.png?24710" group-title="CANADA GENERAL",TCM
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/498660.ts
-#EXTINF:-1 tvg-id="SuperEcran4.ca" tvg-name="SUPER ECRAN 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3104.jpg?38491" group-title="CANADA GENERAL",SUPER ECRAN 4
-http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/498661.ts
 #EXTINF:-1 tvg-id="Smithsonian.ca" tvg-name="SMITHSONIAN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3051.png?98911" group-title="CANADA GENERAL",SMITHSONIAN
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/695096.ts
 #EXTINF:-1 tvg-id="ICITeleToronto.ca" tvg-name="TELE TOON EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14823.jpg?27587" group-title="CANADA GENERAL",TELE TOON EAST
@@ -839,13 +835,13 @@ http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1939941.ts
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1939940.ts
 #EXTINF:-1 tvg-id="" tvg-name="Live | #2 Illinois vs. Minnesota | all | 8K EXCLUSIVE | CA: SOCCER PPV 17" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Live | #2 Illinois vs. Minnesota | all | 8K EXCLUSIVE | CA: SOCCER PPV 17
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1939939.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Golden Knights vs. Canadiens | all | 08-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 18" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Golden Knights vs. Canadiens | all | 08-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 18
+#EXTINF:-1 tvg-id="" tvg-name="Live | Golden Knights vs. Canadiens | all | 8K EXCLUSIVE | CA: SOCCER PPV 18" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Live | Golden Knights vs. Canadiens | all | 8K EXCLUSIVE | CA: SOCCER PPV 18
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1939938.ts
 #EXTINF:-1 tvg-id="" tvg-name="Live | Bruins vs. Panthers | all | 8K EXCLUSIVE | CA: SOCCER PPV 19" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Live | Bruins vs. Panthers | all | 8K EXCLUSIVE | CA: SOCCER PPV 19
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1939937.ts
 #EXTINF:-1 tvg-id="" tvg-name="Next | Flyers vs. Jets | all | 08-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 20" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Flyers vs. Jets | all | 08-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 20
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1939936.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Ducks vs. Senators | all | 08-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 21" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Ducks vs. Senators | all | 08-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 21
+#EXTINF:-1 tvg-id="" tvg-name="Live | Ducks vs. Senators | all | 8K EXCLUSIVE | CA: SOCCER PPV 21" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Live | Ducks vs. Senators | all | 8K EXCLUSIVE | CA: SOCCER PPV 21
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1939935.ts
 #EXTINF:-1 tvg-id="" tvg-name="Live | PWHL: Hamilton vs. Toronto | all | 8K EXCLUSIVE | CA: SOCCER PPV 22" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Live | PWHL: Hamilton vs. Toronto | all | 8K EXCLUSIVE | CA: SOCCER PPV 22
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1939934.ts
@@ -7393,7 +7389,7 @@ http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/434014.ts
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/325909.ts
 #EXTINF:-1 tvg-id="Comet.us" tvg-name="COMET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3064.jpg?1960" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",COMET
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/325853.ts
-#EXTINF:-1 tvg-id="CookingChannel.us" tvg-name="COOKING CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8272.jpg?22708" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",COOKING CHANNEL
+#EXTINF:-1 tvg-id="CookingChannel.us" tvg-name="COOKING CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8272.jpg?22708" group-title="USA DOCUMENTARY",COOKING CHANNEL
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/325825.ts
 #EXTINF:-1 tvg-id="CourtTV.us" tvg-name="COURT TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13520.jpg?65798" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",COURT TV
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/325916.ts
@@ -16855,13 +16851,13 @@ http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1940134.ts
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1940133.ts
 #EXTINF:-1 tvg-id="" tvg-name="End | Polish Billiards Championships | all | 08-12-2026 | 21:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 25" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",End | Polish Billiards Championships | all | 08-12-2026 | 21:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 25
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1940132.ts
-#EXTINF:-1 tvg-id="" tvg-name="End | Chadron State at Black Hills State | all | 08-12-2026 | 23:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 26" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",End | Chadron State at Black Hills State | all | 08-12-2026 | 23:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 26
+#EXTINF:-1 tvg-id="" tvg-name="Live | Chadron State at Black Hills State | all | 8K EXCLUSIVE | US: SOCCER PPV 26" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Live | Chadron State at Black Hills State | all | 8K EXCLUSIVE | US: SOCCER PPV 26
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1940131.ts
 #EXTINF:-1 tvg-id="" tvg-name="Live | Seton Hall vs. Rutgers | all | 8K EXCLUSIVE | US: SOCCER PPV 27" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Live | Seton Hall vs. Rutgers | all | 8K EXCLUSIVE | US: SOCCER PPV 27
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1940130.ts
 #EXTINF:-1 tvg-id="" tvg-name="Live | Celtics vs. Hawks | all | 8K EXCLUSIVE | US: SOCCER PPV 28" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Live | Celtics vs. Hawks | all | 8K EXCLUSIVE | US: SOCCER PPV 28
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1940129.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Oilers vs. Wild | all | 09-12-2026 | 01:20 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 29" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Oilers vs. Wild | all | 09-12-2026 | 01:20 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 29
+#EXTINF:-1 tvg-id="" tvg-name="Live | Oilers vs. Wild | all | 8K EXCLUSIVE | US: SOCCER PPV 29" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Live | Oilers vs. Wild | all | 8K EXCLUSIVE | US: SOCCER PPV 29
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1940128.ts
 #EXTINF:-1 tvg-id="" tvg-name="Next | New York Golf Club vs. Atlanta Drive GC | all | 09-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 30" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | New York Golf Club vs. Atlanta Drive GC | all | 09-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 30
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1940127.ts
@@ -16905,7 +16901,7 @@ http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1940109.ts
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1940108.ts
 #EXTINF:-1 tvg-id="" tvg-name="Next | Purdue vs. Wisconsin | all | 09-12-2026 | 03:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 50" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Purdue vs. Wisconsin | all | 09-12-2026 | 03:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 50
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1940107.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Season 2026 | all | 09-12-2026 | 03:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 51" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Season 2026 | all | 09-12-2026 | 03:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 51
+#EXTINF:-1 tvg-id="" tvg-name="End | Season 2026 | all | 09-12-2026 | 03:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 51" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",End | Season 2026 | all | 09-12-2026 | 03:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 51
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1940106.ts
 #EXTINF:-1 tvg-id="" tvg-name="End | Arsenal vs. Real Madrid | all | 08-12-2026 | 19:25 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 52" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",End | Arsenal vs. Real Madrid | all | 08-12-2026 | 19:25 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 52
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1940105.ts
@@ -18121,39 +18117,39 @@ http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1666012.ts
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1666011.ts
 #EXTINF:-1 tvg-id="" tvg-name="ENDED | GLYNN ACADEMY VS. RICHMOND HILL | Tue 08 Dec 15:30 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 53" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | GLYNN ACADEMY VS. RICHMOND HILL | Tue 08 Dec 15:30 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 53
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1666010.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | FERNDALE UNI. VS. ROYAL OAK | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 54" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | FERNDALE UNI. VS. ROYAL OAK | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 54
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | FERNDALE UNI. VS. ROYAL OAK | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 54" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | FERNDALE UNI. VS. ROYAL OAK | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 54
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1666009.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | VARSITY GIRLS BASKETBALL | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 55" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | VARSITY GIRLS BASKETBALL | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 55
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | VARSITY GIRLS BASKETBALL | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 55" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | VARSITY GIRLS BASKETBALL | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 55
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1666008.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | CROW CREEK VS. ST. JOSEPH'S | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 56" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | CROW CREEK VS. ST. JOSEPH'S | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 56
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | CROW CREEK VS. ST. JOSEPH'S | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 56" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | CROW CREEK VS. ST. JOSEPH'S | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 56
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1666007.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | MORRILL VS. HAY SPRINGS | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 57" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | MORRILL VS. HAY SPRINGS | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 57
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | MORRILL VS. HAY SPRINGS | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 57" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | MORRILL VS. HAY SPRINGS | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 57
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1666006.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | LUBBOCK-COOPER VS. WEST PLAINS | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 58" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | LUBBOCK-COOPER VS. WEST PLAINS | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 58
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | LUBBOCK-COOPER VS. WEST PLAINS | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 58" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | LUBBOCK-COOPER VS. WEST PLAINS | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 58
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1666005.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | CONSTANTINE VS. ALLEGAN | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 59" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | CONSTANTINE VS. ALLEGAN | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 59
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | CONSTANTINE VS. ALLEGAN | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 59" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | CONSTANTINE VS. ALLEGAN | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 59
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1666004.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | CORNERSVILLE VS. SANTA FE | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 60" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | CORNERSVILLE VS. SANTA FE | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 60
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | CORNERSVILLE VS. SANTA FE | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 60" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | CORNERSVILLE VS. SANTA FE | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 60
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1666003.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | HBR VS. INDIAN CREEK | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 61" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | HBR VS. INDIAN CREEK | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 61
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | HBR VS. INDIAN CREEK | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 61" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | HBR VS. INDIAN CREEK | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 61
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1666002.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | CALVARY VS. SBCA | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 62" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | CALVARY VS. SBCA | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 62
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | CALVARY VS. SBCA | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 62" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | CALVARY VS. SBCA | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 62
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1666001.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | TEMPLE VS. WALTERS | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 63" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | TEMPLE VS. WALTERS | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 63
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | TEMPLE VS. WALTERS | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 63" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | TEMPLE VS. WALTERS | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 63
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1666000.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | MATER ACADEMY BAY VS. MARATHON | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 64" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | MATER ACADEMY BAY VS. MARATHON | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 64
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | MATER ACADEMY BAY VS. MARATHON | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 64" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | MATER ACADEMY BAY VS. MARATHON | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 64
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1665999.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | CALVIN VS. COLEMAN | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 65" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | CALVIN VS. COLEMAN | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 65
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | CALVIN VS. COLEMAN | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 65" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | CALVIN VS. COLEMAN | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 65
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1665998.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | PERU VS. SARANAC | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 66" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | PERU VS. SARANAC | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 66
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | PERU VS. SARANAC | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 66" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | PERU VS. SARANAC | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 66
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1665997.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | MPCA | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 67" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | MPCA | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 67
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | MPCA | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 67" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | MPCA | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 67
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1665996.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | VARSITY BOYS AND GIRLS WRESTLING | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 68" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | VARSITY BOYS AND GIRLS WRESTLING | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 68
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | VARSITY BOYS AND GIRLS WRESTLING | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 68" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | VARSITY BOYS AND GIRLS WRESTLING | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 68
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1665995.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | NORTHSIDE VS. CAVE SPRING | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 69" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | NORTHSIDE VS. CAVE SPRING | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 69
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | NORTHSIDE VS. CAVE SPRING | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 69" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | NORTHSIDE VS. CAVE SPRING | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 69
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1665994.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | MONTICELLO VS. MILLS E. GODWIN | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 70" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | MONTICELLO VS. MILLS E. GODWIN | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 70
+#EXTINF:-1 tvg-id="" tvg-name="ENDED | MONTICELLO VS. MILLS E. GODWIN | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 70" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",ENDED | MONTICELLO VS. MILLS E. GODWIN | Tue 08 Dec 17:25 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 70
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1665993.ts
 #EXTINF:-1 tvg-id="" tvg-name="LIVE | PINECREST VS. SEVENTY- FIRST | Tue 08 Dec 17:28 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 71" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",LIVE | PINECREST VS. SEVENTY- FIRST | Tue 08 Dec 17:28 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 71
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1665992.ts
@@ -18217,15 +18213,15 @@ http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1665964.ts
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1665963.ts
 #EXTINF:-1 tvg-id="" tvg-name="ENDED | NHL NHL ON THE FLY | Tue 08 Dec 06:00 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?ver=93333" group-title="USA VIAPLAY NHL PPV",ENDED | NHL NHL ON THE FLY | Tue 08 Dec 06:00 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 1
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1126471.ts
-#EXTINF:-1 tvg-id="" tvg-name="NEXT | NHL MONTREAL - VEGAS | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?ver=93333" group-title="USA VIAPLAY NHL PPV",NEXT | NHL MONTREAL - VEGAS | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 2
+#EXTINF:-1 tvg-id="" tvg-name="LIVE | NHL MONTREAL - VEGAS | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?ver=93333" group-title="USA VIAPLAY NHL PPV",LIVE | NHL MONTREAL - VEGAS | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 2
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1126470.ts
-#EXTINF:-1 tvg-id="" tvg-name="NEXT | NHL WINNIPEG - PHILADELPHIA | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?ver=93333" group-title="USA VIAPLAY NHL PPV",NEXT | NHL WINNIPEG - PHILADELPHIA | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 3
+#EXTINF:-1 tvg-id="" tvg-name="LIVE | NHL WINNIPEG - PHILADELPHIA | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?ver=93333" group-title="USA VIAPLAY NHL PPV",LIVE | NHL WINNIPEG - PHILADELPHIA | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 3
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1126469.ts
-#EXTINF:-1 tvg-id="" tvg-name="NEXT | NHL CAROLINA - NY RANGERS | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?ver=93333" group-title="USA VIAPLAY NHL PPV",NEXT | NHL CAROLINA - NY RANGERS | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 4
+#EXTINF:-1 tvg-id="" tvg-name="LIVE | NHL CAROLINA - NY RANGERS | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?ver=93333" group-title="USA VIAPLAY NHL PPV",LIVE | NHL CAROLINA - NY RANGERS | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 4
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1126468.ts
-#EXTINF:-1 tvg-id="" tvg-name="NEXT | NHL FLORIDA - BOSTON | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 5" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?ver=93333" group-title="USA VIAPLAY NHL PPV",NEXT | NHL FLORIDA - BOSTON | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 5
+#EXTINF:-1 tvg-id="" tvg-name="LIVE | NHL FLORIDA - BOSTON | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 5" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?ver=93333" group-title="USA VIAPLAY NHL PPV",LIVE | NHL FLORIDA - BOSTON | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 5
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1126467.ts
-#EXTINF:-1 tvg-id="" tvg-name="NEXT | NHL OTTAWA - ANAHEIM | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 6" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?ver=93333" group-title="USA VIAPLAY NHL PPV",NEXT | NHL OTTAWA - ANAHEIM | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 6
+#EXTINF:-1 tvg-id="" tvg-name="LIVE | NHL OTTAWA - ANAHEIM | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 6" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?ver=93333" group-title="USA VIAPLAY NHL PPV",LIVE | NHL OTTAWA - ANAHEIM | Tue 08 Dec 19:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 6
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1126466.ts
 #EXTINF:-1 tvg-id="" tvg-name="NEXT | NHL PITTSBURGH - CHICAGO | Tue 08 Dec 19:35 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 7" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?ver=93333" group-title="USA VIAPLAY NHL PPV",NEXT | NHL PITTSBURGH - CHICAGO | Tue 08 Dec 19:35 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 7
 http://cf.business-cloud-8.ru/live/1867a8dea2/c34ad28eba/1126465.ts

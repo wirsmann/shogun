@@ -185,6 +185,30 @@ class ApplyPlaylistConfigTests(unittest.TestCase):
         self.assertIn('tvg-name="Edited Channel"', result)
         self.assertNotIn("Not Present", result)
 
+    def test_test_playlist_gets_all_rules_after_copy_from_strong(self):
+        self.playlist = self.root / "test.m3u"
+        self.playlist.write_text(
+            '#EXTM3U\n'
+            '#EXTINF:-1 tvg-name="HULU TEST" group-title="USA \ufe0fHULU NETWORK",HULU TEST\n'
+            'https://provider/live/user/pass/1.ts\n'
+            '#EXTINF:-1 tvg-name="WILD TV" group-title="CANADA GENERAL",WILD TV\n'
+            'https://provider/live/user/pass/2.ts\n'
+            '#EXTINF:-1 tvg-name="MINNESOTA WILD" group-title="USA NHL TEAM PPV",MINNESOTA WILD\n'
+            'https://provider/live/user/pass/3.ts\n'
+            '#EXTINF:-1 tvg-name="RDS" group-title="CANADA NEWS",RDS\n'
+            'https://provider/live/user/pass/4.ts\n',
+            encoding="utf-8",
+        )
+        self.write_config([], playlist="*")
+
+        self.assertEqual(apply_config(self.playlist, self.config), (0, 0))
+        result = self.playlist.read_text(encoding="utf-8")
+        self.assertNotIn("HULU TEST", result)
+        self.assertNotIn('tvg-name="RDS"', result)
+        self.assertIn('group-title="CANADA DOCUMENTARY"', result)
+        self.assertIn('tvg-name="MINNESOTA WILD"', result)
+        self.assertIn('group-title="USA NHL TEAM PPV"', result)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -169,7 +169,7 @@ http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498813.ts
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498815.ts
 #EXTINF:-1 tvg-id="" tvg-name="CNN INTERNATIONAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14016.png?52952" group-title="CANADA NEWS",CNN INTERNATIONAL
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498814.ts
-#EXTINF:-1 tvg-id="CookingChannel.ca" tvg-name="COOKING CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8272.jpg?43738" group-title="CANADA GENERAL",COOKING CHANNEL
+#EXTINF:-1 tvg-id="CookingChannel.ca" tvg-name="COOKING CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8272.jpg?43738" group-title="CANADA DOCUMENTARY",COOKING CHANNEL
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498767.ts
 #EXTINF:-1 tvg-id="cottagelife.ca" tvg-name="COTTAGE LIFE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13628.png?64315" group-title="CANADA GENERAL",COTTAGE LIFE
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498766.ts
@@ -353,12 +353,8 @@ http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498674.ts
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498673.ts
 #EXTINF:-1 tvg-id="" tvg-name="SUPER CHANNEL VAULT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3100.jpg?62229" group-title="CANADA GENERAL",SUPER CHANNEL VAULT
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498665.ts
-#EXTINF:-1 tvg-id="SuperEcran2.ca" tvg-name="SUPER ECRAN 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3104.jpg?38491" group-title="CANADA GENERAL",SUPER ECRAN 2
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498663.ts
 #EXTINF:-1 tvg-id="" tvg-name="TCM" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11321.png?24710" group-title="CANADA GENERAL",TCM
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498660.ts
-#EXTINF:-1 tvg-id="SuperEcran4.ca" tvg-name="SUPER ECRAN 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3104.jpg?38491" group-title="CANADA GENERAL",SUPER ECRAN 4
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/498661.ts
 #EXTINF:-1 tvg-id="Smithsonian.ca" tvg-name="SMITHSONIAN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3051.png?98911" group-title="CANADA GENERAL",SMITHSONIAN
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/695096.ts
 #EXTINF:-1 tvg-id="ICITeleToronto.ca" tvg-name="TELE TOON EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14823.jpg?27587" group-title="CANADA GENERAL",TELE TOON EAST
@@ -5705,7 +5701,7 @@ http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/434014.ts
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/325909.ts
 #EXTINF:-1 tvg-id="Comet.us" tvg-name="COMET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3064.jpg?1960" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",COMET
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/325853.ts
-#EXTINF:-1 tvg-id="CookingChannel.us" tvg-name="COOKING CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8272.jpg?22708" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",COOKING CHANNEL
+#EXTINF:-1 tvg-id="CookingChannel.us" tvg-name="COOKING CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8272.jpg?22708" group-title="USA DOCUMENTARY",COOKING CHANNEL
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/325825.ts
 #EXTINF:-1 tvg-id="CourtTV.us" tvg-name="COURT TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13520.jpg?65798" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",COURT TV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/325916.ts
@@ -6183,46 +6179,6 @@ http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/325994.ts
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/325949.ts
 #EXTINF:-1 tvg-id="zeetv.us" tvg-name="ZEE TV" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/10628.jpg?27108" group-title="USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",ZEE TV
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1910079.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS INFO ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS INFO ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671017.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 1 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 1 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671016.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 2 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 2 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671015.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 3 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 3 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671014.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 4 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 4 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671013.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 5 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 5 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671012.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 6 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 6 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671011.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 7 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 7 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671010.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 8 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 8 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671009.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 9 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 9 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671008.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 10 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 10 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671007.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 11 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 11 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671006.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 12 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 12 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671005.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 13 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 13 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671004.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 14 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 14 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671003.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 15 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 15 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671002.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 16 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 16 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671001.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 17 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 17 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/671000.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 18 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 18 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/670999.ts
-#EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 19 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 19 ᴴᴰ
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/670998.ts
 #EXTINF:-1 tvg-id="" tvg-name="DISNEY+ PREMIERE 1 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISNEY+ PREMIERE 1 ᴿᴬᵂ
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1474918.ts
 #EXTINF:-1 tvg-id="" tvg-name="DISNEY+ PREMIERE 2 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISNEY+ PREMIERE 2 ᴿᴬᵂ
@@ -7609,204 +7565,6 @@ http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1855363.ts
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1855362.ts
 #EXTINF:-1 tvg-id="game.1855361" tvg-name="PPV EVENT 70" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA PPV EVENT ⁽ᴮᴷ⁾",PPV EVENT 70
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1855361.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 1
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899901.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 2
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899900.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 3
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899899.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 4
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899898.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 5" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 5
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899897.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 6" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 6
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899896.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 7" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 7
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899895.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 8" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 8
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899894.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 9" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 9
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899893.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 10" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 10
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899892.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 11" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 11
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899891.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 12" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 12
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899890.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 13" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 13
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899889.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 14" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 14
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899888.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 15" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 15
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899887.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 16" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 16
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899886.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 17" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 17
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899885.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 18" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 18
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899884.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 19" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 19
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899883.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 20" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 20
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899882.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 21" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 21
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899881.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 22" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 22
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899880.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 23" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 23
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899879.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 24" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 24
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899878.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 25" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 25
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899877.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 26" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 26
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899876.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 27" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 27
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899875.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 28" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 28
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899874.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 29" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 29
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899873.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 30" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 30
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899872.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 31" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 31
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899871.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 32" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 32
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899870.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 33" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 33
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899869.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 34" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 34
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899868.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 35" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 35
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899867.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 36" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 36
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899866.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 37" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 37
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899865.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 38" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 38
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899864.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 39" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 39
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899863.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 40" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 40
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899862.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 41" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 41
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899861.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 42" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 42
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899860.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 43" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 43
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899859.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 44" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 44
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899858.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 45" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 45
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899857.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 46" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 46
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899856.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 47" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 47
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899855.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 48" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 48
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899854.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 49" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 49
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899853.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 50" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 50
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899852.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 51" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 51
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899851.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 52" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 52
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899850.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 53" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 53
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899849.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 54" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 54
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899848.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 55" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 55
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899847.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 56" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 56
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899846.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 57" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 57
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899845.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 58" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 58
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899844.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 59" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 59
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899843.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 60" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 60
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899842.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 61" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 61
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899841.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 62" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 62
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899840.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 63" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 63
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899839.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 64" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 64
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899838.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 65" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 65
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899837.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 66" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 66
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899836.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 67" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 67
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899835.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 68" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 68
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899834.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 69" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 69
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899833.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 70" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 70
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899832.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 71" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 71
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899831.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 72" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 72
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899830.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 73" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 73
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899829.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 74" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 74
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899828.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 75" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 75
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899827.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 76" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 76
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899826.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 77" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 77
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899825.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 78" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 78
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899824.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 79" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 79
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899823.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 80" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 80
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899822.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 81" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 81
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899821.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 82" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 82
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899820.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 83" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 83
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899819.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 84" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 84
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899818.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 85" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 85
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899817.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 86" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 86
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899816.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 87" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 87
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899815.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 88" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 88
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899814.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 89" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 89
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899813.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 90" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 90
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899812.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 91" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 91
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899811.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 92" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 92
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899810.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 93" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 93
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899809.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 94" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 94
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899808.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 95" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 95
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899807.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 96" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 96
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899806.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 97" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 97
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899805.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 98" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 98
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899804.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 99" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 99
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1899803.ts
 #EXTINF:-1 tvg-id="" tvg-name="SUPERSPORT TENNIS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12430.jpg?ver=69335" group-title="USA SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",SUPERSPORT TENNIS
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/325091.ts
 #EXTINF:-1 tvg-id="game.604332" tvg-name="NHL ALTERNATE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8187.png?ver=79755" group-title="USA NHL PPV",NHL ALTERNATE
@@ -11733,106 +11491,6 @@ http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2238469.ts
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2238468.ts
 #EXTINF:-1 tvg-id="" tvg-name="Disney+ USA 300" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ PPV VIP",Disney+ USA 300
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2238467.ts
-#EXTINF:-1 tvg-id="" tvg-name="China @ Nov 19 6:20 AM :Fubo US 01" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",China @ Nov 19 6:20 AM :Fubo US 01
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239219.ts
-#EXTINF:-1 tvg-id="" tvg-name="Challenger Tour Live: Helsinki vs ATP Early Rounds @ Nov 19 6:30 AM :Fubo US 02" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Challenger Tour Live: Helsinki vs ATP Early Rounds @ Nov 19 6:30 AM :Fubo US 02
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239218.ts
-#EXTINF:-1 tvg-id="" tvg-name="Sri Lanka A vs Afghanistan A @ Nov 19 8:30 AM :Fubo US 03" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Sri Lanka A vs Afghanistan A @ Nov 19 8:30 AM :Fubo US 03
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239217.ts
-#EXTINF:-1 tvg-id="" tvg-name="United Tigers at Emirates Eagles @ Nov 19 11:00 AM :Fubo US 04" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",United Tigers at Emirates Eagles @ Nov 19 11:00 AM :Fubo US 04
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239216.ts
-#EXTINF:-1 tvg-id="" tvg-name="Las Vegas: Miami Padel Club vs Los Angeles Beat @ Nov 19 1:00 PM :Fubo US 05" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Las Vegas: Miami Padel Club vs Los Angeles Beat @ Nov 19 1:00 PM :Fubo US 05
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239215.ts
-#EXTINF:-1 tvg-id="" tvg-name="CAA Tournament: Towson vs UNC Wilmington @ Nov 19 3:00 PM :Fubo US 06" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",CAA Tournament: Towson vs UNC Wilmington @ Nov 19 3:00 PM :Fubo US 06
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239214.ts
-#EXTINF:-1 tvg-id="" tvg-name="Las Vegas: Toronto Polar Bears vs DC Matrix @ Nov 19 4:00 PM :Fubo US 07" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Las Vegas: Toronto Polar Bears vs DC Matrix @ Nov 19 4:00 PM :Fubo US 07
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239213.ts
-#EXTINF:-1 tvg-id="" tvg-name="Newfoundland Regiment at Charlottetown Islanders @ Nov 19 6:00 PM :Fubo US 08" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Newfoundland Regiment at Charlottetown Islanders @ Nov 19 6:00 PM :Fubo US 08
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239212.ts
-#EXTINF:-1 tvg-id="" tvg-name="CAA Tournament: Stony Brook vs Campbell @ Nov 19 7:00 PM :Fubo US 09" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",CAA Tournament: Stony Brook vs Campbell @ Nov 19 7:00 PM :Fubo US 09
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239211.ts
-#EXTINF:-1 tvg-id="" tvg-name="San Diego Stingrays at Las Vegas Smash @ Nov 19 8:00 PM :Fubo US 10" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",San Diego Stingrays at Las Vegas Smash @ Nov 19 8:00 PM :Fubo US 10
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239210.ts
-#EXTINF:-1 tvg-id="" tvg-name="Gonzaga at Washington State @ Nov 19 9:00 PM :Fubo US 11" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Gonzaga at Washington State @ Nov 19 9:00 PM :Fubo US 11
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239209.ts
-#EXTINF:-1 tvg-id="" tvg-name="Gonzaga at Washington State @ Nov 19 9:00 PM :Fubo US 12" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Gonzaga at Washington State @ Nov 19 9:00 PM :Fubo US 12
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239208.ts
-#EXTINF:-1 tvg-id="" tvg-name="Florida Goats at Houston Volts @ Nov 19 11:00 PM :Fubo US 13" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Florida Goats at Houston Volts @ Nov 19 11:00 PM :Fubo US 13
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239207.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 14" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 14
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239206.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 15" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 15
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239205.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 16" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 16
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239204.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 17" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 17
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239203.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 18" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 18
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239202.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 19" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 19
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239201.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 20" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 20
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239200.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 21" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 21
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239199.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 22" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 22
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239198.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 23" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 23
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239197.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 24" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 24
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239196.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 25" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 25
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239195.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 26" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 26
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239194.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 27" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 27
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239193.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 28" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 28
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239192.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 29" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 29
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239191.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 30" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 30
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239190.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 31" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 31
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239189.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 32" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 32
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239188.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 33" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 33
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239187.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 34" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 34
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239186.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 35" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 35
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239185.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 36" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 36
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239184.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 37" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 37
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239183.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 38" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 38
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239182.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 39" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 39
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239181.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 40" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 40
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239180.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 41" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 41
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239179.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 42" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 42
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239178.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 43" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 43
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239177.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 44" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 44
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239176.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 45" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 45
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239175.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 46" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 46
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239174.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 47" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 47
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239173.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 48" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 48
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239172.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 49" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 49
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239171.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fubo US 50" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13955.png?ver=85428" group-title="USA FUBO PPV VIP",Fubo US 50
-http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/2239170.ts
 #EXTINF:-1 tvg-id="skysportsnews.uk" tvg-name="SKY SPORT NEWS ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12268.jpg?61361" group-title="SPORT ON AIR" channel-studio-id="WyJza3lzcG9ydHNuZXdzLnVrIiwiU0tZIFNQT1JUIE5FV1Mg4bS_4bSs4bWCIiwiU1BPUlQgT04gQUlSIOKBuOG0tyIsIlNLWSBTUE9SVCBORVdTIOG0v-G0rOG1giIsIiIsMF0",SKY SPORT NEWS ᴿᴬᵂ
 http://cf.business-cloud-8.ru/live/4ac1fac07a/0c8ddb0966/1562537.ts
 #EXTINF:-1 tvg-id="skysportscricket.uk" tvg-name="SKY SPORT CKRECKT ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11981.jpg?19808" group-title="SPORT ON AIR" channel-studio-id="WyJza3lzcG9ydHNjcmlja2V0LnVrIiwiU0tZIFNQT1JUIENLUkVDS1Qg4bS_4bSs4bWCIiwiU1BPUlQgT04gQUlSIOKBuOG0tyIsIlNLWSBTUE9SVCBDS1JFQ0tUIOG0v-G0rOG1giIsIiIsMF0",SKY SPORT CKRECKT ᴿᴬᵂ

@@ -11,6 +11,8 @@ import tempfile
 from collections import defaultdict
 from pathlib import Path
 
+import Xtream2m3u
+
 
 IDENTITY_FIELDS = ("tvg_id", "tvg_name", "group_title", "title", "epg_source")
 SET_FIELDS = {"name", "tvg_id", "epg_source", "group_title"}
@@ -171,6 +173,43 @@ def apply_changes(line, changes):
     return content + ending
 
 
+def apply_playlist_rules(lines, playlist_name):
+    removals = []
+    changed = False
+    for line_index, line in enumerate(lines):
+        content, ending = line_content_and_ending(line)
+        if not content.startswith("#EXTINF:"):
+            continue
+        metadata, title = split_extinf(content)
+        attributes = parse_attributes(metadata)
+        channel_name = attributes.get("tvg-name") or title.strip()
+        group_title = attributes.get("group-title", "")
+        stream_index = channel_stream_line(lines, line_index)
+        stream, _stream_ending = line_content_and_ending(lines[stream_index])
+        is_live = "/live/" in stream.casefold()
+
+        if Xtream2m3u.hidden_group(group_title, playlist_name) or (
+            is_live and Xtream2m3u.channel_name_removal_rule(channel_name)
+        ):
+            removals.append((line_index, stream_index))
+            continue
+
+        if is_live:
+            normalized_group = Xtream2m3u.move_channel_group(channel_name, group_title)
+        else:
+            normalized_group = Xtream2m3u.tidy_group(group_title)
+        normalized_group = normalized_group.upper()
+        if normalized_group != group_title:
+            lines[line_index] = (
+                set_attribute(content, "group-title", normalized_group) + ending
+            )
+            changed = True
+
+    for start_index, end_index in sorted(removals, reverse=True):
+        del lines[start_index:end_index + 1]
+    return changed or bool(removals), len(removals)
+
+
 def apply_config(playlist_path, config_path):
     playlist_path = Path(playlist_path)
     config_path = Path(config_path)
@@ -198,8 +237,6 @@ def apply_config(playlist_path, config_path):
         for entry, edit in zip(config["channels"], edits)
         if edit[0] in identities
     ]
-    if not applicable:
-        return 0, len(missing)
 
     removals = []
     for edit, (identity, changes, remove) in applicable:
@@ -213,6 +250,12 @@ def apply_config(playlist_path, config_path):
 
     for start_index, end_index in sorted(removals, reverse=True):
         del lines[start_index:end_index + 1]
+
+    rules_changed = False
+    if playlist_path.name.casefold() == "test.m3u":
+        rules_changed, _filtered_count = apply_playlist_rules(lines, playlist_path.name)
+    if not applicable and not removals and not rules_changed:
+        return 0, len(missing)
 
     output = ("".join(lines)).encode("utf-8")
     if has_bom:

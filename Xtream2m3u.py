@@ -53,6 +53,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+import unicodedata
 
 UA = "Mozilla/5.0 (xtream2m3u)"
 
@@ -479,7 +480,7 @@ CHANNEL_NAME_REMOVAL_PATTERNS = tuple(
 )
 
 # Additional group filters for these playlists only. Update these lists as needed.
-AGGRESSIVE_FILTER_PLAYLISTS = frozenset(("josh.m3u", "mom.m3u"))
+AGGRESSIVE_FILTER_PLAYLISTS = frozenset(("josh.m3u", "mom.m3u", "test.m3u"))
 AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS = (
     "CANADA CBC",
     "CANADA CFL",
@@ -487,7 +488,7 @@ AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS = (
     "CANADA FUBO",
     "CANADA ROGERS SUPER SPORTS PACK",
     "CANADA SOCCER",
-    "CANADA VICTORY"
+    "CANADA VICTORY",
     "CANADA WEST",
     "CANADA WHL",
     "USA 24/7",
@@ -498,8 +499,10 @@ AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS = (
     "USA BTN+",
     "USA CBS",
     "USA CW",
+    "USA DAZN",
     "USA FIFA",
     "USA FLO",
+    "USA FUBO",
     "USA FOX",
     "USA GOLF",
     "USA HULU",
@@ -537,17 +540,24 @@ AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS = (
 
 
 def hidden_group(group, playlist=None):
-    up = str(group or "").upper()
-    if any(term.upper() in up for term in HIDDEN_GROUP_SUBSTRINGS if term):
+    up = normalized_group_text(group)
+    if any(normalized_group_text(term) in up for term in HIDDEN_GROUP_SUBSTRINGS if term):
         return True
     if os.path.basename(str(playlist or "")).casefold() not in AGGRESSIVE_FILTER_PLAYLISTS:
         return False
-    normalized = str(tidy_group(group) or "").upper()
+    normalized = normalized_group_text(tidy_group(group))
     return any(
-        term.upper() in candidate
+        normalized_group_text(term) in candidate
         for term in AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS
         for candidate in (up, normalized)
     )
+
+
+def normalized_group_text(group):
+    value = unicodedata.normalize("NFKC", str(group or ""))
+    value = "".join(character for character in value
+                    if unicodedata.category(character) not in ("Cf", "Mn"))
+    return re.sub(r"\s+", " ", value).upper()
 
 
 # Replace matching text in all emitted live, movie, and series group titles.
