@@ -164,6 +164,9 @@ def build_baseline(cats, live):
             tvg_id = f"game.{s['stream_id']}"
             game_chans.append((tvg_id, show, s.get("stream_icon"), game_groups[group.upper()]))
         moved_to = X.move_channel_group(show, group)
+        if X.hidden_group(moved_to, BASELINE):   # moved into a hidden group (Faith, Shopping)
+            removed.append((name, group, f"hidden group {moved_to.upper()}"))
+            continue
         if moved_to.upper() != X.tidy_group(group).upper():
             moves[(X.tidy_group(group).upper(), moved_to.upper())] = \
                 moves.get((X.tidy_group(group).upper(), moved_to.upper()), 0) + 1

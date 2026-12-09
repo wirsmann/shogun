@@ -479,7 +479,9 @@ def foreign_name(name):
 
 # Any group containing one of these strings is hidden (case-insensitive).
 # Add more strings here to hide additional groups.
-HIDDEN_GROUP_SUBSTRINGS = ("TELEMUNDO NETWORK", " UNIMAS", "UNIVISION",)
+HIDDEN_GROUP_SUBSTRINGS = ("TELEMUNDO NETWORK", " UNIMAS", "UNIVISION",
+                           # groups made by CHANNEL_GROUP_MOVES that aren't wanted
+                           "CANADA FAITH", "USA FAITH", "CANADA SHOPPING", "USA SHOPPING")
 
 # Live channel names containing one of these complete words/phrases are removed.
 # Add exact channel names to the exception set to keep them.
@@ -539,7 +541,6 @@ AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS = (
     "USA NBC",
     "USA NCAA",
     "USA NETFLIX",
-    "USA NEWS",
     "USA NFHS",
     "USA NFL",
     "USA NHL REPLAY",
@@ -618,52 +619,100 @@ CHANNEL_GROUP_MOVES = {
     "Cinema": ("AMC", "CRAVE", "CRAVE1", "CRAVE2", "CRAVE3", "CRAVE4", "TMN", "HBO",
                "MOVIETIME", "MOVIE TIME", "SUPER CHANNEL", "TCM", "IFC", "FXM", "MGM",
                "SUNDANCE", "HALLMARK MOVIES", "HALLMARK M & M", "SILVER SCREEN",
-               "INDIEPLEX", "RETROPLEX", "NET MOVIES", "EL REY", "LIFETIME MOVIE"),
-    "News": ("CNBC", "CNN", "CP24", "CPAC", "HLN", "MSNBC", "FOX NEWS", "BNN",
+               "INDIEPLEX", "RETROPLEX", "NET MOVIES", "EL REY", "LIFETIME MOVIE",
+               "SHOWTIME", "STARZ", "CINEMAX", "EPIX", "MOVIEPLEX", "THE MOVIE CHANNEL",
+               "SONY MOVIE", "FX MOVIES", "SCREENPIX", "ACTION MAX", "MOREMAX", "MOVIEMAX",
+               "OUTERMAX"),
+    # Sports before News so "ESPN NEWS" stays with sports.
+    "Sports": ("GOLF", "NBA TV", "ONE SOCCER", "FIGHT NETWORK", "THE FIGHT NETWORK", "WFN",
+               "WORLD FISHING NETWORK", "GINX ESPORTS", "ACC NETWORK", "SEC NETWORK", "MSG",
+               "CHICAGO SPORTS NETWORK", "TVG", "RED BULL TV", "RALLY TV", "MAV TV",
+               "MOTORTREND", "OUTDOOR CHANNEL", "PURSUIT CHANNEL", "WIRED2FISH",
+               "COWBOY CHANNEL", "OUTSIDE TV", "SPACE CITY", "ESPN", "FOX SPORTS", "FOX SPORTSTIME",
+               "FOX SOCCER", "NBC SPORTS", "NBC GOLF", "NBC SN", "CBS SPORTS", "CSN",
+               "FANDUEL", "SPORTSNET", "SPECTRUM SPORTSNET", "TSN", "BEIN", "NFL NETWORK",
+               "MLB NETWORK", "NHL NETWORK", "BIG TEN", "PAC 12", "TENNIS", "WILLOW", "NESN",
+               "YES NETWORK", "SPORTSMAN", "OLYMPIC CHANNEL"),
+    # Anything with the word NEWS in it lands here too (e.g. "CBC WINDSOR NEWS").
+    "News": ("CNBC", "CNN", "CP24", "CPAC", "HLN", "MSNBC", "FOX NEWS", "FOX BUSINESS", "BNN",
              "BUSINESS NEWS NETWORK", "CBC NEWS", "CTV NEWS", "GLOBAL NEWS", "CITY NEWS",
+             "ABC NEWS", "CBS NEWS", "LIVENOW", "BLOOMBERG", "C-SPAN", "AL JAZEERA",
              "WEATHER NETWORK", "THE WEATHER CHANNEL", "CHEDDAR", "LOCAL NOW",
-             "REAL AMERICA'S VOICE", "BLAZE TV", "NEWSMAX", "SPECTRUM BAY NEWS", "BBC WORLD"),
+             "REAL AMERICA'S VOICE", "BLAZE TV", "NEWSMAX", "BBC WORLD",
+             re.compile(r"(?<![A-Z0-9])NEWS(?![A-Z0-9])")),
     "Crime": ("CRIME", "INVESTIGATION DISCOVERY", "ID INVESTIGATION", "COURT TV",
               "LAW & CRIME", "JUSTICE CENTRAL", "OXYGEN"),
-    "Documentary": ("A&E", "A & E", "DISCOVERY", "DISCOVERY+",
-                    "HISTORY", "HISTORY2", "HISTORIA", "H2", "AHC", "NATIONAL GEOGRAPHIC",
-                    "NAT GEO", "ANIMAL PLANET", "BBC EARTH", "BBC FIRST",
-                    "WILD TV", "CTV WILD", "CTV NATURE", "SMITHSONIAN", "DOCUMENTARY",
-                    "RT DOCUMENTARY", "DESTINATION AMERICA", "MILITARY HISTORY",
-                    "AMERICA HEROES"),
+    "Documentary": ("A&E", "A & E", "DISCOVERY", "DISCOVERY+", "HISTORY", "HISTORY2",
+                    "HISTORIA", "H2", "AHC", "NATIONAL GEOGRAPHIC", "NAT GEO", "ANIMAL PLANET",
+                    "BBC EARTH", "BBC FIRST", "WILD TV", "CTV WILD", "CTV NATURE",
+                    "SMITHSONIAN", "DOCUMENTARY", "RT DOCUMENTARY", "DESTINATION AMERICA",
+                    "MILITARY HISTORY", "AMERICA HEROES"),
+    # Drama/entertainment channels: back to the country's general group
+    # (CANADA GENERAL / USA ENTERTAINMENT) wherever the provider filed them.
+    "General": ("LIFETIME", "ABC SPARK", "FOX SOUL", "FX", "FXX", "SHOWCASE", "ADULT SWIM",
+                "CTV DRAMA", "CTV COMEDY", "CTV SCIFI", "SPIKE", "FETV", "START TV",
+                "VISION", "INSP", "BYU TV"),
     "Lifestyle": ("HGTV", "FOOD NETWORK", "COOKING", "THE COOKING CHANNEL", "DIY", "TLC",
                   "TRAVEL", "W NETWORK", "W-NETWORK", "SLICE", "GUSTO", "MAKEFUL",
-                  "COTTAGE LIFE", "CTV LIFE", "DTOUR", "MAGNOLIA", "TASTEMADE", "FASHION ONE"),
+                  "COTTAGE LIFE", "CTV LIFE", "DTOUR", "MAGNOLIA", "TASTEMADE", "FASHION ONE",
+                  "RIDE TV"),
     "Kids": ("CARTOON NETWORK", "DISNEY", "NICK", "NICKELODEON", "TEEN NICK", "FAMILY",
              "TREEHOUSE", "TREE HOUSE", "YTV", "TELE TOON", "TELETOON", "KNOWLEDGE KIDS",
-             "LUDIKIDS"),
+             "LUDIKIDS", "PBS KIDS", "BOOMERANG", "BABY FIRST", "BABY TV"),
     "Music": ("MTV", "MUCH", "MUCH MUSIC", "MUCH_MUSIC", "CMT", "VH 1", "VH1", "BET JAMS",
               "BET SOUL", "MUSIC CHOICE", "AXS TV", "REVOLT", "STINGRAY", "BEST HITS RADIO",
-              "CJWV"),
-    "Sports": ("GOLF", "NBA TV", "ONE SOCCER", "FIGHT NETWORK", "WFN", "WORLD FISHING NETWORK",
-               "GINX ESPORTS", "ACC NETWORK", "SEC NETWORK", "MSG", "CHICAGO SPORTS NETWORK",
-               "TVG", "RED BULL TV", "RALLY TV", "MAV TV", "MOTORTREND", "OUTDOOR CHANNEL",
-               "PURSUIT CHANNEL", "WIRED2FISH", "COWBOY CHANNEL", "OUTSIDE TV",
-               "SPACE CITY HOME NETWORK"),
-    "Faith": ("DAYSTAR", "TBN", "EWTN", "VISION", "HOPE CHANNEL", "BYU TV", "INSP",
-              "GREAT AMERICAN FAITH", "THE VICTORY CHANNEL", "BET GOSPEL"),
-    # Drama/entertainment channels sent back to the general group if the
-    # provider files them somewhere else (e.g. Lifetime in Documentary).
-    "General": ("LIFETIME", "ABC SPARK"),
+              "CJWV", "FUSE", "BET GOSPEL"),
+    # Faith and Shopping groups are hidden (see HIDDEN_GROUP_SUBSTRINGS), so
+    # anything listed here is dropped from every playlist.
+    "Faith": ("DAYSTAR", "TBN", "EWTN", "HOPE CHANNEL", "GREAT AMERICAN FAITH",
+              "THE VICTORY CHANNEL"),
+    "Shopping": ("HSN", "QVC", "SHOP LC", "SHOPPING", "TSC", "JEWELRY TV"),
+    "24/7": ("24/7", "PETER GRIFFIN 24H"),
+    # US network stations (national feeds and local affiliates).
+    "ABC": ("ABC",),
+    "CBS": ("CBS",),
+    "NBC": ("NBC",),
+    "FOX": ("FOX",),
+    "CW": ("CW",),
+    # Canadian local stations.
+    "Locals": ("CBC", "CTV", "CTV2", "GLOBAL", "GLLOBL", "CITY TV", "CITYTV", "CHCH", "NTV",
+               "YES TV", "TVO", "OMNI"),
+    # Other US local / independent stations ("(WCTX)"-style call signs).
+    "US Locals": ("PBS", "KTLA", "WGN", "WGN9", "WSBK", "MY 9", "MYTV", "KUHT",
+                  re.compile(r"\([KW][A-Z]{2,3}\)")),
 }
 
-# Where a moved channel lands when the provider already has that group under a
-# longer name. Anything not listed lands in "<COUNTRY> <CATEGORY>".
+# Where a moved channel lands when it shouldn't be "<COUNTRY> <CATEGORY>":
+# the provider already has that group under a longer name, or the category
+# doesn't make sense for that country.
 MOVE_TARGETS = {
     "USA NEWS": "USA NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
     "USA CINEMA": "USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
     "USA KIDS": "USA KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
     "USA SPORTS": "USA SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
     "USA GENERAL": "USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+    "USA 24/7": "USA 24/7 CLASSIC SHOWS ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+    "USA ABC": "USA ABC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+    "USA CBS": "USA CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+    "USA NBC": "USA NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+    "USA FOX": "USA FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+    "USA CW": "USA CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+    "USA US LOCALS": "USA LOCALS",
+    # US networks/stations carried on Canadian cable stay in CANADA GENERAL
+    "CANADA ABC": "CANADA GENERAL",
+    "CANADA CBS": "CANADA GENERAL",
+    "CANADA NBC": "CANADA GENERAL",
+    "CANADA FOX": "CANADA GENERAL",
+    "CANADA CW": "CANADA GENERAL",
+    "CANADA US LOCALS": "CANADA GENERAL",
+    "CANADA 24/7": "CANADA GENERAL",
 }
+
 _MOVE_PATTERNS = tuple(
-    (suffix, tuple(re.compile(re.escape(prefix.upper()) + r"(?=$|[^A-Z0-9])")
-                   for prefix in prefixes))
+    (suffix, tuple(
+        (prefix.search if isinstance(prefix, re.Pattern) else
+         re.compile(re.escape(prefix.upper()) + r"(?=$|[^A-Z0-9])").match)
+        for prefix in prefixes))
     for suffix, prefixes in CHANNEL_GROUP_MOVES.items()
 )
 
@@ -690,7 +739,8 @@ def tidy_group(group):
 # name contains any of these words (whole words, case-insensitive).
 MOVE_SKIP_GROUPS = ("PPV", "24/7", "PRIME", "ROKU", "AT&T", "TUBI", "PEACOCK", "HULU",
                     "HBO MAX", "NETFLIX", "DISNEY+", "PARAMOUNT+", "CINEMANIA", "SPECTRUM",
-                    "MIAMI", "ABC", "CBS", "NBC", "FOX", "CW", "TV", "REPLAY", "VIP")
+                    "MIAMI", "ABC", "CBS", "NBC", "FOX", "CW", "TV", "REPLAY", "VIP",
+                    "TSN SPORT", "SUPER SPORTS PACK")
 _MOVE_SKIP_RE = re.compile(
     r"(?<![A-Z0-9])(?:%s)(?![A-Z0-9])" % "|".join(map(re.escape, MOVE_SKIP_GROUPS)))
 
@@ -705,7 +755,7 @@ def move_channel_group(name, group):
 
     channel_name = str(name or "").strip().upper()
     for suffix, patterns in _MOVE_PATTERNS:
-        if any(p.match(channel_name) for p in patterns):
+        if any(test(channel_name) for test in patterns):
             target = country.group(1).upper() + " " + suffix
             return MOVE_TARGETS.get(target.upper(), target)
     return normalized_group
