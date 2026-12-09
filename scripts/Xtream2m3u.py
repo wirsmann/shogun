@@ -686,6 +686,11 @@ CHANNEL_GROUP_MOVES = {
 # the provider already has that group under a longer name, or the category
 # doesn't make sense for that country.
 MOVE_TARGETS = {
+    # Crime and Lifestyle share the Documentary group (fewer groups)
+    "CANADA CRIME": "CANADA DOCUMENTARY",
+    "CANADA LIFESTYLE": "CANADA DOCUMENTARY",
+    "USA CRIME": "USA DOCUMENTARY",
+    "USA LIFESTYLE": "USA DOCUMENTARY",
     "USA NEWS": "USA NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
     "USA CINEMA": "USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
     "USA KIDS": "USA KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",

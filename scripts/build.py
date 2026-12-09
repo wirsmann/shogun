@@ -374,7 +374,9 @@ class Guide:
                 progs += 1
             out.write(b"</tv>\n")
         os.replace(tmp, path)
-        return len(used), progs
+        exact = {low.decode("utf-8", "replace"): self.channels[low][0].decode("utf-8", "replace")
+                 for low in used}
+        return len(used), progs, exact
 
 
 def read_xml_bytes(path):
@@ -448,7 +450,7 @@ def build_epg(game_chans, vendor_future, keep_ids, report):
             _, c, p = g.add(data, "vendor", skip_ids=webgrab_ids)
             log(f"  Vendor guide added {c} channels, {p} programmes")
 
-    chans_out, progs_out = g.write(EPG_FILE, keep_ids)
+    chans_out, progs_out, exact_ids = g.write(EPG_FILE, keep_ids)
     log(f"Saved EPG.xml ({chans_out} channels, {progs_out} programmes, "
         f"{EPG_FILE.stat().st_size / 1048576:.1f} MB) in {time.time() - t0:.1f}s")
     if keep_ids:
@@ -462,6 +464,7 @@ def build_epg(game_chans, vendor_future, keep_ids, report):
             for t, c, s, src in g.dupes:
                 w.writerow((t, c.decode(errors="replace"), s.decode(errors="replace"), src))
         log(f"  Wrote {len(g.dupes)} duplicates to {path.name}")
+    return exact_ids
 
 
 def _safe_read(path):
@@ -518,7 +521,7 @@ def main():
     X.write_removed_channels_report(str(REMOVED_REPORT), "all playlists", removed, reset=True)
 
     edit_bundle = load_edits()
-    written, skipped, keep_ids = [], [], set()
+    written, skipped, keep_ids, built = [], [], set(), {}
     for playlist, acct_name in PLAYLISTS.items():
         key = acct_name.casefold()
         if key not in accounts:
@@ -534,16 +537,32 @@ def main():
             APC.apply_playlist_rules(lines, playlist)   # re-check after edits move groups
         if CLEAN_NAMES:
             clean_display(lines)
-        write_playlist(ROOT / playlist, lines)
+        built[playlist] = lines
         keep_ids |= {i.lower() for i in TVG_ID_RE.findall("\n".join(lines[0::2])) if i}
-        written.append(playlist)
-        log(f"Saved {playlist} ({len(lines) // 2} channels, {acct_name}: {msg}; "
+        log(f"Built {playlist} ({len(lines) // 2} channels, {acct_name}: {msg}; "
             f"{applied} edits applied" + (f", {missing} not matched" if missing else "") + ")")
 
+    exact_ids = {}
     if not a.no_epg:
         log("Building EPG.xml...")
-        build_epg(game_chans, vendor, {i.encode() for i in keep_ids} if TRIM_EPG else None,
-                  a.epg_report)
+        exact_ids = build_epg(game_chans, vendor,
+                              {i.encode() for i in keep_ids} if TRIM_EPG else None, a.epg_report)
+
+    # Copy the guide's exact spelling of each tvg-id into the playlists
+    # ("AMC.ca" -> "amc.ca"), so players that match case-sensitively find it.
+    fixed = 0
+    for playlist, lines in built.items():
+        for i in range(0, len(lines), 2):
+            m = TVG_ID_RE.search(lines[i])
+            exact = exact_ids.get(m.group(1).lower()) if m and m.group(1) else None
+            if exact and exact != m.group(1):
+                lines[i] = lines[i][:m.start(1)] + exact + lines[i][m.end(1):]
+                fixed += 1
+        write_playlist(ROOT / playlist, lines)
+        written.append(playlist)
+    if fixed:
+        log(f"Matched the guide's upper/lower case for {fixed} tvg-ids across all playlists")
+    log(f"Saved {', '.join(written)}")
     pool.shutdown(wait=False)
 
     outputs = [ROOT / p for p in written] + ([ROOT / BASELINE] if BASELINE else [])
