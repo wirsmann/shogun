@@ -28,6 +28,8 @@ time (default 10). --list-categories saves every category name, marked
 KEEP or DROP, to categories.txt.
 Edit GROUP_REPLACEMENTS below to rename text in emitted group titles.
 Edit HIDDEN_GROUP_SUBSTRINGS below to hide groups by matching part of their name.
+Edit CHANNEL_NAME_REMOVAL_TERMS to remove live channels by complete words/phrases;
+gitScript.ps1 records matching removals in removed_channels.csv.
 
 The TV guide is saved to EPG.xml (--epg-file to rename, --no-epg to skip),
 trimmed to just the live channels kept in the playlist. Channels in the
@@ -39,6 +41,7 @@ Only uses the Python standard library - nothing to install.
 """
 import argparse
 import concurrent.futures
+import csv
 import datetime
 import gzip
 import json
@@ -454,6 +457,27 @@ def foreign_name(name):
 # Add more strings here to hide additional groups.
 HIDDEN_GROUP_SUBSTRINGS = ("TELEMUNDO NETWORK", " UNIMAS", "UNIVISION",)
 
+# Live channel names containing one of these complete words/phrases are removed.
+# Add exact channel names to the exception set to keep them.
+CHANNEL_NAME_REMOVAL_TERMS = (
+    "ADDIK TV", "APTN", "CANAL D", "CINEPOP", "OMNI", "EVASION", "ECRAN", "FRISSON",
+    "ICI MONTREAL", "ICI RDI", "ICI VANCOUVER", "LCN", "MIRACLE", "PRISE 2",
+    "RDS", "SERIES", "TELE QUEBEC", "TELE TOON FRENCH", "TELEMAGINO", "TFO",
+    "TSC", "TV5 QUEBEC", "TVA", "UNIS TV", "UNIVISION", "VIE", "VRAK TV",
+    "VTM", "YOOPA", "Z TELE", "ZEE TV CANADA",
+)
+CHANNEL_NAME_REMOVAL_EXCEPTIONS = frozenset()
+CHANNEL_NAME_REMOVAL_PATTERNS = tuple(
+    (
+        term,
+        re.compile(
+            r"(?<!\S)" + r"\s+".join(map(re.escape, term.split())) + r"(?!\S)",
+            re.IGNORECASE,
+        ),
+    )
+    for term in CHANNEL_NAME_REMOVAL_TERMS
+)
+
 # Additional group filters for these playlists only. Update these lists as needed.
 AGGRESSIVE_FILTER_PLAYLISTS = frozenset(("josh.m3u", "mom.m3u"))
 AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS = (
@@ -542,7 +566,8 @@ GROUP_ALIASES = {
 
 # Live channel names to move into corrected group suffixes.
 CHANNEL_GROUP_MOVES = {
-    "Documentary": ("A&E", "ABC SPARK", "LIFETIME"),
+    "Documentary": ("A&E", "ABC SPARK", "COOKING","LIFETIME", "DISCOVERY", "DISCOVERY+", "HISTORY", "HISTORY2", "NATIONAL GEOGRAPHIC", "NAT GEO WILD",
+                    "ANIMAL PLANET", "BBC EARTH", "BBC FIRST", "BBC WORLD", "WILD TV"),
     "Cinema": ("AMC", "CRAVE1", "CRAVE2", "CRAVE3", "CRAVE4"),
     "News": ("CNBC", "CNN", "CP24", "CPAC"),
 }
@@ -572,6 +597,7 @@ def move_channel_group(name, group):
 
     channel_name = str(name or "").strip().upper()
     for suffix, channel_prefixes in CHANNEL_GROUP_MOVES.items():
+        # Match only at the start; "WILD TV" must not match "MINNESOTA WILD".
         if any(re.match(re.escape(prefix) + r"(?=$|[^A-Z0-9])", channel_name)
                for prefix in channel_prefixes):
             return country.group(1).upper() + " " + suffix
@@ -677,6 +703,32 @@ def is_separator(name):
     return not s or bool(re.match(r"^[#\-=*~_|.\s]{3,}", s)) or bool(re.search(r"[#=*~]{3,}\s*$", s))
 
 
+def channel_name_removal_rule(name):
+    channel_name = str(name or "").strip()
+    if channel_name.casefold() in {
+        exception.casefold() for exception in CHANNEL_NAME_REMOVAL_EXCEPTIONS
+    }:
+        return None
+    for term, pattern in CHANNEL_NAME_REMOVAL_PATTERNS:
+        if pattern.search(channel_name):
+            return term
+    return None
+
+
+def write_removed_channels_report(report_path, playlist, removed_channels, reset=False):
+    report_exists = os.path.exists(report_path)
+    write_header = reset or not report_exists or os.path.getsize(report_path) == 0
+    mode = "w" if reset else "a"
+    with open(report_path, mode, encoding="utf-8", newline="") as report:
+        writer = csv.writer(report)
+        if write_header:
+            writer.writerow(("playlist", "channel_name", "group_title", "matched_rule"))
+        writer.writerows(
+            (os.path.basename(playlist), name, group, rule)
+            for name, group, rule in removed_channels
+        )
+
+
 def cat_map(base, user, pw, action):
     try:
         return {
@@ -693,6 +745,10 @@ def main():
     p.add_argument("username")
     p.add_argument("password")
     p.add_argument("-o", "--output", default="playlist.m3u")
+    p.add_argument("--removed-channels-report",
+                   help="Append removed live channels to a CSV report")
+    p.add_argument("--reset-removed-channels-report", action="store_true",
+                   help=argparse.SUPPRESS)
     p.add_argument("--format", choices=["ts", "m3u8"], default="ts",
                    help="Live stream format (default ts; try m3u8 if streams won't play)")
     p.add_argument("--movies", action="store_true", help="Include movies (VOD)")
@@ -723,6 +779,8 @@ def main():
     p.add_argument("--epg-file", default="EPG.xml", help="Where to save the TV guide (default EPG.xml)")
     p.add_argument("--no-epg", action="store_true", help="Don't download the TV guide")
     a = p.parse_args()
+    if a.reset_removed_channels_report and not a.removed_channels_report:
+        p.error("--reset-removed-channels-report requires --removed-channels-report")
 
     def adult(group):
         # Adult categories are removed; channel/movie/show names are never checked,
@@ -801,11 +859,16 @@ def main():
     cats = cat_map(base, u, pw, "get_live_categories")
     live = api(base, u, pw, "get_live_streams") or []
     kept, seen, epg_ids, game_chans = 0, set(), set(), []
+    removed_channels = []
     foreign = 0
     game_groups = {g.upper(): label for g, label in GAME_EPG_GROUPS.items()}
     for s in live:
         name = clean(s.get("name"))
         group = cats.get(str(s.get("category_id")), "Live")
+        matching_rule = channel_name_removal_rule(name)
+        if matching_rule:
+            removed_channels.append((name, group, matching_rule))
+            continue
         if hidden_group(group, a.output):
             continue
         if adult(group):  # adult filtering looks at the category only
@@ -941,6 +1004,18 @@ def main():
             save_m3u(f"{stem}_series{ext}", pairs(series_lines))
         if a.keep_adult:
             save_m3u(f"{stem}_adult{ext}", pairs(adult_lines))
+
+    if a.removed_channels_report:
+        try:
+            write_removed_channels_report(
+                a.removed_channels_report,
+                a.output,
+                removed_channels,
+                reset=a.reset_removed_channels_report,
+            )
+        except OSError as error:
+            p.exit(1, f"Could not write removed-channels report: {error}\n")
+        print(f"Removed {len(removed_channels)} live channel(s); report: {a.removed_channels_report}")
 
     # TV guide
     if not a.no_epg:

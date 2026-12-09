@@ -1,4 +1,7 @@
+import csv
+import tempfile
 import unittest
+from pathlib import Path
 from unittest.mock import patch
 
 import Xtream2m3u
@@ -56,6 +59,14 @@ class TidyGroupTests(unittest.TestCase):
             "USA PRIME",
         )
         self.assertEqual(
+            Xtream2m3u.move_channel_group("WILD TV", "CANADA GENERAL"),
+            "CANADA Documentary",
+        )
+        self.assertEqual(
+            Xtream2m3u.move_channel_group("MINNESOTA WILD", "USA NHL TEAM PPV"),
+            "USA NHL TEAM PPV",
+        )
+        self.assertEqual(
             Xtream2m3u.move_channel_group("CNN", "UK NEWS"),
             "UK NEWS",
         )
@@ -95,6 +106,43 @@ class HiddenGroupTests(unittest.TestCase):
     def test_flo_filter_matches_anywhere_in_the_group_title(self):
         self.assertTrue(Xtream2m3u.hidden_group("USA FLO COLLEGE PPV", "josh.m3u"))
         self.assertTrue(Xtream2m3u.hidden_group("SPECIAL USA FLO RACING PPV", "mom.m3u"))
+
+
+class ChannelNameRemovalTests(unittest.TestCase):
+    def test_removal_terms_require_complete_space_delimited_words(self):
+        examples = (
+            ("ADDIK TV", "ADDIK TV"),
+            ("PRIME: ADDIK TV HD", "ADDIK TV"),
+            ("ZEE TV CANADA", "ZEE TV CANADA"),
+            ("CHANNEL TVA HD", "TVA"),
+            ("AWARDS", None),
+            ("CTV", None),
+            ("VTMER", None),
+        )
+        for name, expected in examples:
+            with self.subTest(name=name):
+                self.assertEqual(Xtream2m3u.channel_name_removal_rule(name), expected)
+
+    def test_exact_channel_exception_overrides_a_removal_term(self):
+        with patch.object(Xtream2m3u, "CHANNEL_NAME_REMOVAL_EXCEPTIONS",
+                          frozenset(("RDS HD",))):
+            self.assertIsNone(Xtream2m3u.channel_name_removal_rule("RDS HD"))
+            self.assertEqual(Xtream2m3u.channel_name_removal_rule("RDS"), "RDS")
+
+    def test_removed_channel_report_appends_playlist_rows(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            report = Path(temp_dir) / "removed_channels.csv"
+            Xtream2m3u.write_removed_channels_report(
+                str(report), "mom.m3u", [("ADDIK TV", "CANADA GENERAL", "ADDIK TV")],
+                reset=True,
+            )
+            Xtream2m3u.write_removed_channels_report(
+                str(report), "josh.m3u", [("RDS", "CANADA NEWS", "RDS")],
+            )
+            with report.open(encoding="utf-8", newline="") as stream:
+                rows = list(csv.DictReader(stream))
+            self.assertEqual([row["playlist"] for row in rows], ["mom.m3u", "josh.m3u"])
+            self.assertEqual([row["matched_rule"] for row in rows], ["ADDIK TV", "RDS"])
 
 
 class TidyNameTests(unittest.TestCase):

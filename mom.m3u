@@ -101,23 +101,19 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1537290.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1537283.ts
 #EXTINF:-1 tvg-id="" tvg-name="PRIME: YTV ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="CANADA PRIME" channel-studio-id="WyIiLCJQUklNRTogWVRWIOG0v-G0rOG1giIsIkNBTkFEQSBQUklNRSDhtL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJQUklNRTogWVRWIOG0v-G0rOG1giIsIiIsMF0",PRIME: YTV ᴿᴬᵂ
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1537282.ts
-#EXTINF:-1 tvg-id="" tvg-name="TVA HULL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12024.png?69790" group-title="CANADA GENERAL",TVA HULL
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1044083.ts
 #EXTINF:-1 tvg-id="AandE.ca" tvg-name="A & E" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1877.jpg?61333" group-title="CANADA GENERAL",A & E
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498798.ts
 #EXTINF:-1 tvg-id="HPItv.ca" tvg-name="HPiTV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13969.png?18618" group-title="CANADA GENERAL",HPiTV
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498800.ts
-#EXTINF:-1 tvg-id="AddikTV.ca" tvg-name="ADDIK TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1019.jpg?48726" group-title="CANADA GENERAL",ADDIK TV
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498797.ts
 #EXTINF:-1 tvg-id="" tvg-name="AHC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11097.jpg?49878" group-title="CANADA GENERAL",AHC
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498796.ts
 #EXTINF:-1 tvg-id="AMC.ca" tvg-name="AMC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6164.png?98728" group-title="CANADA CINEMA",AMC
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498795.ts
-#EXTINF:-1 tvg-id="AnimalPlanet.ca" tvg-name="ANIMAL PLANET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6704.png?16128" group-title="CANADA GENERAL",ANIMAL PLANET
+#EXTINF:-1 tvg-id="AnimalPlanet.ca" tvg-name="ANIMAL PLANET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6704.png?16128" group-title="CANADA DOCUMENTARY",ANIMAL PLANET
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498794.ts
 #EXTINF:-1 tvg-id="" tvg-name="BBC CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/364.png?64956" group-title="CANADA GENERAL",BBC CANADA
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498791.ts
-#EXTINF:-1 tvg-id="BBCWorld.ca" tvg-name="BBC WORLD NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/364.png?64956" group-title="CANADA GENERAL",BBC WORLD NEWS
+#EXTINF:-1 tvg-id="BBCWorld.ca" tvg-name="BBC WORLD NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/364.png?64956" group-title="CANADA DOCUMENTARY",BBC WORLD NEWS
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498790.ts
 #EXTINF:-1 tvg-id="" tvg-name="Best Hits Radio 80's" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7684.jpg?21225" group-title="CANADA GENERAL",Best Hits Radio 80's
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498611.ts
@@ -127,8 +123,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498788.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498787.ts
 #EXTINF:-1 tvg-id="Bravo.us" tvg-name="BRAVO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8297.jpg?27964" group-title="CANADA GENERAL",BRAVO
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498785.ts
-#EXTINF:-1 tvg-id="CanalD.ca" tvg-name="CANAL D" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6028.jpg?45230" group-title="CANADA GENERAL",CANAL D
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498784.ts
 #EXTINF:-1 tvg-id="" tvg-name="CTV LETHBRIDGE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6489.png?68479" group-title="CANADA GENERAL",CTV LETHBRIDGE
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498783.ts
 #EXTINF:-1 tvg-id="CartoonNetwork.ca" tvg-name="CARTOON NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/633.png?93519" group-title="CANADA GENERAL",CARTOON NETWORK
@@ -137,8 +131,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498782.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498636.ts
 #EXTINF:-1 tvg-id="globalnewsbc1.ca" tvg-name="GLOBAL NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96492" group-title="CANADA GENERAL",GLOBAL NEWS
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1754412.ts
-#EXTINF:-1 tvg-id="" tvg-name="ZEE TV CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10628.jpg?67753" group-title="CANADA GENERAL",ZEE TV CANADA
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498781.ts
 #EXTINF:-1 tvg-id="CBMT.ca" tvg-name="CBC MONTREAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL",CBC MONTREAL
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498780.ts
 #EXTINF:-1 tvg-id="CBCNews.ca" tvg-name="CBC NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?22163" group-title="CANADA GENERAL",CBC NEWS
@@ -155,8 +147,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498775.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498774.ts
 #EXTINF:-1 tvg-id="CHCH.ca" tvg-name="CHCH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1025.jpg?23916" group-title="CANADA GENERAL",CHCH
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498773.ts
-#EXTINF:-1 tvg-id="Cinepop.ca" tvg-name="CINEPOP" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3866.jpg?41386" group-title="CANADA GENERAL",CINEPOP
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498772.ts
 #EXTINF:-1 tvg-id="" tvg-name="CITY TV CALGARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3325.jpg?7928" group-title="CANADA GENERAL",CITY TV CALGARY
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498635.ts
 #EXTINF:-1 tvg-id="" tvg-name="CITY TV MONTREAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3325.jpg?90393" group-title="CANADA GENERAL",CITY TV MONTREAL
@@ -239,7 +229,7 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1260957.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498754.ts
 #EXTINF:-1 tvg-id="DejaView.ca" tvg-name="DEJAVIEW" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8101.jpg?25236" group-title="CANADA GENERAL",DEJAVIEW
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498753.ts
-#EXTINF:-1 tvg-id="DiscoveryChannel.ca" tvg-name="DISCOVERY CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14077.png?26906" group-title="CANADA GENERAL",DISCOVERY CANADA
+#EXTINF:-1 tvg-id="DiscoveryChannel.ca" tvg-name="DISCOVERY CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14077.png?26906" group-title="CANADA DOCUMENTARY",DISCOVERY CANADA
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498752.ts
 #EXTINF:-1 tvg-id="DiscoveryScience.ca" tvg-name="CTV NATURE CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?31025" group-title="CANADA GENERAL",CTV NATURE CANADA
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498751.ts
@@ -257,8 +247,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498746.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498745.ts
 #EXTINF:-1 tvg-id="EEntertainment.ca" tvg-name="E! ENTERTAINMENT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6000.jpg?68928" group-title="CANADA GENERAL",E! ENTERTAINMENT
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498744.ts
-#EXTINF:-1 tvg-id="CanalEvasion.ca" tvg-name="EVASION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8475.jpg?20267" group-title="CANADA GENERAL",EVASION
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498743.ts
 #EXTINF:-1 tvg-id="" tvg-name="FAMILY CHRGD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3298.jpg?16323" group-title="CANADA GENERAL",FAMILY CHRGD
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498742.ts
 #EXTINF:-1 tvg-id="" tvg-name="FAMILY EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3298.jpg?16323" group-title="CANADA GENERAL",FAMILY EAST
@@ -277,8 +265,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498736.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498735.ts
 #EXTINF:-1 tvg-id="" tvg-name="INVESTIGATION DISCOVERY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/738.png?8921" group-title="CANADA GENERAL",INVESTIGATION DISCOVERY
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498734.ts
-#EXTINF:-1 tvg-id="FrissonsTV.ca" tvg-name="FRISSON" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8313.jpg?46514" group-title="CANADA GENERAL",FRISSON
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498628.ts
 #EXTINF:-1 tvg-id="ctvscifichannel.ca" tvg-name="CTV SCIFI" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8413.jpg?53051" group-title="CANADA GENERAL",CTV SCIFI
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498733.ts
 #EXTINF:-1 tvg-id="GameTV.ca" tvg-name="GAMETV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1962.jpg?3191" group-title="CANADA GENERAL",GAMETV
@@ -307,30 +293,20 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498721.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498720.ts
 #EXTINF:-1 tvg-id="HistoryChannel.ca" tvg-name="HISTORIA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/621.jpg?91230" group-title="CANADA GENERAL",HISTORIA
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498719.ts
-#EXTINF:-1 tvg-id="HistoryChannel.ca" tvg-name="HISTORY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/621.jpg?91230" group-title="CANADA GENERAL",HISTORY
+#EXTINF:-1 tvg-id="HistoryChannel.ca" tvg-name="HISTORY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/621.jpg?91230" group-title="CANADA DOCUMENTARY",HISTORY
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498718.ts
 #EXTINF:-1 tvg-id="HLN.ca" tvg-name="HLN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7862.jpg?96426" group-title="CANADA GENERAL",HLN
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498717.ts
-#EXTINF:-1 tvg-id="ICITeleMontreal.ca" tvg-name="ICI MONTREAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11448.jpg?37310" group-title="CANADA GENERAL",ICI MONTREAL
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498715.ts
-#EXTINF:-1 tvg-id="" tvg-name="ICI VANCOUVER" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11448.jpg?37310" group-title="CANADA GENERAL",ICI VANCOUVER
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498716.ts
 #EXTINF:-1 tvg-id="" tvg-name="IFC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8212.png?39066" group-title="CANADA GENERAL",IFC
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498713.ts
 #EXTINF:-1 tvg-id="" tvg-name="KNOWLEDGE KIDS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/351.png?68319" group-title="CANADA GENERAL",KNOWLEDGE KIDS
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498712.ts
-#EXTINF:-1 tvg-id="" tvg-name="VTM" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12748.jpg?66411" group-title="CANADA GENERAL",VTM
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498711.ts
-#EXTINF:-1 tvg-id="LeCanalNouvelles.ca" tvg-name="LCN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1867.jpg?10030" group-title="CANADA GENERAL",LCN
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498710.ts
 #EXTINF:-1 tvg-id="LifetimeTV.ca" tvg-name="LIFETIME" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8213.jpg?61430" group-title="CANADA DOCUMENTARY",LIFETIME
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498709.ts
 #EXTINF:-1 tvg-id="Makeful.ca" tvg-name="MAKEFUL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/905.jpg?32011" group-title="CANADA GENERAL",MAKEFUL
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498708.ts
 #EXTINF:-1 tvg-id="" tvg-name="MAX" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10173.png?97054" group-title="CANADA GENERAL",MAX
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498707.ts
-#EXTINF:-1 tvg-id="" tvg-name="MIRACLE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/4761.png?54778" group-title="CANADA GENERAL",MIRACLE
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498706.ts
 #EXTINF:-1 tvg-id="MovieTime.ca" tvg-name="MOVIETIME" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10636.jpg?10954" group-title="CANADA GENERAL",MOVIETIME
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498704.ts
 #EXTINF:-1 tvg-id="MTV.ca" tvg-name="MTV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6534.jpg?53552" group-title="CANADA GENERAL",MTV
@@ -363,20 +339,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498688.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498687.ts
 #EXTINF:-1 tvg-id="" tvg-name="PEACH TREE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9360.jpg?34250" group-title="CANADA GENERAL",PEACH TREE
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498686.ts
-#EXTINF:-1 tvg-id="Prise2.ca" tvg-name="PRISE 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1895.jpg?39256" group-title="CANADA GENERAL",PRISE 2
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498685.ts
-#EXTINF:-1 tvg-id="RDINews.ca" tvg-name="ICI RDI" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14822.jpg?81237" group-title="CANADA GENERAL",ICI RDI
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498684.ts
-#EXTINF:-1 tvg-id="RDS.ca" tvg-name="RDS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12359.jpg?61473" group-title="CANADA GENERAL",RDS
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498683.ts
-#EXTINF:-1 tvg-id="" tvg-name="RDS 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12359.jpg?61473" group-title="CANADA GENERAL",RDS 1
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1976910.ts
-#EXTINF:-1 tvg-id="RDS2.ca" tvg-name="RDS 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12549.jpg?36672" group-title="CANADA GENERAL",RDS 2
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498682.ts
-#EXTINF:-1 tvg-id="RDSInfo.ca" tvg-name="RDS INFO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11431.jpg?30745" group-title="CANADA GENERAL",RDS INFO
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498681.ts
-#EXTINF:-1 tvg-id="SeriesPlus.ca" tvg-name="SERIES PLUS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1243.jpg?16172" group-title="CANADA GENERAL",SERIES PLUS
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498680.ts
 #EXTINF:-1 tvg-id="" tvg-name="SHOPPING" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8106.jpg?74402" group-title="CANADA GENERAL",SHOPPING
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498679.ts
 #EXTINF:-1 tvg-id="" tvg-name="SHOWCASE EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8539.jpg?25200" group-title="CANADA GENERAL",SHOWCASE EAST
@@ -399,16 +361,8 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498660.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498661.ts
 #EXTINF:-1 tvg-id="Smithsonian.ca" tvg-name="SMITHSONIAN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3051.png?98911" group-title="CANADA GENERAL",SMITHSONIAN
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/695096.ts
-#EXTINF:-1 tvg-id="" tvg-name="TELE QUEBEC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3076.png?87713" group-title="CANADA GENERAL",TELE QUEBEC
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498659.ts
 #EXTINF:-1 tvg-id="ICITeleToronto.ca" tvg-name="TELE TOON EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14823.jpg?27587" group-title="CANADA GENERAL",TELE TOON EAST
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498658.ts
-#EXTINF:-1 tvg-id="" tvg-name="TELE TOON FRENCH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14823.jpg?27587" group-title="CANADA GENERAL",TELE TOON FRENCH
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498657.ts
-#EXTINF:-1 tvg-id="Telemagino.ca" tvg-name="TELEMAGINO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14823.jpg?27587" group-title="CANADA GENERAL",TELEMAGINO
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498656.ts
-#EXTINF:-1 tvg-id="" tvg-name="TFO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8341.jpg?49976" group-title="CANADA GENERAL",TFO
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498655.ts
 #EXTINF:-1 tvg-id="" tvg-name="W NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9935.jpg?10658" group-title="CANADA GENERAL",W NETWORK
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498654.ts
 #EXTINF:-1 tvg-id="tlc.ca" tvg-name="TLC CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/604.png?53267" group-title="CANADA GENERAL",TLC CANADA
@@ -427,42 +381,24 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498802.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498624.ts
 #EXTINF:-1 tvg-id="Treehouse.ca" tvg-name="TREEHOUSE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6603.jpg?14399" group-title="CANADA GENERAL",TREEHOUSE
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498652.ts
-#EXTINF:-1 tvg-id="" tvg-name="TV5 QUEBEC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8484.jpg?18873" group-title="CANADA GENERAL",TV5 QUEBEC
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498807.ts
-#EXTINF:-1 tvg-id="TVASports.ca" tvg-name="TVA SPORTS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10179.jpg?62861" group-title="CANADA GENERAL",TVA SPORTS
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498806.ts
-#EXTINF:-1 tvg-id="" tvg-name="TVA SPORTS 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10179.jpg?31608" group-title="CANADA GENERAL",TVA SPORTS 2
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1044084.ts
 #EXTINF:-1 tvg-id="" tvg-name="TVO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13007.png?84385" group-title="CANADA GENERAL",TVO
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498651.ts
-#EXTINF:-1 tvg-id="TodaysShoppingChoice.ca" tvg-name="TSC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3297.jpg?73033" group-title="CANADA GENERAL",TSC
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/643336.ts
-#EXTINF:-1 tvg-id="UnisTV.ca" tvg-name="UNIS TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1944.png?62738" group-title="CANADA GENERAL",UNIS TV
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498650.ts
-#EXTINF:-1 tvg-id="" tvg-name="VIE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10833.jpg?5155" group-title="CANADA GENERAL",VIE
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498649.ts
 #EXTINF:-1 tvg-id="Vision.ca" tvg-name="VISION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14483.png?16158" group-title="CANADA GENERAL",VISION
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498648.ts
-#EXTINF:-1 tvg-id="" tvg-name="VRAK TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7746.jpg?39787" group-title="CANADA GENERAL",VRAK TV
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498647.ts
 #EXTINF:-1 tvg-id="" tvg-name="WFN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13799.jpg?85248" group-title="CANADA GENERAL",WFN
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498645.ts
 #EXTINF:-1 tvg-id="" tvg-name="WGN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12645.jpg?51000" group-title="CANADA GENERAL",WGN
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498644.ts
-#EXTINF:-1 tvg-id="NatGeoWild.ca" tvg-name="WILD TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1395.png?15154" group-title="CANADA GENERAL",WILD TV
+#EXTINF:-1 tvg-id="NatGeoWild.ca" tvg-name="WILD TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1395.png?15154" group-title="CANADA DOCUMENTARY",WILD TV
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498643.ts
 #EXTINF:-1 tvg-id="" tvg-name="WSBK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1072.jpg?15545" group-title="CANADA GENERAL",WSBK
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498642.ts
 #EXTINF:-1 tvg-id="yestv.ca" tvg-name="YES TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14744.png?25573" group-title="CANADA GENERAL",YES TV
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498641.ts
-#EXTINF:-1 tvg-id="" tvg-name="YOOPA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8373.jpg?78988" group-title="CANADA GENERAL",YOOPA
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498640.ts
 #EXTINF:-1 tvg-id="" tvg-name="YTV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3339.jpg?87482" group-title="CANADA GENERAL",YTV
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498639.ts
 #EXTINF:-1 tvg-id="" tvg-name="YTV E" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3339.jpg?96330" group-title="CANADA GENERAL",YTV E
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498623.ts
-#EXTINF:-1 tvg-id="" tvg-name="Z TELE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2325.png?42615" group-title="CANADA GENERAL",Z TELE
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498638.ts
 #EXTINF:-1 tvg-id="GlobalNewsBC1.ca" tvg-name="GLOBAL NEWS BC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS BC
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498329.ts
 #EXTINF:-1 tvg-id="" tvg-name="GLOBAL NEWS CALGARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS CALGARY
@@ -491,7 +427,7 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498317.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498318.ts
 #EXTINF:-1 tvg-id="" tvg-name="GLOBAL NEWS WINNIPEG" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS WINNIPEG
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498316.ts
-#EXTINF:-1 tvg-id="BBCWorld.ca" tvg-name="BBC WORLD NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/192.png?39586" group-title="CANADA NEWS",BBC WORLD NEWS
+#EXTINF:-1 tvg-id="BBCWorld.ca" tvg-name="BBC WORLD NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/192.png?39586" group-title="CANADA DOCUMENTARY",BBC WORLD NEWS
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498313.ts
 #EXTINF:-1 tvg-id="CBET.ca" tvg-name="CBC WINDSOR NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8363.jpg?25142" group-title="CANADA NEWS",CBC WINDSOR NEWS
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/574201.ts
@@ -523,8 +459,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498303.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414092.ts
 #EXTINF:-1 tvg-id="" tvg-name="FOX NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3263.png?89247" group-title="CANADA NEWS",FOX NEWS
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/498302.ts
-#EXTINF:-1 tvg-id="APTN.ca" tvg-name="APTN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/5992.jpg?91481" group-title="CANADA GENERAL",APTN
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414213.ts
 #EXTINF:-1 tvg-id="" tvg-name="BBC CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/192.png?34224" group-title="CANADA GENERAL",BBC CANADA
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414210.ts
 #EXTINF:-1 tvg-id="CBRT.ca" tvg-name="CBC CALGARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2331.jpg?55365" group-title="CANADA GENERAL",CBC CALGARY
@@ -591,8 +525,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414185.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414098.ts
 #EXTINF:-1 tvg-id="" tvg-name="CTV VANCOUVER" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?327" group-title="CANADA GENERAL",CTV VANCOUVER
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414181.ts
-#EXTINF:-1 tvg-id="" tvg-name="UNIVISION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6453.png?53317" group-title="CANADA GENERAL",UNIVISION
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/722119.ts
 #EXTINF:-1 tvg-id="ctvwinnipeg.ca" tvg-name="CTV WINNIPEG" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6453.png?53317" group-title="CANADA GENERAL",CTV WINNIPEG
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1148306.ts
 #EXTINF:-1 tvg-id="CKVR.ca" tvg-name="CTV2 BARRIE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6061.png?88580" group-title="CANADA GENERAL",CTV2 BARRIE
@@ -641,10 +573,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414167.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414136.ts
 #EXTINF:-1 tvg-id="MuchMusic.ca" tvg-name="MUCH_MUSIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3912.png?78434" group-title="CANADA GENERAL",MUCH_MUSIC
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414135.ts
-#EXTINF:-1 tvg-id="omni1.ca" tvg-name="OMNI 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1015.jpg?77407" group-title="CANADA GENERAL",OMNI 1
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414134.ts
-#EXTINF:-1 tvg-id="OMNI2.ca" tvg-name="OMNI 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1015.jpg?77407" group-title="CANADA GENERAL",OMNI 2
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414133.ts
 #EXTINF:-1 tvg-id="OprahWinfreyNetwork.ca" tvg-name="OWN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8197.jpg?33814" group-title="CANADA GENERAL",OWN
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/414203.ts
 #EXTINF:-1 tvg-id="ParamountNetwork.ca" tvg-name="PARAMOUNT NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/766.png?38051" group-title="CANADA GENERAL",PARAMOUNT NETWORK
@@ -1633,8 +1561,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/2163343.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/2163342.ts
 #EXTINF:-1 tvg-id="" tvg-name="AT&T: A&E CRIME 360 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AT&T: A&E CRIME 360 ᴿᴬᵂ
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/2163341.ts
-#EXTINF:-1 tvg-id="" tvg-name="AT&T: A3 SERIES ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AT&T: A3 SERIES ᴿᴬᵂ
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/2163340.ts
 #EXTINF:-1 tvg-id="" tvg-name="AT&T: A3CINE ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AT&T: A3CINE ᴿᴬᵂ
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/2163339.ts
 #EXTINF:-1 tvg-id="" tvg-name="AT&T: AAJTAK INTERNATIONAL ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AT&T: AAJTAK INTERNATIONAL ᴿᴬᵂ
@@ -2695,8 +2621,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/2162805.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/2162804.ts
 #EXTINF:-1 tvg-id="" tvg-name="AT&T: NOST - THE NOSTALGIA NETWORK ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AT&T: NOST - THE NOSTALGIA NETWORK ᴿᴬᵂ
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/2162803.ts
-#EXTINF:-1 tvg-id="" tvg-name="AT&T: NOTICIAS UNIVISION 24/7 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AT&T: NOTICIAS UNIVISION 24/7 ᴿᴬᵂ
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/2162802.ts
 #EXTINF:-1 tvg-id="" tvg-name="AT&T: NOURSAT ENGLISH ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AT&T: NOURSAT ENGLISH ᴿᴬᵂ
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/2162801.ts
 #EXTINF:-1 tvg-id="" tvg-name="AT&T: NOW TV ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AT&T: NOW TV ᴿᴬᵂ
@@ -4175,8 +4099,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1536550.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1536549.ts
 #EXTINF:-1 tvg-id="" tvg-name="PRIME: NOSTALGIC HITS ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",PRIME: NOSTALGIC HITS ᴿᴬᵂ
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1536546.ts
-#EXTINF:-1 tvg-id="" tvg-name="PRIME: NOTICIAS UNIVISION 24/7 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",PRIME: NOTICIAS UNIVISION 24/7 ᴿᴬᵂ
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1536544.ts
 #EXTINF:-1 tvg-id="" tvg-name="PRIME: NYPD BLUE ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",PRIME: NYPD BLUE ᴿᴬᵂ
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1536542.ts
 #EXTINF:-1 tvg-id="" tvg-name="PRIME: ONE CHAMPIONSHIP TV ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",PRIME: ONE CHAMPIONSHIP TV ᴿᴬᵂ
@@ -5661,8 +5583,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/2161765.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/2161764.ts
 #EXTINF:-1 tvg-id="" tvg-name="TV: UNIVERSO ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",TV: UNIVERSO ᴿᴬᵂ
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/2161763.ts
-#EXTINF:-1 tvg-id="" tvg-name="TV: UNIVISION EAST ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",TV: UNIVISION EAST ᴿᴬᵂ
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/2161762.ts
 #EXTINF:-1 tvg-id="" tvg-name="TV: UNXPLAINED ZONE ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",TV: UNXPLAINED ZONE ᴿᴬᵂ
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/2161761.ts
 #EXTINF:-1 tvg-id="" tvg-name="TV: UPTV ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",TV: UPTV ᴿᴬᵂ
@@ -5723,9 +5643,9 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325778.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325934.ts
 #EXTINF:-1 tvg-id="" tvg-name="AMERICA HEROES" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11036.png?16340" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",AMERICA HEROES
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325828.ts
-#EXTINF:-1 tvg-id="animalplanet.us" tvg-name="ANIMAL PLANET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/626.png?14808" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",ANIMAL PLANET
+#EXTINF:-1 tvg-id="animalplanet.us" tvg-name="ANIMAL PLANET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/626.png?14808" group-title="USA DOCUMENTARY",ANIMAL PLANET
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325780.ts
-#EXTINF:-1 tvg-id="animalplanet.us" tvg-name="ANIMAL PLANET WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/626.png?93518" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",ANIMAL PLANET WEST
+#EXTINF:-1 tvg-id="animalplanet.us" tvg-name="ANIMAL PLANET WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/626.png?93518" group-title="USA DOCUMENTARY",ANIMAL PLANET WEST
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325844.ts
 #EXTINF:-1 tvg-id="AntennaTV.us" tvg-name="ANTENNA TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12454.jpg?13787" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",ANTENNA TV
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325933.ts
@@ -5801,17 +5721,17 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325854.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325941.ts
 #EXTINF:-1 tvg-id="DestinationAmerica.us" tvg-name="DESTINATION AMERICA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12523.png?16017" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DESTINATION AMERICA
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325833.ts
-#EXTINF:-1 tvg-id="DiscoveryChannel.us" tvg-name="DISCOVERY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3955.jpg?82800" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISCOVERY
+#EXTINF:-1 tvg-id="DiscoveryChannel.us" tvg-name="DISCOVERY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3955.jpg?82800" group-title="USA DOCUMENTARY",DISCOVERY
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325775.ts
-#EXTINF:-1 tvg-id="DiscoveryFamily.us" tvg-name="DISCOVERY FAMILY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6308.jpg?18025" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISCOVERY FAMILY
+#EXTINF:-1 tvg-id="DiscoveryFamily.us" tvg-name="DISCOVERY FAMILY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6308.jpg?18025" group-title="USA DOCUMENTARY",DISCOVERY FAMILY
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325776.ts
-#EXTINF:-1 tvg-id="DiscoveryLife.us" tvg-name="DISCOVERY LIFE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/618.jpg?12232" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISCOVERY LIFE
+#EXTINF:-1 tvg-id="DiscoveryLife.us" tvg-name="DISCOVERY LIFE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/618.jpg?12232" group-title="USA DOCUMENTARY",DISCOVERY LIFE
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/326358.ts
-#EXTINF:-1 tvg-id="discoveryscience.us" tvg-name="DISCOVERY SCIENCE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/620.jpg?1168" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISCOVERY SCIENCE
+#EXTINF:-1 tvg-id="discoveryscience.us" tvg-name="DISCOVERY SCIENCE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/620.jpg?1168" group-title="USA DOCUMENTARY",DISCOVERY SCIENCE
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325774.ts
-#EXTINF:-1 tvg-id="DiscoveryChannel.us" tvg-name="DISCOVERY WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/618.jpg?34720" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISCOVERY WEST
+#EXTINF:-1 tvg-id="DiscoveryChannel.us" tvg-name="DISCOVERY WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/618.jpg?34720" group-title="USA DOCUMENTARY",DISCOVERY WEST
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325855.ts
-#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/618.jpg?34720" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISCOVERY EAST
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/618.jpg?34720" group-title="USA DOCUMENTARY",DISCOVERY EAST
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1453212.ts
 #EXTINF:-1 tvg-id="DogTV.us" tvg-name="DOG TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/849.jpg?61270" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DOG TV
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325911.ts
@@ -5885,7 +5805,7 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325918.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325791.ts
 #EXTINF:-1 tvg-id="hgtv.us" tvg-name="HGTV WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8224.png?2756" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HGTV WEST
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325901.ts
-#EXTINF:-1 tvg-id="HistoryChannel.us" tvg-name="HISTORY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/621.jpg?7885" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HISTORY
+#EXTINF:-1 tvg-id="HistoryChannel.us" tvg-name="HISTORY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/621.jpg?7885" group-title="USA DOCUMENTARY",HISTORY
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325777.ts
 #EXTINF:-1 tvg-id="HLN.us" tvg-name="HLN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7862.jpg?27877" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HLN
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325864.ts
@@ -5965,13 +5885,13 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/668554.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/718375.ts
 #EXTINF:-1 tvg-id="" tvg-name="MUSIC CHOICE: HIP-HOP CLASSICS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9674.jpg?43112" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",MUSIC CHOICE: HIP-HOP CLASSICS
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/718376.ts
-#EXTINF:-1 tvg-id="NatGeo.us" tvg-name="NATIONAL GEOGRAPHIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6151.png?10667" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",NATIONAL GEOGRAPHIC
+#EXTINF:-1 tvg-id="NatGeo.us" tvg-name="NATIONAL GEOGRAPHIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6151.png?10667" group-title="USA DOCUMENTARY",NATIONAL GEOGRAPHIC
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325786.ts
 #EXTINF:-1 tvg-id="MTVLive.us" tvg-name="MTV LIVE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/656.png?11783" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",MTV LIVE
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325792.ts
 #EXTINF:-1 tvg-id="" tvg-name="LATIN PASIONES" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11539.png?41824" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",LATIN PASIONES
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325870.ts
-#EXTINF:-1 tvg-id="NatGeoWild.us" tvg-name="NATIONAL GEOGRAPHIC WILD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1395.png?40753" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",NATIONAL GEOGRAPHIC WILD
+#EXTINF:-1 tvg-id="NatGeoWild.us" tvg-name="NATIONAL GEOGRAPHIC WILD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1395.png?40753" group-title="USA DOCUMENTARY",NATIONAL GEOGRAPHIC WILD
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/325785.ts
 #EXTINF:-1 tvg-id="KARK.us" tvg-name="NBC 4 LITTLE ROCK AR (KARK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3321.png?61186" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",NBC 4 LITTLE ROCK AR (KARK)
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/417450.ts
@@ -6303,32 +6223,10 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/671000.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/670999.ts
 #EXTINF:-1 tvg-id="" tvg-name="HULU ORIGINALS 19 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14862.jpg?ver=67258" group-title="USA ️HULU NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HULU ORIGINALS 19 ᴴᴰ
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/670998.ts
-#EXTINF:-1 tvg-id="" tvg-name="DISNEY+ SERIES INFO ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISNEY+ SERIES INFO ᴿᴬᵂ
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1474919.ts
 #EXTINF:-1 tvg-id="" tvg-name="DISNEY+ PREMIERE 1 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISNEY+ PREMIERE 1 ᴿᴬᵂ
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1474918.ts
 #EXTINF:-1 tvg-id="" tvg-name="DISNEY+ PREMIERE 2 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISNEY+ PREMIERE 2 ᴿᴬᵂ
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1474917.ts
-#EXTINF:-1 tvg-id="" tvg-name="DISNEY+ SERIES 1 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISNEY+ SERIES 1 ᴿᴬᵂ
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1474916.ts
-#EXTINF:-1 tvg-id="" tvg-name="DISNEY+ SERIES 2 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISNEY+ SERIES 2 ᴿᴬᵂ
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1474915.ts
-#EXTINF:-1 tvg-id="" tvg-name="DISNEY+ SERIES 3 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISNEY+ SERIES 3 ᴿᴬᵂ
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1474914.ts
-#EXTINF:-1 tvg-id="" tvg-name="DISNEY+ SERIES 4 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISNEY+ SERIES 4 ᴿᴬᵂ
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1474913.ts
-#EXTINF:-1 tvg-id="" tvg-name="DISNEY+ SERIES 5 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISNEY+ SERIES 5 ᴿᴬᵂ
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1474912.ts
-#EXTINF:-1 tvg-id="" tvg-name="DISNEY+ SERIES 6 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISNEY+ SERIES 6 ᴿᴬᵂ
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1474911.ts
-#EXTINF:-1 tvg-id="" tvg-name="DISNEY+ SERIES 7 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISNEY+ SERIES 7 ᴿᴬᵂ
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1474910.ts
-#EXTINF:-1 tvg-id="" tvg-name="DISNEY+ SERIES 8 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISNEY+ SERIES 8 ᴿᴬᵂ
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1474909.ts
-#EXTINF:-1 tvg-id="" tvg-name="DISNEY+ SERIES 9 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISNEY+ SERIES 9 ᴿᴬᵂ
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1474908.ts
-#EXTINF:-1 tvg-id="" tvg-name="DISNEY+ SERIES 10 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",DISNEY+ SERIES 10 ᴿᴬᵂ
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1474907.ts
 #EXTINF:-1 tvg-id="" tvg-name="HBO MAX ORIGINAL INFO ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13794.png?ver=89391" group-title="USA HBO MAX NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HBO MAX ORIGINAL INFO ᴿᴬᵂ
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1474951.ts
 #EXTINF:-1 tvg-id="" tvg-name="HBO MAX ORIGINAL 1 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13794.png?ver=89391" group-title="USA HBO MAX NETWORK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HBO MAX ORIGINAL 1 ᴿᴬᵂ
@@ -6593,8 +6491,6 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/696286.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/696285.ts
 #EXTINF:-1 tvg-id="" tvg-name="BATMAN" tvg-logo="http://picons.cmshulk.com/piconsnew/cinemania.jpg" group-title="USA CINEMA TV SHOWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",BATMAN
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/696284.ts
-#EXTINF:-1 tvg-id="" tvg-name="BATMAN THE ANIMATED SERIES" tvg-logo="http://picons.cmshulk.com/piconsnew/cinemania.jpg" group-title="USA CINEMA TV SHOWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",BATMAN THE ANIMATED SERIES
-http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/696283.ts
 #EXTINF:-1 tvg-id="" tvg-name="BATMAN THE BRAVE AND THE-BOLD" tvg-logo="http://picons.cmshulk.com/piconsnew/cinemania.jpg" group-title="USA CINEMA TV SHOWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",BATMAN THE BRAVE AND THE-BOLD
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/696282.ts
 #EXTINF:-1 tvg-id="" tvg-name="BAYWATCH" tvg-logo="http://picons.cmshulk.com/piconsnew/cinemania.jpg" group-title="USA CINEMA TV SHOWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",BAYWATCH
@@ -8067,51 +7963,51 @@ http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924707.ts
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924706.ts
 #EXTINF:-1 tvg-id="game.1924705" tvg-name="LIVE | COLGATE VS. UALBANY | Tue 08 Dec 18:30 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 25" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | COLGATE VS. UALBANY | Tue 08 Dec 18:30 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 25
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924705.ts
-#EXTINF:-1 tvg-id="game.1924704" tvg-name="NEXT | JOHNSON & WALES VS. HOLY CROSS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 26" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | JOHNSON & WALES VS. HOLY CROSS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 26
+#EXTINF:-1 tvg-id="game.1924704" tvg-name="LIVE | JOHNSON & WALES VS. HOLY CROSS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 26" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | JOHNSON & WALES VS. HOLY CROSS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 26
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924704.ts
-#EXTINF:-1 tvg-id="game.1924703" tvg-name="NEXT | ROOSEVELT VS. TOLEDO | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 27" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | ROOSEVELT VS. TOLEDO | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 27
+#EXTINF:-1 tvg-id="game.1924703" tvg-name="LIVE | ROOSEVELT VS. TOLEDO | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 27" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | ROOSEVELT VS. TOLEDO | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 27
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924703.ts
-#EXTINF:-1 tvg-id="game.1924702" tvg-name="NEXT | EVANSVILLE VS. BALL STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 28" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | EVANSVILLE VS. BALL STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 28
+#EXTINF:-1 tvg-id="game.1924702" tvg-name="LIVE | EVANSVILLE VS. BALL STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 28" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | EVANSVILLE VS. BALL STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 28
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924702.ts
-#EXTINF:-1 tvg-id="game.1924701" tvg-name="NEXT | BRYANT & STRATTON COLLEGE VS. PRINCETON | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 29" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | BRYANT & STRATTON COLLEGE VS. PRINCETON | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 29
+#EXTINF:-1 tvg-id="game.1924701" tvg-name="LIVE | BRYANT & STRATTON COLLEGE VS. PRINCETON | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 29" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | BRYANT & STRATTON COLLEGE VS. PRINCETON | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 29
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924701.ts
-#EXTINF:-1 tvg-id="game.1924700" tvg-name="NEXT | CHICAGO BLACKHAWKS VS. PITTSBURGH PENGUINS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 30" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | CHICAGO BLACKHAWKS VS. PITTSBURGH PENGUINS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 30
+#EXTINF:-1 tvg-id="game.1924700" tvg-name="LIVE | CHICAGO BLACKHAWKS VS. PITTSBURGH PENGUINS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 30" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | CHICAGO BLACKHAWKS VS. PITTSBURGH PENGUINS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 30
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924700.ts
-#EXTINF:-1 tvg-id="game.1924699" tvg-name="NEXT | HOLY CROSS VS. CORNELL | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 31" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | HOLY CROSS VS. CORNELL | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 31
+#EXTINF:-1 tvg-id="game.1924699" tvg-name="LIVE | HOLY CROSS VS. CORNELL | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 31" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | HOLY CROSS VS. CORNELL | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 31
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924699.ts
-#EXTINF:-1 tvg-id="game.1924698" tvg-name="NEXT | WESTCHESTER KNICKS VS. LONG ISLAND NETS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 32" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | WESTCHESTER KNICKS VS. LONG ISLAND NETS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 32
+#EXTINF:-1 tvg-id="game.1924698" tvg-name="LIVE | WESTCHESTER KNICKS VS. LONG ISLAND NETS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 32" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | WESTCHESTER KNICKS VS. LONG ISLAND NETS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 32
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924698.ts
-#EXTINF:-1 tvg-id="game.1924697" tvg-name="NEXT | JAMES MADISON VS. LIBERTY | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 33" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | JAMES MADISON VS. LIBERTY | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 33
+#EXTINF:-1 tvg-id="game.1924697" tvg-name="LIVE | JAMES MADISON VS. LIBERTY | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 33" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | JAMES MADISON VS. LIBERTY | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 33
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924697.ts
-#EXTINF:-1 tvg-id="game.1924696" tvg-name="NEXT | PRESBYTERIAN VS. EAST TENNESSEE STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 34" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | PRESBYTERIAN VS. EAST TENNESSEE STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 34
+#EXTINF:-1 tvg-id="game.1924696" tvg-name="LIVE | PRESBYTERIAN VS. EAST TENNESSEE STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 34" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | PRESBYTERIAN VS. EAST TENNESSEE STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 34
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924696.ts
-#EXTINF:-1 tvg-id="game.1924695" tvg-name="NEXT | DEFIANCE VS. NORTHERN KENTUCKY | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 35" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | DEFIANCE VS. NORTHERN KENTUCKY | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 35
+#EXTINF:-1 tvg-id="game.1924695" tvg-name="LIVE | DEFIANCE VS. NORTHERN KENTUCKY | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 35" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | DEFIANCE VS. NORTHERN KENTUCKY | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 35
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924695.ts
-#EXTINF:-1 tvg-id="game.1924694" tvg-name="NEXT | UT RIO GRANDE VALLEY VS. ARIZONA STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 36" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | UT RIO GRANDE VALLEY VS. ARIZONA STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 36
+#EXTINF:-1 tvg-id="game.1924694" tvg-name="LIVE | UT RIO GRANDE VALLEY VS. ARIZONA STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 36" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | UT RIO GRANDE VALLEY VS. ARIZONA STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 36
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924694.ts
-#EXTINF:-1 tvg-id="game.1924693" tvg-name="NEXT | LOYOLA MARYLAND VS. MANHATTAN | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 37" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | LOYOLA MARYLAND VS. MANHATTAN | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 37
+#EXTINF:-1 tvg-id="game.1924693" tvg-name="LIVE | LOYOLA MARYLAND VS. MANHATTAN | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 37" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | LOYOLA MARYLAND VS. MANHATTAN | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 37
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924693.ts
-#EXTINF:-1 tvg-id="game.1924692" tvg-name="NEXT | UALBANY VS. CORNELL | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 38" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | UALBANY VS. CORNELL | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 38
+#EXTINF:-1 tvg-id="game.1924692" tvg-name="LIVE | UALBANY VS. CORNELL | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 38" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | UALBANY VS. CORNELL | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 38
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924692.ts
-#EXTINF:-1 tvg-id="game.1924691" tvg-name="NEXT | MISSION UNIVERSITY VS. LINDENWOOD | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 39" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | MISSION UNIVERSITY VS. LINDENWOOD | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 39
+#EXTINF:-1 tvg-id="game.1924691" tvg-name="LIVE | MISSION UNIVERSITY VS. LINDENWOOD | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 39" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | MISSION UNIVERSITY VS. LINDENWOOD | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 39
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924691.ts
-#EXTINF:-1 tvg-id="game.1924690" tvg-name="NEXT | BOSTON UNIVERSITY VS. SAINT JOSEPH'S | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 40" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | BOSTON UNIVERSITY VS. SAINT JOSEPH'S | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 40
+#EXTINF:-1 tvg-id="game.1924690" tvg-name="LIVE | BOSTON UNIVERSITY VS. SAINT JOSEPH'S | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 40" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | BOSTON UNIVERSITY VS. SAINT JOSEPH'S | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 40
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924690.ts
-#EXTINF:-1 tvg-id="game.1924689" tvg-name="NEXT | POINT UNIVERSITY VS. JACKSONVILLE STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 41" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | POINT UNIVERSITY VS. JACKSONVILLE STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 41
+#EXTINF:-1 tvg-id="game.1924689" tvg-name="LIVE | POINT UNIVERSITY VS. JACKSONVILLE STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 41" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | POINT UNIVERSITY VS. JACKSONVILLE STATE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 41
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924689.ts
-#EXTINF:-1 tvg-id="game.1924688" tvg-name="NEXT | ST. AMBROSE VS. WESTERN ILLINOIS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 42" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | ST. AMBROSE VS. WESTERN ILLINOIS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 42
+#EXTINF:-1 tvg-id="game.1924688" tvg-name="LIVE | ST. AMBROSE VS. WESTERN ILLINOIS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 42" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | ST. AMBROSE VS. WESTERN ILLINOIS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 42
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924688.ts
-#EXTINF:-1 tvg-id="game.1924687" tvg-name="NEXT | ANAHEIM DUCKS VS. OTTAWA SENATORS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 43" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | ANAHEIM DUCKS VS. OTTAWA SENATORS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 43
+#EXTINF:-1 tvg-id="game.1924687" tvg-name="LIVE | ANAHEIM DUCKS VS. OTTAWA SENATORS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 43" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | ANAHEIM DUCKS VS. OTTAWA SENATORS | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 43
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924687.ts
-#EXTINF:-1 tvg-id="game.1924686" tvg-name="NEXT | MORGAN STATE VS. GEORGE MASON | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 44" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | MORGAN STATE VS. GEORGE MASON | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 44
+#EXTINF:-1 tvg-id="game.1924686" tvg-name="LIVE | MORGAN STATE VS. GEORGE MASON | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 44" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | MORGAN STATE VS. GEORGE MASON | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 44
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924686.ts
-#EXTINF:-1 tvg-id="game.1924685" tvg-name="NEXT | POINT UNIVERSITY VS. CHATTANOOGA | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 45" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | POINT UNIVERSITY VS. CHATTANOOGA | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 45
+#EXTINF:-1 tvg-id="game.1924685" tvg-name="LIVE | POINT UNIVERSITY VS. CHATTANOOGA | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 45" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | POINT UNIVERSITY VS. CHATTANOOGA | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 45
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924685.ts
-#EXTINF:-1 tvg-id="game.1924684" tvg-name="NEXT | HOFSTRA VS. COLUMBIA | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 46" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | HOFSTRA VS. COLUMBIA | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 46
+#EXTINF:-1 tvg-id="game.1924684" tvg-name="LIVE | HOFSTRA VS. COLUMBIA | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 46" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | HOFSTRA VS. COLUMBIA | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 46
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924684.ts
-#EXTINF:-1 tvg-id="game.1924683" tvg-name="NEXT | FAIRFIELD VS. PROVIDENCE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 47" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | FAIRFIELD VS. PROVIDENCE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 47
+#EXTINF:-1 tvg-id="game.1924683" tvg-name="LIVE | FAIRFIELD VS. PROVIDENCE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 47" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | FAIRFIELD VS. PROVIDENCE | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 47
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924683.ts
-#EXTINF:-1 tvg-id="game.1924682" tvg-name="NEXT | WISCONSIN HERD VS. GRAND RAPIDS GOLD | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 48" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | WISCONSIN HERD VS. GRAND RAPIDS GOLD | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 48
+#EXTINF:-1 tvg-id="game.1924682" tvg-name="LIVE | WISCONSIN HERD VS. GRAND RAPIDS GOLD | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 48" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",LIVE | WISCONSIN HERD VS. GRAND RAPIDS GOLD | Tue 08 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 48
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924682.ts
 #EXTINF:-1 tvg-id="game.1924681" tvg-name="NEXT | SIOUX FALLS SKYFORCE VS. IOWA WOLVES | Tue 08 Dec 19:30 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 49" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV ⱽᴵᴾ",NEXT | SIOUX FALLS SKYFORCE VS. IOWA WOLVES | Tue 08 Dec 19:30 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 49
 http://cf.business-cloud-8.ru/live/768f5209f2/780f130f90/1924681.ts

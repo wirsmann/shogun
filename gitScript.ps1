@@ -58,11 +58,17 @@ if ($LASTEXITCODE -ne 0) {
 
 # ------------------------------------------------------------ build playlists
 $failed = @()
+$RemovedChannelsReport = Join-Path $Repo "removed_channels.csv"
+$FirstPlaylistRun = $true
 foreach ($r in $Runs) {
     Write-Host ""
     Write-Host "===== $($r.Name) =====" -ForegroundColor Cyan
     $extra = @("$($r.Args)".Trim() -split "\s+" | Where-Object { $_ })
-    $runArgs = @((Join-Path $Repo "Xtream2m3u.py"), $r.Server, $r.User, $r.Pass) + $extra
+    $runArgs = @((Join-Path $Repo "Xtream2m3u.py"), $r.Server, $r.User, $r.Pass) + $extra + @("--removed-channels-report", $RemovedChannelsReport)
+    if ($FirstPlaylistRun) {
+        $runArgs += "--reset-removed-channels-report"
+        $FirstPlaylistRun = $false
+    }
     & $Python @runArgs
     if ($LASTEXITCODE -ne 0) { $failed += $r.Name }
 }
