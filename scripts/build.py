@@ -173,6 +173,7 @@ def build_baseline(cats, live):
                 moves.get((X.tidy_group(group).upper(), moved_to.upper()), 0) + 1
         entries.append({
             "group": group,
+            "moved": moved_to,
             "extinf": X.extinf(show, moved_to, s.get("stream_icon"), tvg_id),
             "path": f"{s['stream_id']}.{STREAM_FORMAT}",
         })
@@ -186,7 +187,9 @@ def render(entries, acct, playlist_name):
     prefix = f"{acct['server']}/live/{q(acct['user'], safe='')}/{q(acct['pw'], safe='')}/"
     lines = []
     for e in entries:
-        if playlist_name and X.hidden_group(e["group"], playlist_name):
+        # Hide by the group the channel ENDS UP in, so picks promoted out of a
+        # hidden group (e.g. USA ABC -> USA LOCALS) show in family playlists.
+        if playlist_name and X.hidden_group(e["moved"], playlist_name):
             continue
         lines.append(e["extinf"])
         lines.append(prefix + e["path"])

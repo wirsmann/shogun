@@ -469,6 +469,7 @@ def tidy_name(name):
     for removed in CHANNEL_NAME_REMOVALS:
         result = re.sub(re.escape(removed), "", result, flags=re.I)
     result = CHANNEL_NAME_REMOVE_RE.sub("", result)
+    result = result.replace("_", " ")   # "MUCH_MUSIC" -> "MUCH MUSIC"
     result = re.sub(r"\s{2,}", " ", result).strip()
     result = re.sub(r"^[\s\-_|:]+|[\s\-_|:]+$", "", result).strip()
     return _CHANNEL_RENAMES_UPPER.get(result.upper(), result)
@@ -496,7 +497,7 @@ HIDDEN_GROUP_SUBSTRINGS = ("TELEMUNDO NETWORK", " UNIMAS", "UNIVISION",
 # Live channel names containing one of these complete words/phrases are removed.
 # Add exact channel names to the exception set to keep them.
 CHANNEL_NAME_REMOVAL_TERMS = (
-    "ADDIK TV", "APTN", "BIG BROTHER", "HPITV", "CANAL D", "CINEPOP", "OMNI", "EVASION", "ECRAN", "FRISSON",
+    "ADDIK TV", "APTN", "BIG BROTHER", "CPAC FRENCH", "HPITV", "TELEMUNDO", "UNIVISION23", "CANAL D", "CINEPOP", "OMNI", "EVASION", "ECRAN", "FRISSON",
     "ICI MONTREAL", "ICI RDI", "ICI VANCOUVER", "LCN", "MIRACLE", "PRISE 2",
     "RDS", "SERIES", "TELE QUEBEC", "TELE TOON FRENCH", "TELEMAGINO", "TFO",
     "TSC", "TV5 QUEBEC", "TVA", "UNIS TV", "UNIVISION", "VIE", "VRAK TV",
@@ -559,7 +560,6 @@ AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS = (
     "USA HULU",
     "USA MATCHROOM",
     "USA MAX PPV",
-    "USA MIAMI",
     "USA MLB",
     "USA MILB",
     "USA MLS",
@@ -632,6 +632,7 @@ GROUP_REPLACEMENTS = {
     "CANADA CINEMA": "CANADA MOVIES",   # provider's "CA| CINEMA EN"
     "USA CINEMA TV SHOWS": "USA 24/7 TV SHOWS",   # one show per channel; hidden in family playlists
     "CANADA GENERAL": "CANADA ENTERTAINMENT",     # provider's "CA| GENERAL EN"; matches USA
+    "USA MIAMI": "USA LOCALS",                    # Miami network stations
 }
 
 GROUP_ALIASES = {
@@ -801,6 +802,40 @@ def tidy_group(group):
     return result or group
 
 
+# Picks from the big US network groups (USA ABC/CBS/NBC/FOX/CW) moved into
+# USA LOCALS, so they also show in the family playlists (which hide the full
+# network groups). A channel is picked if its name contains one of the
+# markets or call signs, or is one of the national feeds - unless it's a
+# news or sports stream. Detroit/Buffalo are the stations Ontario cable has
+# always carried; New York, Chicago, Los Angeles and Seattle give Eastern,
+# Central and Pacific time zones.
+USA_LOCALS_FROM_GROUPS = ("USA ABC", "USA CBS", "USA NBC", "USA FOX", "USA CW")
+USA_LOCALS_MARKETS = ("DETROIT", "BUFFALO", "NEW YORK", "CHICAGO", "LOS ANGELES", "SEATTLE")
+USA_LOCALS_CALL_SIGNS = (
+    "WXYZ", "WWJ", "WJBK", "WDIV", "WKBD",             # Detroit
+    "WKBW", "WIVB", "WUTV", "WGRZ", "WNLO",             # Buffalo
+    "WABC", "WCBS", "WNYW", "WNBC", "WPIX",             # New York
+    "WLS", "WBBM", "WFLD", "WMAQ", "WGN",               # Chicago
+    "KABC", "KCBS", "KTTV", "KNBC", "KTLA",             # Los Angeles
+    "KOMO", "KIRO", "KCPQ", "KING", "KSTW",             # Seattle
+)
+USA_LOCALS_OTHER_NAMES = ("ABC (EAST)", "CBS", "CW", "CW PIX 11")   # national feeds
+USA_LOCALS_SKIP_WORDS = ("NEWS", "SPORTS", "SPORT", "GOLF", "WEATHER")
+
+
+def usa_local_pick(name, tidied_group):
+    group = normalized_group_text(tidied_group)
+    if "PPV" in group or not group.startswith(USA_LOCALS_FROM_GROUPS):
+        return False
+    upper = str(name or "").strip().upper()
+    words = set(re.split(r"[^A-Z0-9]+", upper))
+    if words & set(USA_LOCALS_SKIP_WORDS):
+        return False
+    return (upper in USA_LOCALS_OTHER_NAMES
+            or any(market in upper for market in USA_LOCALS_MARKETS)
+            or any(f"({sign})" in upper for sign in USA_LOCALS_CALL_SIGNS))
+
+
 # Moves apply to every USA/CANADA group EXCEPT groups that are one service's or
 # network's own line-up, so e.g. HBO MAX NETWORK, PRIME and ROKU stay intact and
 # local affiliates stay in USA ABC/CBS/NBC/FOX/CW. A group is skipped if its
@@ -808,7 +843,7 @@ def tidy_group(group):
 MOVE_SKIP_GROUPS = ("PPV", "24/7", "PRIME", "ROKU", "AT&T", "TUBI", "PEACOCK", "HULU",
                     "HBO MAX", "NETFLIX", "DISNEY+", "PARAMOUNT+", "CINEMANIA", "SPECTRUM",
                     "MIAMI", "ABC", "CBS", "NBC", "FOX", "CW", "TV", "REPLAY", "VIP",
-                    "TSN SPORT", "SUPER SPORTS PACK")
+                    "TSN SPORT", "SUPER SPORTS PACK", "LOCALS")
 _MOVE_SKIP_RE = re.compile(
     r"(?<![A-Z0-9])(?:%s)(?![A-Z0-9])" % "|".join(map(re.escape, MOVE_SKIP_GROUPS)))
 
@@ -818,6 +853,8 @@ def move_channel_group(name, group):
     country = re.match(r"^\s*(USA|CANADA)(?=\s|$)", str(normalized_group), re.I)
     if not country:
         return normalized_group
+    if country.group(1).upper() == "USA" and usa_local_pick(name, normalized_group):
+        return "USA LOCALS"
     if _MOVE_SKIP_RE.search(normalized_group_text(normalized_group)):
         return normalized_group
 

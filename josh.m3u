@@ -175,8 +175,6 @@ http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/498766.ts
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/498816.ts
 #EXTINF:-1 tvg-id="" tvg-name="CPAC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1014.png?23337" group-title="CANADA NEWS",CPAC
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/498765.ts
-#EXTINF:-1 tvg-id="CPAC.ca" tvg-name="CPAC FRENCH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1014.png?23337" group-title="CANADA NEWS",CPAC FRENCH
-http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/498764.ts
 #EXTINF:-1 tvg-id="crave1.ca" tvg-name="CRAVE 1 / TMN 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?12842" group-title="CANADA MOVIES",CRAVE 1 / TMN 1
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/498634.ts
 #EXTINF:-1 tvg-id="crave2.ca" tvg-name="CRAVE 2 / TMN 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3891.png?12842" group-title="CANADA MOVIES",CRAVE 2 / TMN 2
@@ -565,7 +563,7 @@ http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/414108.ts
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/414167.ts
 #EXTINF:-1 tvg-id="MTV.ca" tvg-name="MTV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/656.png?23929" group-title="CANADA MUSIC",MTV
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/414136.ts
-#EXTINF:-1 tvg-id="muchmusic.ca" tvg-name="MUCH_MUSIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3912.png?78434" group-title="CANADA MUSIC",MUCH_MUSIC
+#EXTINF:-1 tvg-id="muchmusic.ca" tvg-name="MUCH MUSIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3912.png?78434" group-title="CANADA MUSIC",MUCH MUSIC
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/414135.ts
 #EXTINF:-1 tvg-id="oprahwinfreynetwork.ca" tvg-name="OWN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8197.jpg?33814" group-title="CANADA ENTERTAINMENT",OWN
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/414203.ts
@@ -6079,6 +6077,164 @@ http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/324978.ts
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/324986.ts
 #EXTINF:-1 tvg-id="AdultSwim.us" tvg-name="ADULT SWIM" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3837.jpg?8033" group-title="USA ENTERTAINMENT",ADULT SWIM
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/325915.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC 2 (WGRZ) BUFFALO (H)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC 2 (WGRZ) BUFFALO (H)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820039.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC 2 (WGRZ) BUFFALO, NY (D)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC 2 (WGRZ) BUFFALO, NY (D)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820241.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC 4 (KNBC) LOS ANGELES (A)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC 4 (KNBC) LOS ANGELES (A)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820236.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC 4 (KNBC) LOS ANGELES (H)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC 4 (KNBC) LOS ANGELES (H)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820023.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC 4 (KNBC) LOS ANGELES (S)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC 4 (KNBC) LOS ANGELES (S)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820208.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC 4 (WDIV) DETROIT (A)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC 4 (WDIV) DETROIT (A)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820275.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC 4 (WDIV) DETROIT (H)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC 4 (WDIV) DETROIT (H)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820108.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC 4 (WNBC) NEW YORK (A)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC 4 (WNBC) NEW YORK (A)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820259.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC 4 (WNBC) NEW YORK (H)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC 4 (WNBC) NEW YORK (H)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820042.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC 5 (KING) SEATTLE (A)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC 5 (KING) SEATTLE (A)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820263.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC 5 (KING) SEATTLE (H)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC 5 (KING) SEATTLE (H)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1819998.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC 5 (KING) SEATTLE, WA (D)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC 5 (KING) SEATTLE, WA (D)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820235.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC 5 (WMAQ) CHICAGO (A)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC 5 (WMAQ) CHICAGO (A)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820277.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC 5 (WMAQ) CHICAGO (H)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC 5 (WMAQ) CHICAGO (H)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820099.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC 5 (WMAQ) CHICAGO (S)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC 5 (WMAQ) CHICAGO (S)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820206.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC (KING) SEATTLE, WA (D)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC (KING) SEATTLE, WA (D)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820375.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC (KNBC) LOS ANGELES, CA (D)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC (KNBC) LOS ANGELES, CA (D)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820420.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC (WCAU) LOS ANGELES, CA (D)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC (WCAU) LOS ANGELES, CA (D)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820355.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC (WDIV) DETROIT, MI (D)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC (WDIV) DETROIT, MI (D)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820374.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC (WGRZ) BUFFALO, NY (D)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC (WGRZ) BUFFALO, NY (D)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820373.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC (WMAQ) CHICAGO (D)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC (WMAQ) CHICAGO (D)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820351.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC (WNBC) NEW YORK (D)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",NBC (WNBC) NEW YORK (D)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820349.ts
+#EXTINF:-1 tvg-id="" tvg-name="SEATTLE, WA KING NBC 5 (A)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?ver=41451" group-title="USA LOCALS",SEATTLE, WA KING NBC 5 (A)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1820333.ts
+#EXTINF:-1 tvg-id="WJBK.us" tvg-name="FOX 2 (WJBK) DETROIT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15500.png?ver=16960" group-title="USA LOCALS",FOX 2 (WJBK) DETROIT
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429465.ts
+#EXTINF:-1 tvg-id="" tvg-name="FOX 5 (WNYW) NEW YORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15500.png?ver=16960" group-title="USA LOCALS",FOX 5 (WNYW) NEW YORK
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429404.ts
+#EXTINF:-1 tvg-id="" tvg-name="FOX 11 (KTTV) LOS ANGELES" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15500.png?ver=16960" group-title="USA LOCALS",FOX 11 (KTTV) LOS ANGELES
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429489.ts
+#EXTINF:-1 tvg-id="" tvg-name="FOX 13 (KCPQ) TACOMA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15500.png?ver=16960" group-title="USA LOCALS",FOX 13 (KCPQ) TACOMA
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429484.ts
+#EXTINF:-1 tvg-id="" tvg-name="FOX 13 [SEATTLE]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15500.png?ver=16960" group-title="USA LOCALS",FOX 13 [SEATTLE]
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429323.ts
+#EXTINF:-1 tvg-id="" tvg-name="FOX 29 [BUFFALO]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15500.png?ver=16960" group-title="USA LOCALS",FOX 29 [BUFFALO]
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429317.ts
+#EXTINF:-1 tvg-id="WFLD.us" tvg-name="FOX 32 (WFLD) CHICAGO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15500.png?ver=16960" group-title="USA LOCALS",FOX 32 (WFLD) CHICAGO
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429437.ts
+#EXTINF:-1 tvg-id="" tvg-name="FOX (KCPQ)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15500.png?ver=16960" group-title="USA LOCALS",FOX (KCPQ)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429368.ts
+#EXTINF:-1 tvg-id="" tvg-name="FOX (KTTV)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15500.png?ver=16960" group-title="USA LOCALS",FOX (KTTV)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429360.ts
+#EXTINF:-1 tvg-id="" tvg-name="FOX (WFLD)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15500.png?ver=16960" group-title="USA LOCALS",FOX (WFLD)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429354.ts
+#EXTINF:-1 tvg-id="" tvg-name="FOX (WJBK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15500.png?ver=16960" group-title="USA LOCALS",FOX (WJBK)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429352.ts
+#EXTINF:-1 tvg-id="" tvg-name="ABC (WPLG) MIAMI (D)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?50624" group-title="USA LOCALS",ABC (WPLG) MIAMI (D)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/654915.ts
+#EXTINF:-1 tvg-id="WPLG.us" tvg-name="ABC 10 (WPLG) MIAMI (A)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?91942" group-title="USA LOCALS",ABC 10 (WPLG) MIAMI (A)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/654919.ts
+#EXTINF:-1 tvg-id="WFOR.us" tvg-name="CBSN MIAMI (D)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?89889" group-title="USA LOCALS",CBSN MIAMI (D)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/654916.ts
+#EXTINF:-1 tvg-id="WFOR.us" tvg-name="CBS (WFOR) MIAMI (F)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10010.jpg?99385" group-title="USA LOCALS",CBS (WFOR) MIAMI (F)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/654914.ts
+#EXTINF:-1 tvg-id="" tvg-name="CBS 4 (WFOR) MIAMI (A)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10010.jpg?99385" group-title="USA LOCALS",CBS 4 (WFOR) MIAMI (A)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/654913.ts
+#EXTINF:-1 tvg-id="" tvg-name="CBS (WFOR) MIAMI FT LAUDERDALE (D)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10010.jpg?99385" group-title="USA LOCALS",CBS (WFOR) MIAMI FT LAUDERDALE (D)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/654912.ts
+#EXTINF:-1 tvg-id="" tvg-name="CW 39 (WSFL-TV) MIAMI (A)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13624.png?86701" group-title="USA LOCALS",CW 39 (WSFL-TV) MIAMI (A)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/654921.ts
+#EXTINF:-1 tvg-id="fox7wsvn.us" tvg-name="FOX 7 (WSVN) MIAMI (A)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/750.jpg?ver=56209" group-title="USA LOCALS",FOX 7 (WSVN) MIAMI (A)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/654917.ts
+#EXTINF:-1 tvg-id="" tvg-name="NBC (WTVJ) MIAMI (F)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?76872" group-title="USA LOCALS",NBC (WTVJ) MIAMI (F)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/654920.ts
+#EXTINF:-1 tvg-id="WTVJ.us" tvg-name="NBC 6 (WTVJ) MIAMI (A)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13623.png?19104" group-title="USA LOCALS",NBC 6 (WTVJ) MIAMI (A)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/654918.ts
+#EXTINF:-1 tvg-id="WBFS.us" tvg-name="MY 33 (WBFS) MIAMI (F)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12787.png?82416" group-title="USA LOCALS",MY 33 (WBFS) MIAMI (F)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/654922.ts
+#EXTINF:-1 tvg-id="" tvg-name="MY 49 BUFFALO NY (WNYO)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12787.png?82416" group-title="USA LOCALS",MY 49 BUFFALO NY (WNYO)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/701688.ts
+#EXTINF:-1 tvg-id="" tvg-name="CW" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13624.png?ver=55205" group-title="USA LOCALS",CW
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429641.ts
+#EXTINF:-1 tvg-id="" tvg-name="CW (KSTW)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13624.png?ver=55205" group-title="USA LOCALS",CW (KSTW)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429638.ts
+#EXTINF:-1 tvg-id="" tvg-name="CW (WKBD)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13624.png?ver=55205" group-title="USA LOCALS",CW (WKBD)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429636.ts
+#EXTINF:-1 tvg-id="" tvg-name="CW PIX 11" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13624.png?ver=55205" group-title="USA LOCALS",CW PIX 11
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429629.ts
+#EXTINF:-1 tvg-id="" tvg-name="CW 11 [SEATTLE]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13624.png?ver=55205" group-title="USA LOCALS",CW 11 [SEATTLE]
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429628.ts
+#EXTINF:-1 tvg-id="WNLO.us" tvg-name="CW 23 BUFFALO NY (WNLO)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13624.png?ver=55205" group-title="USA LOCALS",CW 23 BUFFALO NY (WNLO)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/701687.ts
+#EXTINF:-1 tvg-id="" tvg-name="CW 26 [CHICAGO]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13624.png?ver=55205" group-title="USA LOCALS",CW 26 [CHICAGO]
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429616.ts
+#EXTINF:-1 tvg-id="" tvg-name="CW 50 [DETROIT]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13624.png?ver=55205" group-title="USA LOCALS",CW 50 [DETROIT]
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429605.ts
+#EXTINF:-1 tvg-id="" tvg-name="CBS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?ver=58093" group-title="USA LOCALS",CBS
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430125.ts
+#EXTINF:-1 tvg-id="" tvg-name="CBS 2 WCBS (NEW YORK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?ver=58093" group-title="USA LOCALS",CBS 2 WCBS (NEW YORK)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429909.ts
+#EXTINF:-1 tvg-id="" tvg-name="CBS 2 (KCBS) LOS ANGELES" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?ver=58093" group-title="USA LOCALS",CBS 2 (KCBS) LOS ANGELES
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430060.ts
+#EXTINF:-1 tvg-id="" tvg-name="CBS 2 (WBBM) CHICAGO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?ver=58093" group-title="USA LOCALS",CBS 2 (WBBM) CHICAGO
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430052.ts
+#EXTINF:-1 tvg-id="" tvg-name="CBS 2 (WCBS) NEW YORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?ver=58093" group-title="USA LOCALS",CBS 2 (WCBS) NEW YORK
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430051.ts
+#EXTINF:-1 tvg-id="WIVB.us" tvg-name="CBS 4 (#) BUFFALO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?ver=58093" group-title="USA LOCALS",CBS 4 (#) BUFFALO
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430013.ts
+#EXTINF:-1 tvg-id="" tvg-name="CBS 7 (KIRO) SEATTLE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?ver=58093" group-title="USA LOCALS",CBS 7 (KIRO) SEATTLE
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429962.ts
+#EXTINF:-1 tvg-id="" tvg-name="CBS 9 (KCAL) LOS ANGELES" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?ver=58093" group-title="USA LOCALS",CBS 9 (KCAL) LOS ANGELES
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429945.ts
+#EXTINF:-1 tvg-id="" tvg-name="CBS 9 (KCAL) LOS ANGELES" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?ver=58093" group-title="USA LOCALS",CBS 9 (KCAL) LOS ANGELES
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429944.ts
+#EXTINF:-1 tvg-id="WWJ.us" tvg-name="CBS 62 (WWJ) DETROIT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?ver=58093" group-title="USA LOCALS",CBS 62 (WWJ) DETROIT
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429965.ts
+#EXTINF:-1 tvg-id="" tvg-name="CBS (WBBM)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?ver=58093" group-title="USA LOCALS",CBS (WBBM)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429927.ts
+#EXTINF:-1 tvg-id="" tvg-name="CBS (WCBS)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?ver=58093" group-title="USA LOCALS",CBS (WCBS)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429924.ts
+#EXTINF:-1 tvg-id="" tvg-name="CBS (WWJ)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?ver=58093" group-title="USA LOCALS",CBS (WWJ)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/429912.ts
+#EXTINF:-1 tvg-id="" tvg-name="ABC (EAST)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC (EAST)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430329.ts
+#EXTINF:-1 tvg-id="" tvg-name="ABC [NEW YORK]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC [NEW YORK]
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430266.ts
+#EXTINF:-1 tvg-id="" tvg-name="ABC 4 (KOMO) SEATTLE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC 4 (KOMO) SEATTLE
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430315.ts
+#EXTINF:-1 tvg-id="" tvg-name="ABC 7 [BUFFALO]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC 7 [BUFFALO]
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430254.ts
+#EXTINF:-1 tvg-id="" tvg-name="ABC 7 (KABC) LOS ANGELES" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC 7 (KABC) LOS ANGELES
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430308.ts
+#EXTINF:-1 tvg-id="WLS.us" tvg-name="ABC 7 (WLS) CHICAGO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC 7 (WLS) CHICAGO
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430304.ts
+#EXTINF:-1 tvg-id="" tvg-name="ABC 7 NEW YORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC 7 NEW YORK
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2006994.ts
+#EXTINF:-1 tvg-id="" tvg-name="ABC 7 (WXYZ) DETROIT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC 7 (WXYZ) DETROIT
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430303.ts
+#EXTINF:-1 tvg-id="" tvg-name="ABC (KABC)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC (KABC)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430294.ts
+#EXTINF:-1 tvg-id="" tvg-name="ABC (KOMO)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC (KOMO)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430287.ts
+#EXTINF:-1 tvg-id="abcwjla.us" tvg-name="ABC (WABC)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC (WABC)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430283.ts
+#EXTINF:-1 tvg-id="" tvg-name="ABC (WLS)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC (WLS)
+http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/430278.ts
 #EXTINF:-1 tvg-id="" tvg-name="PREMIER LEAGUE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394" group-title="USA SPORT",PREMIER LEAGUE
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/1860593.ts
 #EXTINF:-1 tvg-id="TUDN.us" tvg-name="TUDN ZONA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7652.jpg?29720" group-title="USA SPORT",TUDN ZONA
@@ -8759,11 +8915,11 @@ http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153092.ts
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153091.ts
 #EXTINF:-1 tvg-id="game.2153090" tvg-name="US (ESPN+ 010) | 2026 WSL CHAMPIONSHIP TOUR: LEXUS PIPE MASTERS DEC 08 12:00PM ET (2026-12-08 12:00:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 010) | 2026 WSL CHAMPIONSHIP TOUR: LEXUS PIPE MASTERS DEC 08 12:00PM ET (2026-12-08 12:00:00)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153090.ts
-#EXTINF:-1 tvg-id="game.2153089" tvg-name="US (ESPN+ 011) | TUE_ 12/8 _ THE RICH EISEN SHOW DEC 08 12:00PM ET (2026-12-08 12:00:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 011) | TUE_ 12/8 _ THE RICH EISEN SHOW DEC 08 12:00PM ET (2026-12-08 12:00:05)
+#EXTINF:-1 tvg-id="game.2153089" tvg-name="US (ESPN+ 011) | TUE 12/8 THE RICH EISEN SHOW DEC 08 12:00PM ET (2026-12-08 12:00:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 011) | TUE 12/8 THE RICH EISEN SHOW DEC 08 12:00PM ET (2026-12-08 12:00:05)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153089.ts
-#EXTINF:-1 tvg-id="game.2153088" tvg-name="US (ESPN+ 012) | TUE_ 12/8 _ LALIGA HIGHLIGHT SHOW DEC 08 12:00PM ET (2026-12-08 12:00:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 012) | TUE_ 12/8 _ LALIGA HIGHLIGHT SHOW DEC 08 12:00PM ET (2026-12-08 12:00:10)
+#EXTINF:-1 tvg-id="game.2153088" tvg-name="US (ESPN+ 012) | TUE 12/8 LALIGA HIGHLIGHT SHOW DEC 08 12:00PM ET (2026-12-08 12:00:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 012) | TUE 12/8 LALIGA HIGHLIGHT SHOW DEC 08 12:00PM ET (2026-12-08 12:00:10)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153088.ts
-#EXTINF:-1 tvg-id="game.2153087" tvg-name="US (ESPN+ 013) | TUE_ 12/8 _ LALIGA HIGHLIGHT SHOW DEC 08 12:00PM ET (2026-12-08 12:00:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 013) | TUE_ 12/8 _ LALIGA HIGHLIGHT SHOW DEC 08 12:00PM ET (2026-12-08 12:00:15)
+#EXTINF:-1 tvg-id="game.2153087" tvg-name="US (ESPN+ 013) | TUE 12/8 LALIGA HIGHLIGHT SHOW DEC 08 12:00PM ET (2026-12-08 12:00:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 013) | TUE 12/8 LALIGA HIGHLIGHT SHOW DEC 08 12:00PM ET (2026-12-08 12:00:15)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153087.ts
 #EXTINF:-1 tvg-id="game.2153086" tvg-name="US (ESPN+ 014) | THE PAT MCAFEE SHOW DEC 08 12:00PM ET (2026-12-08 12:00:20)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 014) | THE PAT MCAFEE SHOW DEC 08 12:00PM ET (2026-12-08 12:00:20)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153086.ts
@@ -8787,7 +8943,7 @@ http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153078.ts
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153077.ts
 #EXTINF:-1 tvg-id="game.2153076" tvg-name="US (ESPN+ 024) | FOOTBALL: ALWAYS COLLEGE FOOTBALL (ALWAYS COLLEGE FOOTBALL) (2026-12-08 16:00:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 024) | FOOTBALL: ALWAYS COLLEGE FOOTBALL (ALWAYS COLLEGE FOOTBALL) (2026-12-08 16:00:05)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153076.ts
-#EXTINF:-1 tvg-id="game.2153075" tvg-name="US (ESPN+ 025) | TUE_ 12/8 _ ESPN FC DEC 08 5:00PM ET (2026-12-08 17:00:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 025) | TUE_ 12/8 _ ESPN FC DEC 08 5:00PM ET (2026-12-08 17:00:00)
+#EXTINF:-1 tvg-id="game.2153075" tvg-name="US (ESPN+ 025) | TUE 12/8 ESPN FC DEC 08 5:00PM ET (2026-12-08 17:00:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 025) | TUE 12/8 ESPN FC DEC 08 5:00PM ET (2026-12-08 17:00:00)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153075.ts
 #EXTINF:-1 tvg-id="game.2153074" tvg-name="US (ESPN+ 026) | FOOTBALL: NFL FANTASY LIVE (NFL FANTASY LIVE) (2026-12-08 17:00:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 026) | FOOTBALL: NFL FANTASY LIVE (NFL FANTASY LIVE) (2026-12-08 17:00:05)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153074.ts
@@ -8807,7 +8963,7 @@ http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153068.ts
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153067.ts
 #EXTINF:-1 tvg-id="game.2153066" tvg-name="US (ESPN+ 034) | FOOTBALL: THIS IS FOOTBALL (THIS IS FOOTBALL) (2026-12-08 18:00:20)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 034) | FOOTBALL: THIS IS FOOTBALL (THIS IS FOOTBALL) (2026-12-08 18:00:20)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153066.ts
-#EXTINF:-1 tvg-id="game.2153065" tvg-name="US (ESPN+ 035) | BASKETBALL: UK BASKETBALL: COUNTDOWN TO TIP_OFF (UK BASKETBALL: COUNTDOWN TO TIP_OFF) (2026-12-08 18:00:45)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 035) | BASKETBALL: UK BASKETBALL: COUNTDOWN TO TIP_OFF (UK BASKETBALL: COUNTDOWN TO TIP_OFF) (2026-12-08 18:00:45)
+#EXTINF:-1 tvg-id="game.2153065" tvg-name="US (ESPN+ 035) | BASKETBALL: UK BASKETBALL: COUNTDOWN TO TIP OFF (UK BASKETBALL: COUNTDOWN TO TIP OFF) (2026-12-08 18:00:45)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 035) | BASKETBALL: UK BASKETBALL: COUNTDOWN TO TIP OFF (UK BASKETBALL: COUNTDOWN TO TIP OFF) (2026-12-08 18:00:45)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153065.ts
 #EXTINF:-1 tvg-id="game.2153064" tvg-name="US (ESPN+ 036) | WAGNER VS. #7 ST. JOHN`S DEC 08 6:30PM ET (2026-12-08 18:30:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 036) | WAGNER VS. #7 ST. JOHN`S DEC 08 6:30PM ET (2026-12-08 18:30:00)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2153064.ts
@@ -9001,7 +9157,7 @@ http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152971.ts
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152970.ts
 #EXTINF:-1 tvg-id="game.2152969" tvg-name="US (ESPN+ 131) | WWE: WWE NXT (WWE NXT) (2026-12-08 20:01:45)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 131) | WWE: WWE NXT (WWE NXT) (2026-12-08 20:01:45)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152969.ts
-#EXTINF:-1 tvg-id="game.2152968" tvg-name="US (ESPN+ 132) | TUE_ 12/8 _ FUTBOL W DEC 08 8:30PM ET (2026-12-08 20:30:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 132) | TUE_ 12/8 _ FUTBOL W DEC 08 8:30PM ET (2026-12-08 20:30:00)
+#EXTINF:-1 tvg-id="game.2152968" tvg-name="US (ESPN+ 132) | TUE 12/8 FUTBOL W DEC 08 8:30PM ET (2026-12-08 20:30:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 132) | TUE 12/8 FUTBOL W DEC 08 8:30PM ET (2026-12-08 20:30:00)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152968.ts
 #EXTINF:-1 tvg-id="game.2152967" tvg-name="US (ESPN+ 133) | NCAA MEN`S BASKETBALL: COLLEGE GAMEDAY (COLLEGE GAMEDAY) (2026-12-08 20:30:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 133) | NCAA MEN`S BASKETBALL: COLLEGE GAMEDAY (COLLEGE GAMEDAY) (2026-12-08 20:30:05)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152967.ts
@@ -9097,7 +9253,7 @@ http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152923.ts
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152922.ts
 #EXTINF:-1 tvg-id="game.2152921" tvg-name="US (ESPN+ 179) | ESPN+: THE PAT MCAFEE SHOW (THE PAT MCAFEE SHOW) (2026-12-09 12:00:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 179) | ESPN+: THE PAT MCAFEE SHOW (THE PAT MCAFEE SHOW) (2026-12-09 12:00:15)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152921.ts
-#EXTINF:-1 tvg-id="game.2152920" tvg-name="US (ESPN+ 180) | ESPN+: WED_ 12/9 _ THE RICH EISEN SHOW (WED_ 12/9 _ THE RICH EISEN SHOW) (2026-12-09 12:00:20)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 180) | ESPN+: WED_ 12/9 _ THE RICH EISEN SHOW (WED_ 12/9 _ THE RICH EISEN SHOW) (2026-12-09 12:00:20)
+#EXTINF:-1 tvg-id="game.2152920" tvg-name="US (ESPN+ 180) | ESPN+: WED 12/9 THE RICH EISEN SHOW (WED 12/9 THE RICH EISEN SHOW) (2026-12-09 12:00:20)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 180) | ESPN+: WED 12/9 THE RICH EISEN SHOW (WED 12/9 THE RICH EISEN SHOW) (2026-12-09 12:00:20)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152920.ts
 #EXTINF:-1 tvg-id="game.2152919" tvg-name="US (ESPN+ 181) | SURFING: 2026 WSL CHAMPIONSHIP TOUR (2026 WSL CHAMPIONSHIP TOUR) (2026-12-09 12:30:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 181) | SURFING: 2026 WSL CHAMPIONSHIP TOUR (2026 WSL CHAMPIONSHIP TOUR) (2026-12-09 12:30:00)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152919.ts
@@ -9153,7 +9309,7 @@ http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152895.ts
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152894.ts
 #EXTINF:-1 tvg-id="game.2152893" tvg-name="US (ESPN+ 207) | SOCCER: GENERACIÓN FUTBOL (GENERACIÓN FUTBOL) (2026-12-09 17:00:30)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 207) | SOCCER: GENERACIÓN FUTBOL (GENERACIÓN FUTBOL) (2026-12-09 17:00:30)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152893.ts
-#EXTINF:-1 tvg-id="game.2152892" tvg-name="US (ESPN+ 208) | SOCCER: WED_ 12/9 _ ESPN FC (WED_ 12/9 _ ESPN FC) (2026-12-09 17:00:35)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 208) | SOCCER: WED_ 12/9 _ ESPN FC (WED_ 12/9 _ ESPN FC) (2026-12-09 17:00:35)
+#EXTINF:-1 tvg-id="game.2152892" tvg-name="US (ESPN+ 208) | SOCCER: WED 12/9 ESPN FC (WED 12/9 ESPN FC) (2026-12-09 17:00:35)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 208) | SOCCER: WED 12/9 ESPN FC (WED 12/9 ESPN FC) (2026-12-09 17:00:35)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152892.ts
 #EXTINF:-1 tvg-id="game.2152891" tvg-name="US (ESPN+ 209) | LACROSSE: CANADA VS. HAUDENOSAUNEE (W) (CANADA VS. HAUDENOSAUNEE (W)) (2026-12-09 17:30:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 209) | LACROSSE: CANADA VS. HAUDENOSAUNEE (W) (CANADA VS. HAUDENOSAUNEE (W)) (2026-12-09 17:30:00)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152891.ts
@@ -9261,7 +9417,7 @@ http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152841.ts
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152840.ts
 #EXTINF:-1 tvg-id="game.2152839" tvg-name="US (ESPN+ 261) | NCAA WOMEN`S BASKETBALL: SMU VS. TULSA (SMU VS. TULSA) (2026-12-09 19:30:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 261) | NCAA WOMEN`S BASKETBALL: SMU VS. TULSA (SMU VS. TULSA) (2026-12-09 19:30:10)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152839.ts
-#EXTINF:-1 tvg-id="game.2152838" tvg-name="US (ESPN+ 262) | NCAA WOMEN`S BASKETBALL: WISC_STOUT VS. GREEN BAY (WISC_STOUT VS. GREEN BAY) (2026-12-09 19:30:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 262) | NCAA WOMEN`S BASKETBALL: WISC_STOUT VS. GREEN BAY (WISC_STOUT VS. GREEN BAY) (2026-12-09 19:30:15)
+#EXTINF:-1 tvg-id="game.2152838" tvg-name="US (ESPN+ 262) | NCAA WOMEN`S BASKETBALL: WISC STOUT VS. GREEN BAY (WISC STOUT VS. GREEN BAY) (2026-12-09 19:30:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 262) | NCAA WOMEN`S BASKETBALL: WISC STOUT VS. GREEN BAY (WISC STOUT VS. GREEN BAY) (2026-12-09 19:30:15)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152838.ts
 #EXTINF:-1 tvg-id="game.2152837" tvg-name="US (ESPN+ 263) | LACROSSE: AUSTRALIA VS. USA (W) (AUSTRALIA VS. USA (W)) (2026-12-09 19:30:20)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 263) | LACROSSE: AUSTRALIA VS. USA (W) (AUSTRALIA VS. USA (W)) (2026-12-09 19:30:20)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152837.ts
@@ -9291,13 +9447,13 @@ http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152826.ts
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152825.ts
 #EXTINF:-1 tvg-id="game.2152824" tvg-name="US (ESPN+ 276) | BIG 12 CONFERENCE: QUEENS VS. BAYLOR (QUEENS VS. BAYLOR) (2026-12-09 20:00:35)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 276) | BIG 12 CONFERENCE: QUEENS VS. BAYLOR (QUEENS VS. BAYLOR) (2026-12-09 20:00:35)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152824.ts
-#EXTINF:-1 tvg-id="game.2152823" tvg-name="US (ESPN+ 277) | BIG 12 CONFERENCE: BYU COUNTDOWN TO TIP_OFF (BYU COUNTDOWN TO TIP_OFF) (2026-12-09 20:00:40)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 277) | BIG 12 CONFERENCE: BYU COUNTDOWN TO TIP_OFF (BYU COUNTDOWN TO TIP_OFF) (2026-12-09 20:00:40)
+#EXTINF:-1 tvg-id="game.2152823" tvg-name="US (ESPN+ 277) | BIG 12 CONFERENCE: BYU COUNTDOWN TO TIP OFF (BYU COUNTDOWN TO TIP OFF) (2026-12-09 20:00:40)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 277) | BIG 12 CONFERENCE: BYU COUNTDOWN TO TIP OFF (BYU COUNTDOWN TO TIP OFF) (2026-12-09 20:00:40)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152823.ts
-#EXTINF:-1 tvg-id="game.2152822" tvg-name="US (ESPN+ 278) | ESPN+: HARDIN_SIMMONS VS. ABILENE CHRSTN (HARDIN_SIMMONS VS. ABILENE CHRSTN) (2026-12-09 20:00:45)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 278) | ESPN+: HARDIN_SIMMONS VS. ABILENE CHRSTN (HARDIN_SIMMONS VS. ABILENE CHRSTN) (2026-12-09 20:00:45)
+#EXTINF:-1 tvg-id="game.2152822" tvg-name="US (ESPN+ 278) | ESPN+: HARDIN SIMMONS VS. ABILENE CHRSTN (HARDIN SIMMONS VS. ABILENE CHRSTN) (2026-12-09 20:00:45)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 278) | ESPN+: HARDIN SIMMONS VS. ABILENE CHRSTN (HARDIN SIMMONS VS. ABILENE CHRSTN) (2026-12-09 20:00:45)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152822.ts
 #EXTINF:-1 tvg-id="game.2152821" tvg-name="US (ESPN+ 279) | ESPN+: WARRIORS VS. STARS (WARRIORS VS. STARS) (2026-12-09 20:00:50)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 279) | ESPN+: WARRIORS VS. STARS (WARRIORS VS. STARS) (2026-12-09 20:00:50)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152821.ts
-#EXTINF:-1 tvg-id="game.2152820" tvg-name="US (ESPN+ 280) | ESPN+: AR_PINE BLUFF VS. MURRAY ST (AR_PINE BLUFF VS. MURRAY ST) (2026-12-09 20:00:55)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 280) | ESPN+: AR_PINE BLUFF VS. MURRAY ST (AR_PINE BLUFF VS. MURRAY ST) (2026-12-09 20:00:55)
+#EXTINF:-1 tvg-id="game.2152820" tvg-name="US (ESPN+ 280) | ESPN+: AR PINE BLUFF VS. MURRAY ST (AR PINE BLUFF VS. MURRAY ST) (2026-12-09 20:00:55)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 280) | ESPN+: AR PINE BLUFF VS. MURRAY ST (AR PINE BLUFF VS. MURRAY ST) (2026-12-09 20:00:55)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152820.ts
 #EXTINF:-1 tvg-id="game.2152819" tvg-name="US (ESPN+ 281) | ESPN+: SE MISSOURI VS. S ILLINOIS (SE MISSOURI VS. S ILLINOIS) (2026-12-09 20:01:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 281) | ESPN+: SE MISSOURI VS. S ILLINOIS (SE MISSOURI VS. S ILLINOIS) (2026-12-09 20:01:00)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152819.ts
@@ -9425,11 +9581,11 @@ http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152759.ts
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152758.ts
 #EXTINF:-1 tvg-id="game.2152757" tvg-name="US (ESPN+ 343) | FOOTBALL: TOTAL ACCESS (TOTAL ACCESS) (2026-12-10 12:00:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 343) | FOOTBALL: TOTAL ACCESS (TOTAL ACCESS) (2026-12-10 12:00:00)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152757.ts
-#EXTINF:-1 tvg-id="game.2152756" tvg-name="US (ESPN+ 344) | SOCCER: 12/10 _ LALIGA SHOW (12/10 _ LALIGA SHOW) (2026-12-10 12:00:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 344) | SOCCER: 12/10 _ LALIGA SHOW (12/10 _ LALIGA SHOW) (2026-12-10 12:00:05)
+#EXTINF:-1 tvg-id="game.2152756" tvg-name="US (ESPN+ 344) | SOCCER: 12/10 LALIGA SHOW (12/10 LALIGA SHOW) (2026-12-10 12:00:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 344) | SOCCER: 12/10 LALIGA SHOW (12/10 LALIGA SHOW) (2026-12-10 12:00:05)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152756.ts
 #EXTINF:-1 tvg-id="game.2152755" tvg-name="US (ESPN+ 345) | ESPN+: THE PAT MCAFEE SHOW (THE PAT MCAFEE SHOW) (2026-12-10 12:00:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 345) | ESPN+: THE PAT MCAFEE SHOW (THE PAT MCAFEE SHOW) (2026-12-10 12:00:10)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152755.ts
-#EXTINF:-1 tvg-id="game.2152754" tvg-name="US (ESPN+ 346) | ESPN+: 12/10 _ THE RICH EISEN SHOW (12/10 _ THE RICH EISEN SHOW) (2026-12-10 12:00:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 346) | ESPN+: 12/10 _ THE RICH EISEN SHOW (12/10 _ THE RICH EISEN SHOW) (2026-12-10 12:00:15)
+#EXTINF:-1 tvg-id="game.2152754" tvg-name="US (ESPN+ 346) | ESPN+: 12/10 THE RICH EISEN SHOW (12/10 THE RICH EISEN SHOW) (2026-12-10 12:00:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 346) | ESPN+: 12/10 THE RICH EISEN SHOW (12/10 THE RICH EISEN SHOW) (2026-12-10 12:00:15)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152754.ts
 #EXTINF:-1 tvg-id="game.2152753" tvg-name="US (ESPN+ 347) | SURFING: 2026 WSL CHAMPIONSHIP TOUR (2026 WSL CHAMPIONSHIP TOUR) (2026-12-10 12:30:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 347) | SURFING: 2026 WSL CHAMPIONSHIP TOUR (2026 WSL CHAMPIONSHIP TOUR) (2026-12-10 12:30:00)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152753.ts
@@ -9463,7 +9619,7 @@ http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152740.ts
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152739.ts
 #EXTINF:-1 tvg-id="game.2152738" tvg-name="US (ESPN+ 362) | SOCCER: GENERACIÓN FUTBOL (GENERACIÓN FUTBOL) (2026-12-10 17:00:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 362) | SOCCER: GENERACIÓN FUTBOL (GENERACIÓN FUTBOL) (2026-12-10 17:00:05)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152738.ts
-#EXTINF:-1 tvg-id="game.2152737" tvg-name="US (ESPN+ 363) | SOCCER: 12/10 _ ESPN FC (12/10 _ ESPN FC) (2026-12-10 17:00:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 363) | SOCCER: 12/10 _ ESPN FC (12/10 _ ESPN FC) (2026-12-10 17:00:10)
+#EXTINF:-1 tvg-id="game.2152737" tvg-name="US (ESPN+ 363) | SOCCER: 12/10 ESPN FC (12/10 ESPN FC) (2026-12-10 17:00:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 363) | SOCCER: 12/10 ESPN FC (12/10 ESPN FC) (2026-12-10 17:00:10)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152737.ts
 #EXTINF:-1 tvg-id="game.2152736" tvg-name="US (ESPN+ 364) | FOOTBALL: COLLEGE FOOTBALL LIVE (COLLEGE FOOTBALL LIVE) (2026-12-10 17:30:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 364) | FOOTBALL: COLLEGE FOOTBALL LIVE (COLLEGE FOOTBALL LIVE) (2026-12-10 17:30:00)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152736.ts
@@ -9665,7 +9821,7 @@ http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152639.ts
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152638.ts
 #EXTINF:-1 tvg-id="game.2152637" tvg-name="US (ESPN+ 463) | SOCCER: #3 DUKE VS. #2 WAKE FOREST (#3 DUKE VS. #2 WAKE FOREST) (2026-12-10 20:30:35)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 463) | SOCCER: #3 DUKE VS. #2 WAKE FOREST (#3 DUKE VS. #2 WAKE FOREST) (2026-12-10 20:30:35)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152637.ts
-#EXTINF:-1 tvg-id="game.2152636" tvg-name="US (ESPN+ 464) | SOCCER: 12/10 _ FUTBOL AMERICAS (12/10 _ FUTBOL AMERICAS) (2026-12-10 20:30:40)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 464) | SOCCER: 12/10 _ FUTBOL AMERICAS (12/10 _ FUTBOL AMERICAS) (2026-12-10 20:30:40)
+#EXTINF:-1 tvg-id="game.2152636" tvg-name="US (ESPN+ 464) | SOCCER: 12/10 FUTBOL AMERICAS (12/10 FUTBOL AMERICAS) (2026-12-10 20:30:40)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 464) | SOCCER: 12/10 FUTBOL AMERICAS (12/10 FUTBOL AMERICAS) (2026-12-10 20:30:40)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152636.ts
 #EXTINF:-1 tvg-id="game.2152635" tvg-name="US (ESPN+ 465) | ESPN UNLIMITED: #3 DUKE VS. #2 WAKE FOREST (ESP) (#3 DUKE VS. #2 WAKE FOREST (ESP)) (2026-12-10 20:30:45)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV",US (ESPN+ 465) | ESPN UNLIMITED: #3 DUKE VS. #2 WAKE FOREST (ESP) (#3 DUKE VS. #2 WAKE FOREST (ESP)) (2026-12-10 20:30:45)
 http://apps.hrshsauras.top/live/4ac1fac07a/0c8ddb0966/2152635.ts
