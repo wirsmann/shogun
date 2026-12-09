@@ -1,0 +1,4 @@
+# Generated files: store exactly as written (no CRLF conversion, no line diffs).
+# Stops the "LF will be replaced by CRLF" warnings and speeds up git add.
+*.m3u    -text -diff linguist-generated
+EPG.xml  -text -diff linguist-generated

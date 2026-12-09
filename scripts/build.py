@@ -86,7 +86,7 @@ VENDOR_EPG_CACHE = WORK / "EPGStrong.xml"
 TRIM_EPG = False
 
 WEBROOT = r"\\ragnar\f\wwwroot"    # files are copied here after building
-SIZE_WARN_MB = 25
+SIZE_WARN_MB = 90                  # GitHub rejects files over 100 MB
 
 
 def log(msg=""):
@@ -498,7 +498,7 @@ def main():
     for path in outputs:
         mb = path.stat().st_size / 1048576
         if mb > SIZE_WARN_MB:
-            log(f"WARNING: {path.name} is {mb:.1f} MB (over {SIZE_WARN_MB} MB)")
+            log(f"WARNING: {path.name} is {mb:.1f} MB - GitHub rejects files over 100 MB")
 
     if not a.no_publish:
         if os.path.isdir(WEBROOT):
