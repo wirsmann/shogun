@@ -2,9 +2,9 @@
 """
 build.py - one run builds every playlist and the combined TV guide.
 
-    python build.py                 build everything, copy to the web root
-    python build.py --no-publish    build into the repo folder only
-    python build.py --epg-report    also write WebGrabDuplicates.csv
+    python scripts/build.py                 build everything, copy to the web root
+    python scripts/build.py --no-publish    build into the repo folder only
+    python scripts/build.py --epg-report    also write work/WebGrabDuplicates.csv
 
 How it works
   1. Log in with the Main account and download the live channel list ONCE.
@@ -19,7 +19,7 @@ How it works
      WebGrab doesn't cover. Duplicates and broken entries are dropped.
 
 Filters and name clean-up still live in Xtream2m3u.py; Channel Studio edits
-are still read from edits.json. Logins come from accounts.csv
+are still read from edits.json. Logins come from config/accounts.csv
 (Name,Server,User,Pass - any other columns are ignored).
 
 Only uses the Python standard library.
@@ -43,7 +43,9 @@ from pathlib import Path
 import Xtream2m3u as X
 import apply_playlist_config as APC
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent      # scripts/
+ROOT = HERE.parent                          # repo root: playlists, EPG.xml, edits.json
+WORK = ROOT / "work"                        # caches and reports, not pushed to GitHub
 
 # ------------------------------------------------------------------ settings
 # playlist file -> account Name in accounts.csv.
@@ -58,10 +60,10 @@ PLAYLISTS = {
 }
 MAIN_ACCOUNT = "Main"
 BASELINE = "strong.m3u"            # unedited Main playlist; set to None to stop writing it
-ACCOUNTS_FILE = HERE / "accounts.csv"
-EDITS_FILE = HERE / "edits.json"
-REMOVED_REPORT = HERE / "removed_channels.csv"
-EPG_FILE = HERE / "EPG.xml"
+ACCOUNTS_FILE = ROOT / "config" / "accounts.csv"
+EDITS_FILE = ROOT / "edits.json"
+REMOVED_REPORT = WORK / "removed_channels.csv"
+EPG_FILE = ROOT / "EPG.xml"
 STREAM_FORMAT = "ts"               # or "m3u8"
 
 # Live filter (same as the old "--no-uk" runs): US + Canada + sports, no UK.
@@ -77,7 +79,7 @@ EXTRA_GUIDES = [r"\\ragnar\f\Temp\temp900.xml"]
 # The vendor's xmltv.php currently has channel names but no programmes, so
 # it adds nothing. Turn on if that changes.
 USE_VENDOR_EPG = False
-VENDOR_EPG_CACHE = HERE / "EPGStrong.xml"
+VENDOR_EPG_CACHE = WORK / "EPGStrong.xml"
 # True = only keep guide channels used by a playlist (much smaller file).
 # False = keep everything (what the old merge did; needed if you map guide
 # channels by hand in TiviMate).
@@ -401,7 +403,7 @@ def build_epg(game_chans, vendor_future, keep_ids, report):
         missing = keep_ids - {low for low, _, _ in g.programmes}
         log(f"  Playlist guide IDs with no listings: {len(missing)}")
     if report:
-        path = HERE / "WebGrabDuplicates.csv"
+        path = WORK / "WebGrabDuplicates.csv"
         with open(path, "w", encoding="utf-8", newline="") as f:
             w = csv.writer(f)
             w.writerow(("Type", "ChannelId", "Start", "Source"))
@@ -426,7 +428,8 @@ def main():
     ap.add_argument("--epg-report", action="store_true", help="Write WebGrabDuplicates.csv")
     a = ap.parse_args()
     t0 = time.time()
-    os.chdir(HERE)
+    os.chdir(ROOT)
+    WORK.mkdir(exist_ok=True)
 
     accounts = load_accounts()
     main_acct = accounts.get(MAIN_ACCOUNT.casefold())
@@ -458,7 +461,7 @@ def main():
         f"({time.time() - t0:.1f}s)")
 
     if BASELINE:
-        write_playlist(HERE / BASELINE, render(entries, main_acct, None))
+        write_playlist(ROOT / BASELINE, render(entries, main_acct, None))
         log(f"Saved {BASELINE} (unedited baseline)")
     X.write_removed_channels_report(str(REMOVED_REPORT), "all playlists", removed, reset=True)
 
@@ -477,7 +480,7 @@ def main():
         applied, missing = apply_edits(lines, edit_bundle, playlist)
         if playlist.casefold() in X.AGGRESSIVE_FILTER_PLAYLISTS:
             APC.apply_playlist_rules(lines, playlist)   # re-check after edits move groups
-        write_playlist(HERE / playlist, lines)
+        write_playlist(ROOT / playlist, lines)
         keep_ids |= {i.lower() for i in TVG_ID_RE.findall("\n".join(lines[0::2])) if i}
         written.append(playlist)
         log(f"Saved {playlist} ({len(lines) // 2} channels, {acct_name}: {msg}; "
@@ -489,7 +492,7 @@ def main():
                   a.epg_report)
     pool.shutdown(wait=False)
 
-    outputs = [HERE / p for p in written] + ([HERE / BASELINE] if BASELINE else [])
+    outputs = [ROOT / p for p in written] + ([ROOT / BASELINE] if BASELINE else [])
     if not a.no_epg:
         outputs.append(EPG_FILE)
     for path in outputs:

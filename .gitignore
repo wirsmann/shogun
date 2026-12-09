@@ -1,4 +1,11 @@
 # Logins - never push these
+config/
 accounts.csv
+
+# Caches and reports made by the build
+work/
+*.tmp
+
 __pycache__/
 *.py[cod]
+.pytest_cache/

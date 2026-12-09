@@ -1,10 +1,10 @@
 # gitScript.ps1 - get latest edits, build everything, push to GitHub.
 #
 # All the real work is in build.py (playlists + EPG.xml + copy to the web root).
-# Logins live in accounts.csv (Name,Server,User,Pass), which is in .gitignore.
-# Start it with gitScript.bat (double-click), Task Scheduler, or PowerShell.
+# Logins live in config\accounts.csv (Name,Server,User,Pass), which is in .gitignore.
+# Start it with gitScript.bat in the repo root (double-click or Task Scheduler).
 
-$Repo   = $PSScriptRoot
+$Repo   = Split-Path $PSScriptRoot -Parent                 # repo root (this script is in scripts\)
 $Python = "E:\Programming\.venv\Scripts\python.exe"   # "python" from PATH is used if this is missing
 
 Set-Location $Repo
@@ -38,7 +38,7 @@ if ($LASTEXITCODE -ne 0) {
 
 # 2. Build
 Write-Host "===== Building playlists and EPG =====" -ForegroundColor Cyan
-& $Python (Join-Path $Repo "build.py")
+& $Python (Join-Path $PSScriptRoot "build.py")
 if ($LASTEXITCODE -ne 0) { Write-Host "Build failed. Not pushing." -ForegroundColor Red; exit 1 }
 
 # 3. Commit and push
