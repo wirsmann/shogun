@@ -441,11 +441,21 @@ NAME_PREFIX_RE = re.compile(r"^\s*(?:%s)\s*:\s*" % "|".join(map(re.escape, NAME_
 CHANNEL_NAME_REMOVALS = ("(CA)", "(HD)", "(R)")
 CHANNEL_NAME_REMOVE_RE = re.compile(r"\b(?:HD|4K)\b", re.I)
 
-# Case-insensitive spelling/name fixes applied to live channel names.
+# Whole-name renames for live channels: the channel's full (tidied) name must
+# match exactly, case-insensitive. Renamed channels are then sorted into groups
+# by their NEW name. Use this for mislabelled channels.
+CHANNEL_RENAMES = {
+    "WILD TV": "NATIONAL GEOGRAPHIC WILD",   # provider mislabel; guide ID is NatGeoWild.ca
+}
+
+# Case-insensitive spelling fixes applied to PART of live channel names.
 CHANNEL_NAME_REPLACEMENTS = {
     "ATLENTIC": "ATLANTIC",
     "CITY CALGARY": "CITYTV CALGARY",
 }
+
+
+_CHANNEL_RENAMES_UPPER = {k.upper(): v for k, v in CHANNEL_RENAMES.items()}
 
 
 def tidy_name(name):
@@ -461,7 +471,7 @@ def tidy_name(name):
     result = CHANNEL_NAME_REMOVE_RE.sub("", result)
     result = re.sub(r"\s{2,}", " ", result).strip()
     result = re.sub(r"^[\s\-_|:]+|[\s\-_|:]+$", "", result).strip()
-    return result
+    return _CHANNEL_RENAMES_UPPER.get(result.upper(), result)
 
 
 # Live channels whose NAME starts with a two-letter code ("FR: CANAL+ LIVE 1",
@@ -486,13 +496,27 @@ HIDDEN_GROUP_SUBSTRINGS = ("TELEMUNDO NETWORK", " UNIMAS", "UNIVISION",
 # Live channel names containing one of these complete words/phrases are removed.
 # Add exact channel names to the exception set to keep them.
 CHANNEL_NAME_REMOVAL_TERMS = (
-    "ADDIK TV", "APTN", "BIG BROTHER", "CANAL D", "CINEPOP", "OMNI", "EVASION", "ECRAN", "FRISSON",
+    "ADDIK TV", "APTN", "BIG BROTHER", "HPITV", "CANAL D", "CINEPOP", "OMNI", "EVASION", "ECRAN", "FRISSON",
     "ICI MONTREAL", "ICI RDI", "ICI VANCOUVER", "LCN", "MIRACLE", "PRISE 2",
     "RDS", "SERIES", "TELE QUEBEC", "TELE TOON FRENCH", "TELEMAGINO", "TFO",
     "TSC", "TV5 QUEBEC", "TVA", "UNIS TV", "UNIVISION", "VIE", "VRAK TV",
     "VTM", "YOOPA", "Z TELE", "ZEE TV CANADA",
 )
 CHANNEL_NAME_REMOVAL_EXCEPTIONS = frozenset()
+
+# Channels removed only when the WHOLE name matches and the provider group
+# starts with one of the given prefixes - for names too short or common for
+# CHANNEL_NAME_REMOVAL_TERMS (e.g. "MAX" would also catch "HBO MAX ORIGINAL 1").
+CHANNEL_EXACT_REMOVALS = {
+    "MAX": ("CA|",),   # Quebec French-language channel (formerly MusiMax)
+}
+
+
+def exact_removal_rule(name, group):
+    prefixes = CHANNEL_EXACT_REMOVALS.get(str(name or "").strip().upper())
+    if prefixes and str(group or "").upper().startswith(prefixes):
+        return f"exact name {str(name).strip().upper()}"
+    return None
 CHANNEL_NAME_REMOVAL_PATTERNS = tuple(
     (
         term,

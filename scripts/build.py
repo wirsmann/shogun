@@ -69,6 +69,7 @@ STREAM_FORMAT = "ts"               # or "m3u8"
 # published playlists. strong.m3u keeps the provider's names because Channel
 # Studio builds its edits from it.
 CLEAN_NAMES = True
+UPPERCASE_NAMES = True             # "CTV Comedy" -> "CTV COMEDY" in the published playlists
 
 # Live filter (same as the old "--no-uk" runs): US + Canada + sports, no UK.
 COUNTRIES = ["us", "ca"]
@@ -143,12 +144,11 @@ def check_login(acct):
 def build_baseline(cats, live):
     """Filter the Main account's channel list. Mirrors Xtream2m3u.main()."""
     entries, removed, game_chans, moves = [], [], [], {}
-    seen = set()
     game_groups = {g.upper(): label for g, label in X.GAME_EPG_GROUPS.items()}
     for s in live:
         name = X.clean(s.get("name"))
         group = cats.get(str(s.get("category_id")), "Live")
-        rule = X.channel_name_removal_rule(name)
+        rule = X.channel_name_removal_rule(name) or X.exact_removal_rule(name, group)
         if rule:
             removed.append((name, group, rule))
             continue
@@ -158,10 +158,7 @@ def build_baseline(cats, live):
             continue
         if not (X.country_of(group, COUNTRIES) or (KEEP_SPORTS and X.is_sports(group))):
             continue
-        key = (group.lower(), name.lower())
-        if key in seen:
-            continue
-        seen.add(key)
+        # Same-name channels in a group are kept: often one stream works when the other doesn't.
         tvg_id = s.get("epg_channel_id")
         show = X.tidy_name(name)
         if group.upper() in game_groups:
@@ -254,20 +251,28 @@ def clean_display(lines):
             attrs = APC.parse_attributes(meta)
             group = X.strip_decorations(attrs.get("group-title", ""))
             rows.append((i, attrs, title, group))
+    def key(title):
+        name = X.strip_decorations(title)
+        return name.upper() if UPPERCASE_NAMES else name
+
+    def final(text, keep):
+        name = X.strip_decorations(text, keep)
+        return name.upper() if UPPERCASE_NAMES else name
+
     originals = {}
     for _, attrs, title, group in rows:
-        originals.setdefault((group, X.strip_decorations(title)), set()).add(title)
+        originals.setdefault((group, key(title)), set()).add(title)
     for i, attrs, title, group in rows:
-        keep = len(originals[(group, X.strip_decorations(title))]) > 1
+        keep = len(originals[(group, key(title))]) > 1
         line = lines[i]
         if "group-title" in attrs and group != attrs["group-title"]:
             line = APC.set_attribute(line, "group-title", group)
         if "tvg-name" in attrs:
-            name = X.strip_decorations(attrs["tvg-name"], keep)
+            name = final(attrs["tvg-name"], keep)
             if name != attrs["tvg-name"]:
                 line = APC.set_attribute(line, "tvg-name", name)
         meta, _ = APC.split_extinf(line)
-        lines[i] = meta + "," + X.strip_decorations(title, keep)
+        lines[i] = meta + "," + final(title, keep)
 
 
 def write_text(path, text):
