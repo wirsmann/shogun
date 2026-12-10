@@ -441,6 +441,19 @@ NAME_PREFIX_RE = re.compile(r"^\s*(?:%s)\s*:\s*" % "|".join(map(re.escape, NAME_
 CHANNEL_NAME_REMOVALS = ("(CA)", "(HD)", "(R)")
 CHANNEL_NAME_REMOVE_RE = re.compile(r"\b(?:HD|4K)\b", re.I)
 
+# Channel logos the provider got wrong; channels using them get no logo, so the
+# player falls back to the guide's logo or the channel name. Matched on part
+# of the logo URL.
+BAD_LOGOS = (
+    "/logos/320/13623.png",   # Canal D (French) logo on the NBC "(D)" feeds
+)
+
+
+def channel_logo(url):
+    url = str(url or "")
+    return "" if any(bad.lower() in url.lower() for bad in BAD_LOGOS) else url
+
+
 # Whole-name renames for live channels: the channel's full (tidied) name must
 # match exactly, case-insensitive. Renamed channels are then sorted into groups
 # by their NEW name. Use this for mislabelled channels.
@@ -470,6 +483,9 @@ def tidy_name(name):
         result = re.sub(re.escape(removed), "", result, flags=re.I)
     result = CHANNEL_NAME_REMOVE_RE.sub("", result)
     result = result.replace("_", " ")   # "MUCH_MUSIC" -> "MUCH MUSIC"
+    # Commas break some players, which cut the name at the last comma:
+    # "NBC 5 (KING) SEATTLE, WA (D)" showed as just "WA (D)".
+    result = re.sub(r"\s*,\s*", " ", result)
     result = re.sub(r"\s{2,}", " ", result).strip()
     result = re.sub(r"^[\s\-_|:]+|[\s\-_|:]+$", "", result).strip()
     return _CHANNEL_RENAMES_UPPER.get(result.upper(), result)
