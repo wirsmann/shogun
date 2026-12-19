@@ -7,6 +7,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import Xtream2m3u
+import build
 
 
 class TidyGroupTests(unittest.TestCase):
@@ -85,6 +86,17 @@ class TidyGroupTests(unittest.TestCase):
 
 
 class HiddenGroupTests(unittest.TestCase):
+    def test_vpn_playlists_use_v_accounts_and_keep_aggressive_filters(self):
+        self.assertEqual(build.VPN_PLAYLISTS, {
+            "wesv.m3u": "Mainv",
+            "testv.m3u": "Mainv",
+            "joshv.m3u": "Joshv",
+            "momv.m3u": "Momv",
+            "tomv.m3u": "Tomv",
+        })
+        for playlist in build.VPN_PLAYLISTS:
+            if playlist in ("joshv.m3u", "momv.m3u", "testv.m3u", "tomv.m3u"):
+                self.assertIn(playlist, Xtream2m3u.AGGRESSIVE_FILTER_PLAYLISTS)
     def test_hides_matching_group_substrings_case_insensitively(self):
         group = "USA TELEMUNDO NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"
         self.assertTrue(Xtream2m3u.hidden_group(group))

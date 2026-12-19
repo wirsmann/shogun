@@ -58,8 +58,16 @@ PLAYLISTS = {
     "mom.m3u": "Mom",
     "tom.m3u": "Tom",
 }
+VPN_PLAYLISTS = {
+    "wesv.m3u": "Mainv",
+    "testv.m3u": "Mainv",
+    "joshv.m3u": "Joshv",
+    "momv.m3u": "Momv",
+    "tomv.m3u": "Tomv",
+}
 MAIN_ACCOUNT = "Main"
 BASELINE = "strong.m3u"            # unedited Main playlist; set to None to stop writing it
+VPN_BASELINE = "strongv.m3u"       # unedited Mainv playlist
 ACCOUNTS_FILE = ROOT / "config" / "accounts.csv"
 EDITS_FILE = ROOT / "edits.json"
 REMOVED_REPORT = WORK / "removed_channels.csv"
@@ -498,9 +506,15 @@ def main():
     main_acct = accounts.get(MAIN_ACCOUNT.casefold())
     if not main_acct:
         sys.exit(f"accounts.csv needs a '{MAIN_ACCOUNT}' row.")
+    vpn_main_acct = accounts.get("mainv")
 
     # Log every needed account in at once; start the vendor guide download early.
-    needed = {PLAYLISTS[p].casefold() for p in PLAYLISTS} | {MAIN_ACCOUNT.casefold()}
+    needed = (
+        {p for p in (PLAYLISTS.values())}
+        | {p for p in (VPN_PLAYLISTS.values())}
+        | {MAIN_ACCOUNT}
+    )
+    needed = {name.casefold() for name in needed}
     pool = concurrent.futures.ThreadPoolExecutor(8)
     logins = {}
     for key in needed:
@@ -508,38 +522,80 @@ def main():
             logins[key] = pool.submit(check_login, accounts[key])
     ok, msg = logins[MAIN_ACCOUNT.casefold()].result()
     log(f"{MAIN_ACCOUNT}: {msg}")
-    if not ok:
-        sys.exit("Main account login failed - nothing built.")
-    vendor = pool.submit(download_vendor_epg, main_acct) if (USE_VENDOR_EPG and not a.no_epg) else None
+    vpn_ok = False
+    vpn_msg = ""
+    if vpn_main_acct:
+        vpn_ok, vpn_msg = logins["mainv"].result()
+        log(f"Mainv: {vpn_msg}")
+    if not ok and not vpn_ok:
+        sys.exit("Main and Mainv account logins failed - nothing built.")
 
-    cats_f = pool.submit(X.cat_map, main_acct["server"], main_acct["user"], main_acct["pw"],
-                         "get_live_categories")
-    live_f = pool.submit(api_retry, main_acct["server"], main_acct["user"], main_acct["pw"],
-                         "get_live_streams")
-    cats, live = cats_f.result(), live_f.result() or []
-    if not cats or not live:
-        sys.exit("The server returned no live categories/channels - nothing built.")
-    entries, removed, game_chans = build_baseline(cats, live)
-    log(f"Baseline: kept {len(entries)} of {len(live)} live channels "
-        f"({time.time() - t0:.1f}s)")
+    vendor_acct = main_acct if ok else vpn_main_acct
+    vendor = pool.submit(download_vendor_epg, vendor_acct) if (USE_VENDOR_EPG and not a.no_epg) else None
 
-    if BASELINE:
-        write_playlist(ROOT / BASELINE, render(entries, main_acct, None))
-        log(f"Saved {BASELINE} (unedited baseline)")
+    entries = None
+    removed = []
+    game_chans = []
+    if ok:
+        cats_f = pool.submit(X.cat_map, main_acct["server"], main_acct["user"], main_acct["pw"],
+                             "get_live_categories")
+        live_f = pool.submit(api_retry, main_acct["server"], main_acct["user"], main_acct["pw"],
+                             "get_live_streams")
+        cats, live = cats_f.result(), live_f.result() or []
+        if cats and live:
+            entries, removed, game_chans = build_baseline(cats, live)
+            log(f"Baseline: kept {len(entries)} of {len(live)} live channels "
+                f"({time.time() - t0:.1f}s)")
+            if BASELINE:
+                write_playlist(ROOT / BASELINE, render(entries, main_acct, None))
+                log(f"Saved {BASELINE} (unedited baseline)")
+        else:
+            log("Baseline: server returned no live categories/channels")
+
+    vpn_entries = None
+    vpn_removed = []
+    vpn_game_chans = []
+    if vpn_main_acct and vpn_ok:
+        vpn_cats_f = pool.submit(X.cat_map, vpn_main_acct["server"], vpn_main_acct["user"],
+                                 vpn_main_acct["pw"], "get_live_categories")
+        vpn_live_f = pool.submit(api_retry, vpn_main_acct["server"], vpn_main_acct["user"],
+                                 vpn_main_acct["pw"], "get_live_streams")
+        vpn_cats, vpn_live = vpn_cats_f.result(), vpn_live_f.result() or []
+        if vpn_cats and vpn_live:
+            vpn_entries, vpn_removed, vpn_game_chans = build_baseline(vpn_cats, vpn_live)
+            log(f"VPN baseline: kept {len(vpn_entries)} of {len(vpn_live)} live channels "
+                f"({time.time() - t0:.1f}s)")
+            if VPN_BASELINE:
+                write_playlist(ROOT / VPN_BASELINE, render(vpn_entries, vpn_main_acct, None))
+                log(f"Saved {VPN_BASELINE} (unedited VPN baseline)")
+            game_chans.extend(vpn_game_chans)
+        else:
+            log("VPN baseline: server returned no live categories/channels")
+
     X.write_removed_channels_report(str(REMOVED_REPORT), "all playlists", removed, reset=True)
+    if vpn_removed:
+        X.write_removed_channels_report(str(REMOVED_REPORT), "VPN all playlists", vpn_removed)
 
     edit_bundle = load_edits()
     written, skipped, keep_ids, built = [], [], set(), {}
-    for playlist, acct_name in PLAYLISTS.items():
+    all_playlists = {**PLAYLISTS, **VPN_PLAYLISTS}
+    for playlist, acct_name in all_playlists.items():
         key = acct_name.casefold()
         if key not in accounts:
             skipped.append(f"{playlist}: no '{acct_name}' row in accounts.csv")
+            continue
+        if playlist in PLAYLISTS and entries is None:
+            skipped.append(f"{playlist}: normal account/server unavailable")
+            continue
+        if playlist in VPN_PLAYLISTS and vpn_entries is None:
+            skipped.append(f"{playlist}: VPN account/server unavailable")
             continue
         ok, msg = logins[key].result()
         if not ok:
             skipped.append(f"{playlist}: {acct_name} {msg}")
             continue
-        lines = render(entries, accounts[key], playlist)
+        source_entries = vpn_entries if playlist in VPN_PLAYLISTS else entries
+        lines = render(source_entries, accounts[key], playlist)
         applied, missing = apply_edits(lines, edit_bundle, playlist)
         if playlist.casefold() in X.AGGRESSIVE_FILTER_PLAYLISTS:
             APC.apply_playlist_rules(lines, playlist)   # re-check after edits move groups
@@ -573,7 +629,11 @@ def main():
     log(f"Saved {', '.join(written)}")
     pool.shutdown(wait=False)
 
-    outputs = [ROOT / p for p in written] + ([ROOT / BASELINE] if BASELINE else [])
+    outputs = [ROOT / p for p in written]
+    if BASELINE:
+        outputs.append(ROOT / BASELINE)
+    if VPN_BASELINE:
+        outputs.append(ROOT / VPN_BASELINE)
     if not a.no_epg:
         outputs.append(EPG_FILE)
     for path in outputs:
