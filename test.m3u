@@ -265,7 +265,7 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498733.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498731.ts
 #EXTINF:-1 tvg-id="GINXeSportsTVCanada.ca" tvg-name="GINX ESPORTS TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/726.png?90641" group-title="CANADA SPORTS",GINX ESPORTS TV
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498730.ts
-#EXTINF:-1 tvg-id="globalbc.ca" tvg-name="GLOBAL BC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?93026" group-title="CANADA LOCALS",GLOBAL BC
+#EXTINF:-1 tvg-id="GlobalBC.ca" tvg-name="GLOBAL BC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?93026" group-title="CANADA LOCALS",GLOBAL BC
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498729.ts
 #EXTINF:-1 tvg-id="CIII.ca" tvg-name="GLOBAL TORONTO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?93026" group-title="CANADA LOCALS",GLOBAL TORONTO
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498728.ts
@@ -389,7 +389,7 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498641.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498639.ts
 #EXTINF:-1 tvg-id="" tvg-name="YTV E" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3339.jpg?96330" group-title="CANADA KIDS",YTV E
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498623.ts
-#EXTINF:-1 tvg-id="globalnewsbc1.ca" tvg-name="GLOBAL NEWS BC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS BC
+#EXTINF:-1 tvg-id="GlobalNewsBC1.ca" tvg-name="GLOBAL NEWS BC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS BC
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498329.ts
 #EXTINF:-1 tvg-id="" tvg-name="GLOBAL NEWS CALGARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS CALGARY
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498328.ts
@@ -403,11 +403,11 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498326.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498324.ts
 #EXTINF:-1 tvg-id="" tvg-name="GLOBAL NEWS MONTREAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS MONTREAL
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498323.ts
-#EXTINF:-1 tvg-id="globalnewsbc1.ca" tvg-name="GLOBAL NEWS NATIONAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS NATIONAL
+#EXTINF:-1 tvg-id="GlobalNewsBC1.ca" tvg-name="GLOBAL NEWS NATIONAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS NATIONAL
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498322.ts
-#EXTINF:-1 tvg-id="globalnewsbc1.ca" tvg-name="GLOBAL NEWS PETERBOROUGH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS PETERBOROUGH
+#EXTINF:-1 tvg-id="GlobalNewsBC1.ca" tvg-name="GLOBAL NEWS PETERBOROUGH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS PETERBOROUGH
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498321.ts
-#EXTINF:-1 tvg-id="globalnewsbc1.ca" tvg-name="GLOBAL NEWS REGINA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS REGINA
+#EXTINF:-1 tvg-id="GlobalNewsBC1.ca" tvg-name="GLOBAL NEWS REGINA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS REGINA
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498320.ts
 #EXTINF:-1 tvg-id="" tvg-name="GLOBAL NEWS SASKATOON" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS SASKATOON
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498319.ts
@@ -613,11 +613,11 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/924564.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414148.ts
 #EXTINF:-1 tvg-id="SportsmanChannel.ca" tvg-name="SPORTSMAN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12263.png?46913" group-title="CANADA SPORTS",SPORTSMAN
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414161.ts
-#EXTINF:-1 tvg-id="sportsneteast.ca" tvg-name="SPORTSNET EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET EAST
+#EXTINF:-1 tvg-id="SportsnetEast.ca" tvg-name="SPORTSNET EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET EAST
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414069.ts
-#EXTINF:-1 tvg-id="sportsnetone.ca" tvg-name="SPORTSNET ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET ONE
+#EXTINF:-1 tvg-id="SportsnetOne.ca" tvg-name="SPORTSNET ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET ONE
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414070.ts
-#EXTINF:-1 tvg-id="sportsnetontario.ca" tvg-name="SPORTSNET ONTARIO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET ONTARIO
+#EXTINF:-1 tvg-id="SportsnetOntario.ca" tvg-name="SPORTSNET ONTARIO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET ONTARIO
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414066.ts
 #EXTINF:-1 tvg-id="SportsnetPacific.ca" tvg-name="SPORTSNET PACIFIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET PACIFIC
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414071.ts
@@ -625,17 +625,17 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414071.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414163.ts
 #EXTINF:-1 tvg-id="SportsnetPacific.ca" tvg-name="SPORTSNET PPV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET PPV
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/500456.ts
-#EXTINF:-1 tvg-id="sportsnetworld.ca" tvg-name="SPORTSNET WORLD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET WORLD
+#EXTINF:-1 tvg-id="SportsnetWorld.ca" tvg-name="SPORTSNET WORLD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET WORLD
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/500455.ts
-#EXTINF:-1 tvg-id="sportsnet360.ca" tvg-name="SPORTSNET 360" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET 360
+#EXTINF:-1 tvg-id="Sportsnet360.ca" tvg-name="SPORTSNET 360" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET 360
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/500454.ts
-#EXTINF:-1 tvg-id="sportsnet360.ca" tvg-name="SPORTSNET 360" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET 360
+#EXTINF:-1 tvg-id="Sportsnet360.ca" tvg-name="SPORTSNET 360" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET 360
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414068.ts
-#EXTINF:-1 tvg-id="sportsneteast.ca" tvg-name="SPORTSNET EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET EAST
+#EXTINF:-1 tvg-id="SportsnetEast.ca" tvg-name="SPORTSNET EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET EAST
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/500453.ts
-#EXTINF:-1 tvg-id="sportsnetone.ca" tvg-name="SPORTSNET ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET ONE
+#EXTINF:-1 tvg-id="SportsnetOne.ca" tvg-name="SPORTSNET ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET ONE
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/500452.ts
-#EXTINF:-1 tvg-id="sportsnetontario.ca" tvg-name="SPORTSNET ONTARIO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET ONTARIO
+#EXTINF:-1 tvg-id="SportsnetOntario.ca" tvg-name="SPORTSNET ONTARIO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET ONTARIO
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/500451.ts
 #EXTINF:-1 tvg-id="SportsnetPacific.ca" tvg-name="SPORTSNET PACIFIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET PACIFIC
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/500450.ts
@@ -649,11 +649,11 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414160.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414142.ts
 #EXTINF:-1 tvg-id="tsn2.ca" tvg-name="TSN 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1950.png?25265" group-title="CANADA SPORTS",TSN 2
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414141.ts
-#EXTINF:-1 tvg-id="tsn3.ca" tvg-name="TSN 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1950.png?25265" group-title="CANADA SPORTS",TSN 3
+#EXTINF:-1 tvg-id="TSN3.ca" tvg-name="TSN 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1950.png?25265" group-title="CANADA SPORTS",TSN 3
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414140.ts
-#EXTINF:-1 tvg-id="tsn4.ca" tvg-name="TSN 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1950.png?25265" group-title="CANADA SPORTS",TSN 4
+#EXTINF:-1 tvg-id="TSN4.ca" tvg-name="TSN 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1950.png?25265" group-title="CANADA SPORTS",TSN 4
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414139.ts
-#EXTINF:-1 tvg-id="tsn5.ca" tvg-name="TSN 5" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1950.png?25265" group-title="CANADA SPORTS",TSN 5
+#EXTINF:-1 tvg-id="TSN5.ca" tvg-name="TSN 5" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1950.png?25265" group-title="CANADA SPORTS",TSN 5
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414138.ts
 #EXTINF:-1 tvg-id="fightnetwork.ca" tvg-name="THE FIGHT NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3942.png?35331" group-title="CANADA SPORTS" channel-studio-id="WyIiLCJUSEUgRklHSFQgTkVUV09SSyIsIkNBTkFEQSBTUE9SVFMiLCJUSEUgRklHSFQgTkVUV09SSyIsIiIsMF0",THE FIGHT NETWORK
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414074.ts
@@ -1029,67 +1029,67 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239038.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239037.ts
 #EXTINF:-1 tvg-id="tsn2.ca" tvg-name="TSN 2 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6587.png?99081" group-title="CANADA TSN SPORT",TSN 2 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239036.ts
-#EXTINF:-1 tvg-id="tsn3.ca" tvg-name="TSN 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU04zLmNhIiwiVFNOIDMg4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVFNOIDMg4bS_4bSs4bWCIiwiIiwwXQ",TSN 3
+#EXTINF:-1 tvg-id="TSN3.ca" tvg-name="TSN 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU04zLmNhIiwiVFNOIDMg4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVFNOIDMg4bS_4bSs4bWCIiwiIiwwXQ",TSN 3
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239032.ts
-#EXTINF:-1 tvg-id="tsn3.ca" tvg-name="TSN 3 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU04zLmNhIiwiVFNOIDMg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRTTiAzIOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCIiLDBd",TSN 3 (BK)
+#EXTINF:-1 tvg-id="TSN3.ca" tvg-name="TSN 3 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU04zLmNhIiwiVFNOIDMg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRTTiAzIOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCIiLDBd",TSN 3 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239030.ts
-#EXTINF:-1 tvg-id="tsn3.ca" tvg-name="TSN 3 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT",TSN 3 (BK)
+#EXTINF:-1 tvg-id="TSN3.ca" tvg-name="TSN 3 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT",TSN 3 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239029.ts
-#EXTINF:-1 tvg-id="tsn3.ca" tvg-name="TSN 3 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT",TSN 3 (BK)
+#EXTINF:-1 tvg-id="TSN3.ca" tvg-name="TSN 3 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT",TSN 3 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239028.ts
-#EXTINF:-1 tvg-id="tsn4.ca" tvg-name="TSN 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1889.png?ver=47267" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU040LmNhIiwiVFNOIDQg4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVFNOIDQg4bS_4bSs4bWCIiwiIiwwXQ",TSN 4
+#EXTINF:-1 tvg-id="TSN4.ca" tvg-name="TSN 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1889.png?ver=47267" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU040LmNhIiwiVFNOIDQg4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVFNOIDQg4bS_4bSs4bWCIiwiIiwwXQ",TSN 4
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239023.ts
 #EXTINF:-1 tvg-id="tsn2.ca" tvg-name="TSN 4 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1889.png?ver=47267" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU04yLmNhIiwiVFNOIDQg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRTTiA0IOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCIiLDBd",TSN 4 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239022.ts
-#EXTINF:-1 tvg-id="tsn4.ca" tvg-name="TSN 4 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1889.png?ver=47267" group-title="CANADA TSN SPORT",TSN 4 (BK)
+#EXTINF:-1 tvg-id="TSN4.ca" tvg-name="TSN 4 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1889.png?ver=47267" group-title="CANADA TSN SPORT",TSN 4 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239021.ts
-#EXTINF:-1 tvg-id="tsn4.ca" tvg-name="TSN 4 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1889.png?ver=47267" group-title="CANADA TSN SPORT",TSN 4 (BK)
+#EXTINF:-1 tvg-id="TSN4.ca" tvg-name="TSN 4 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1889.png?ver=47267" group-title="CANADA TSN SPORT",TSN 4 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239020.ts
-#EXTINF:-1 tvg-id="tsn5.ca" tvg-name="TSN 5" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU041LmNhIiwiVFNOIDUg4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVFNOIDUg4bS_4bSs4bWCIiwiIiwwXQ",TSN 5
+#EXTINF:-1 tvg-id="TSN5.ca" tvg-name="TSN 5" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU041LmNhIiwiVFNOIDUg4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVFNOIDUg4bS_4bSs4bWCIiwiIiwwXQ",TSN 5
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239014.ts
-#EXTINF:-1 tvg-id="tsn5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU041LmNhIiwiVFNOIDUg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRTTiA1IOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCIiLDBd",TSN 5 (BK)
+#EXTINF:-1 tvg-id="TSN5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU041LmNhIiwiVFNOIDUg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRTTiA1IOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCIiLDBd",TSN 5 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239013.ts
-#EXTINF:-1 tvg-id="tsn5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT",TSN 5 (BK)
+#EXTINF:-1 tvg-id="TSN5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT",TSN 5 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239012.ts
-#EXTINF:-1 tvg-id="tsn5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT",TSN 5 (BK)
+#EXTINF:-1 tvg-id="TSN5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT",TSN 5 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239011.ts
-#EXTINF:-1 tvg-id="tsn5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT",TSN 5 (BK)
+#EXTINF:-1 tvg-id="TSN5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT",TSN 5 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239009.ts
-#EXTINF:-1 tvg-id="sportsnet360.ca" tvg-name="SPORTSN ET 360" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXQzNjAuY2EiLCJTUE9SVFNOIEVUIDM2MCDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIDM2MCDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET 360
+#EXTINF:-1 tvg-id="Sportsnet360.ca" tvg-name="SPORTSN ET 360" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXQzNjAuY2EiLCJTUE9SVFNOIEVUIDM2MCDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIDM2MCDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET 360
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239006.ts
-#EXTINF:-1 tvg-id="sportsnet360.ca" tvg-name="SPORTSN ET 360 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXQzNjAuY2EiLCJTUE9SVFNOIEVUIDM2MCDigb3htK7htLfigb4g4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiU1BPUlRTTiBFVCAzNjAg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET 360 (BK)
+#EXTINF:-1 tvg-id="Sportsnet360.ca" tvg-name="SPORTSN ET 360 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXQzNjAuY2EiLCJTUE9SVFNOIEVUIDM2MCDigb3htK7htLfigb4g4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiU1BPUlRTTiBFVCAzNjAg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET 360 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239005.ts
-#EXTINF:-1 tvg-id="sportsnet360.ca" tvg-name="SPORTSN ET 360 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET 360 (BK)
+#EXTINF:-1 tvg-id="Sportsnet360.ca" tvg-name="SPORTSN ET 360 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET 360 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239004.ts
-#EXTINF:-1 tvg-id="sportsnet360.ca" tvg-name="SPORTSN ET 360 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET 360 (BK)
+#EXTINF:-1 tvg-id="Sportsnet360.ca" tvg-name="SPORTSN ET 360 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET 360 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239001.ts
-#EXTINF:-1 tvg-id="sportsneteast.ca" tvg-name="SPORTSN ET EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRFYXN0LmNhIiwiU1BPUlRTTiBFVCBFQVNUIOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlNQT1JUU04gRVQgRUFTVCDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET EAST
+#EXTINF:-1 tvg-id="SportsnetEast.ca" tvg-name="SPORTSN ET EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRFYXN0LmNhIiwiU1BPUlRTTiBFVCBFQVNUIOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlNQT1JUU04gRVQgRUFTVCDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET EAST
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238999.ts
-#EXTINF:-1 tvg-id="sportsneteast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRFYXN0LmNhIiwiU1BPUlRTTiBFVCBFQVNUIOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIEVBU1Qg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET EAST (BK)
+#EXTINF:-1 tvg-id="SportsnetEast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRFYXN0LmNhIiwiU1BPUlRTTiBFVCBFQVNUIOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIEVBU1Qg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET EAST (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238998.ts
-#EXTINF:-1 tvg-id="sportsneteast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET EAST (BK)
+#EXTINF:-1 tvg-id="SportsnetEast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET EAST (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238997.ts
-#EXTINF:-1 tvg-id="sportsneteast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET EAST (BK)
+#EXTINF:-1 tvg-id="SportsnetEast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET EAST (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238996.ts
-#EXTINF:-1 tvg-id="sportsneteast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET EAST (BK)
+#EXTINF:-1 tvg-id="SportsnetEast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET EAST (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238993.ts
-#EXTINF:-1 tvg-id="sportsnetone.ca" tvg-name="SPORTSN ET ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbmUuY2EiLCJTUE9SVFNOIEVUIE9ORSDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIE9ORSDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET ONE
+#EXTINF:-1 tvg-id="SportsnetOne.ca" tvg-name="SPORTSN ET ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbmUuY2EiLCJTUE9SVFNOIEVUIE9ORSDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIE9ORSDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET ONE
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238991.ts
-#EXTINF:-1 tvg-id="sportsnetone.ca" tvg-name="SPORTSN ET ONE (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbmUuY2EiLCJTUE9SVFNOIEVUIE9ORSDigb3htK7htLfigb4g4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiU1BPUlRTTiBFVCBPTkUg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET ONE (BK)
+#EXTINF:-1 tvg-id="SportsnetOne.ca" tvg-name="SPORTSN ET ONE (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbmUuY2EiLCJTUE9SVFNOIEVUIE9ORSDigb3htK7htLfigb4g4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiU1BPUlRTTiBFVCBPTkUg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET ONE (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238990.ts
-#EXTINF:-1 tvg-id="sportsnetone.ca" tvg-name="SPORTSN ET ONE (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT",SPORTSN ET ONE (BK)
+#EXTINF:-1 tvg-id="SportsnetOne.ca" tvg-name="SPORTSN ET ONE (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT",SPORTSN ET ONE (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238988.ts
-#EXTINF:-1 tvg-id="sportsnetone.ca" tvg-name="SPORTSN ET ONE (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT",SPORTSN ET ONE (BK)
+#EXTINF:-1 tvg-id="SportsnetOne.ca" tvg-name="SPORTSN ET ONE (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT",SPORTSN ET ONE (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238986.ts
-#EXTINF:-1 tvg-id="sportsnetontario.ca" tvg-name="SPORTSN ET ONTARIO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbnRhcmlvLmNhIiwiU1BPUlRTTiBFVCBPTlRBUklPIOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlNQT1JUU04gRVQgT05UQVJJTyDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET ONTARIO
+#EXTINF:-1 tvg-id="SportsnetOntario.ca" tvg-name="SPORTSN ET ONTARIO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbnRhcmlvLmNhIiwiU1BPUlRTTiBFVCBPTlRBUklPIOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlNQT1JUU04gRVQgT05UQVJJTyDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET ONTARIO
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238984.ts
-#EXTINF:-1 tvg-id="sportsnetontario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbnRhcmlvLmNhIiwiU1BPUlRTTiBFVCBPTlRBUklPIOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIE9OVEFSSU8g4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET ONTARIO (BK)
+#EXTINF:-1 tvg-id="SportsnetOntario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbnRhcmlvLmNhIiwiU1BPUlRTTiBFVCBPTlRBUklPIOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIE9OVEFSSU8g4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET ONTARIO (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238983.ts
-#EXTINF:-1 tvg-id="sportsnetontario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT",SPORTSN ET ONTARIO (BK)
+#EXTINF:-1 tvg-id="SportsnetOntario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT",SPORTSN ET ONTARIO (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238982.ts
-#EXTINF:-1 tvg-id="sportsnetontario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT",SPORTSN ET ONTARIO (BK)
+#EXTINF:-1 tvg-id="SportsnetOntario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT",SPORTSN ET ONTARIO (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238981.ts
-#EXTINF:-1 tvg-id="sportsnetontario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT",SPORTSN ET ONTARIO (BK)
+#EXTINF:-1 tvg-id="SportsnetOntario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT",SPORTSN ET ONTARIO (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238980.ts
 #EXTINF:-1 tvg-id="SportsnetPacific.ca" tvg-name="SPORTSN ET PACIFIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13859.png?13376" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRQYWNpZmljLmNhIiwiU1BPUlRTTiBFVCBQQUNJRklDIOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlNQT1JUU04gRVQgUEFDSUZJQyDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET PACIFIC
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238976.ts
@@ -1109,13 +1109,13 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238967.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238966.ts
 #EXTINF:-1 tvg-id="sportsnetwest.ca" tvg-name="SPORTSN ET WEST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13860.png?37813" group-title="CANADA TSN SPORT",SPORTSN ET WEST (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238964.ts
-#EXTINF:-1 tvg-id="sportsnetworld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRXb3JsZC5jYSIsIlNQT1JUU04gRVQgV09STEQg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlNQT1JUU04gRVQgV09STEQg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET WORLD (BK)
+#EXTINF:-1 tvg-id="SportsnetWorld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRXb3JsZC5jYSIsIlNQT1JUU04gRVQgV09STEQg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlNQT1JUU04gRVQgV09STEQg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET WORLD (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238961.ts
-#EXTINF:-1 tvg-id="sportsnetworld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT",SPORTSN ET WORLD (BK)
+#EXTINF:-1 tvg-id="SportsnetWorld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT",SPORTSN ET WORLD (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238960.ts
-#EXTINF:-1 tvg-id="sportsnetworld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT",SPORTSN ET WORLD (BK)
+#EXTINF:-1 tvg-id="SportsnetWorld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT",SPORTSN ET WORLD (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238959.ts
-#EXTINF:-1 tvg-id="sportsnetworld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT",SPORTSN ET WORLD (BK)
+#EXTINF:-1 tvg-id="SportsnetWorld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT",SPORTSN ET WORLD (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238955.ts
 #EXTINF:-1 tvg-id="" tvg-name="SPORTSN ET WORLD EXTRA 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?2217" group-title="CANADA TSN SPORT" channel-studio-id="WyIiLCJTUE9SVFNOIEVUIFdPUkxEIEVYVFJBIDQg4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiU1BPUlRTTiBFVCBXT1JMRCBFWFRSQSA0IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET WORLD EXTRA 4
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238948.ts
@@ -6917,9 +6917,9 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1924721.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1924720.ts
 #EXTINF:-1 tvg-id="game.1924719" tvg-name="LIVE | FC INGOLSTADT 04 VS. SV MEPPEN | SAT 19 DEC 10:30 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 11" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV VIP",LIVE | FC INGOLSTADT 04 VS. SV MEPPEN | SAT 19 DEC 10:30 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 11
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1924719.ts
-#EXTINF:-1 tvg-id="game.1924718" tvg-name="NEXT | NORTH CAROLINA CENTRAL VS. FLORIDA INTERNATIONAL | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 12" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV VIP",NEXT | NORTH CAROLINA CENTRAL VS. FLORIDA INTERNATIONAL | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 12
+#EXTINF:-1 tvg-id="game.1924718" tvg-name="LIVE | NORTH CAROLINA CENTRAL VS. FLORIDA INTERNATIONAL | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 12" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV VIP",LIVE | NORTH CAROLINA CENTRAL VS. FLORIDA INTERNATIONAL | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 12
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1924718.ts
-#EXTINF:-1 tvg-id="game.1924717" tvg-name="NEXT | PFL LYON | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 13" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV VIP",NEXT | PFL LYON | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 13
+#EXTINF:-1 tvg-id="game.1924717" tvg-name="LIVE | PFL LYON | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 13" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV VIP",LIVE | PFL LYON | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 13
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1924717.ts
 #EXTINF:-1 tvg-id="game.1924716" tvg-name="NEXT | BOSTON BRUINS VS. NEW JERSEY DEVILS | SAT 19 DEC 12:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 14" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV VIP",NEXT | BOSTON BRUINS VS. NEW JERSEY DEVILS | SAT 19 DEC 12:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 14
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1924716.ts

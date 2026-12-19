@@ -265,7 +265,7 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498733.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498731.ts
 #EXTINF:-1 tvg-id="GINXeSportsTVCanada.ca" tvg-name="GINX ESPORTS TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/726.png?90641" group-title="CANADA SPORTS",GINX ESPORTS TV
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498730.ts
-#EXTINF:-1 tvg-id="globalbc.ca" tvg-name="GLOBAL BC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?93026" group-title="CANADA LOCALS",GLOBAL BC
+#EXTINF:-1 tvg-id="GlobalBC.ca" tvg-name="GLOBAL BC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?93026" group-title="CANADA LOCALS",GLOBAL BC
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498729.ts
 #EXTINF:-1 tvg-id="CIII.ca" tvg-name="GLOBAL TORONTO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?93026" group-title="CANADA LOCALS",GLOBAL TORONTO
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498728.ts
@@ -389,7 +389,7 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498641.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498639.ts
 #EXTINF:-1 tvg-id="" tvg-name="YTV E" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3339.jpg?96330" group-title="CANADA KIDS",YTV E
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498623.ts
-#EXTINF:-1 tvg-id="globalnewsbc1.ca" tvg-name="GLOBAL NEWS BC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS BC
+#EXTINF:-1 tvg-id="GlobalNewsBC1.ca" tvg-name="GLOBAL NEWS BC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS BC
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498329.ts
 #EXTINF:-1 tvg-id="" tvg-name="GLOBAL NEWS CALGARY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS CALGARY
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498328.ts
@@ -403,11 +403,11 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498326.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498324.ts
 #EXTINF:-1 tvg-id="" tvg-name="GLOBAL NEWS MONTREAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS MONTREAL
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498323.ts
-#EXTINF:-1 tvg-id="globalnewsbc1.ca" tvg-name="GLOBAL NEWS NATIONAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS NATIONAL
+#EXTINF:-1 tvg-id="GlobalNewsBC1.ca" tvg-name="GLOBAL NEWS NATIONAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS NATIONAL
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498322.ts
-#EXTINF:-1 tvg-id="globalnewsbc1.ca" tvg-name="GLOBAL NEWS PETERBOROUGH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS PETERBOROUGH
+#EXTINF:-1 tvg-id="GlobalNewsBC1.ca" tvg-name="GLOBAL NEWS PETERBOROUGH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS PETERBOROUGH
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498321.ts
-#EXTINF:-1 tvg-id="globalnewsbc1.ca" tvg-name="GLOBAL NEWS REGINA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS REGINA
+#EXTINF:-1 tvg-id="GlobalNewsBC1.ca" tvg-name="GLOBAL NEWS REGINA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS REGINA
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498320.ts
 #EXTINF:-1 tvg-id="" tvg-name="GLOBAL NEWS SASKATOON" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3029.png?96943" group-title="CANADA NEWS",GLOBAL NEWS SASKATOON
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/498319.ts
@@ -613,11 +613,11 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/924564.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414148.ts
 #EXTINF:-1 tvg-id="SportsmanChannel.ca" tvg-name="SPORTSMAN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12263.png?46913" group-title="CANADA SPORTS",SPORTSMAN
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414161.ts
-#EXTINF:-1 tvg-id="sportsneteast.ca" tvg-name="SPORTSNET EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET EAST
+#EXTINF:-1 tvg-id="SportsnetEast.ca" tvg-name="SPORTSNET EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET EAST
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414069.ts
-#EXTINF:-1 tvg-id="sportsnetone.ca" tvg-name="SPORTSNET ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET ONE
+#EXTINF:-1 tvg-id="SportsnetOne.ca" tvg-name="SPORTSNET ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET ONE
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414070.ts
-#EXTINF:-1 tvg-id="sportsnetontario.ca" tvg-name="SPORTSNET ONTARIO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET ONTARIO
+#EXTINF:-1 tvg-id="SportsnetOntario.ca" tvg-name="SPORTSNET ONTARIO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET ONTARIO
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414066.ts
 #EXTINF:-1 tvg-id="SportsnetPacific.ca" tvg-name="SPORTSNET PACIFIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET PACIFIC
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414071.ts
@@ -625,17 +625,17 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414071.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414163.ts
 #EXTINF:-1 tvg-id="SportsnetPacific.ca" tvg-name="SPORTSNET PPV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET PPV
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/500456.ts
-#EXTINF:-1 tvg-id="sportsnetworld.ca" tvg-name="SPORTSNET WORLD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET WORLD
+#EXTINF:-1 tvg-id="SportsnetWorld.ca" tvg-name="SPORTSNET WORLD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET WORLD
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/500455.ts
-#EXTINF:-1 tvg-id="sportsnet360.ca" tvg-name="SPORTSNET 360" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET 360
+#EXTINF:-1 tvg-id="Sportsnet360.ca" tvg-name="SPORTSNET 360" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET 360
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/500454.ts
-#EXTINF:-1 tvg-id="sportsnet360.ca" tvg-name="SPORTSNET 360" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET 360
+#EXTINF:-1 tvg-id="Sportsnet360.ca" tvg-name="SPORTSNET 360" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8239.jpg?26011" group-title="CANADA SPORTS",SPORTSNET 360
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414068.ts
-#EXTINF:-1 tvg-id="sportsneteast.ca" tvg-name="SPORTSNET EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET EAST
+#EXTINF:-1 tvg-id="SportsnetEast.ca" tvg-name="SPORTSNET EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET EAST
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/500453.ts
-#EXTINF:-1 tvg-id="sportsnetone.ca" tvg-name="SPORTSNET ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET ONE
+#EXTINF:-1 tvg-id="SportsnetOne.ca" tvg-name="SPORTSNET ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET ONE
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/500452.ts
-#EXTINF:-1 tvg-id="sportsnetontario.ca" tvg-name="SPORTSNET ONTARIO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET ONTARIO
+#EXTINF:-1 tvg-id="SportsnetOntario.ca" tvg-name="SPORTSNET ONTARIO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET ONTARIO
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/500451.ts
 #EXTINF:-1 tvg-id="SportsnetPacific.ca" tvg-name="SPORTSNET PACIFIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13748.png?96938" group-title="CANADA SPORTS",SPORTSNET PACIFIC
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/500450.ts
@@ -649,11 +649,11 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414160.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414142.ts
 #EXTINF:-1 tvg-id="tsn2.ca" tvg-name="TSN 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1950.png?25265" group-title="CANADA SPORTS",TSN 2
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414141.ts
-#EXTINF:-1 tvg-id="tsn3.ca" tvg-name="TSN 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1950.png?25265" group-title="CANADA SPORTS",TSN 3
+#EXTINF:-1 tvg-id="TSN3.ca" tvg-name="TSN 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1950.png?25265" group-title="CANADA SPORTS",TSN 3
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414140.ts
-#EXTINF:-1 tvg-id="tsn4.ca" tvg-name="TSN 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1950.png?25265" group-title="CANADA SPORTS",TSN 4
+#EXTINF:-1 tvg-id="TSN4.ca" tvg-name="TSN 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1950.png?25265" group-title="CANADA SPORTS",TSN 4
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414139.ts
-#EXTINF:-1 tvg-id="tsn5.ca" tvg-name="TSN 5" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1950.png?25265" group-title="CANADA SPORTS",TSN 5
+#EXTINF:-1 tvg-id="TSN5.ca" tvg-name="TSN 5" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1950.png?25265" group-title="CANADA SPORTS",TSN 5
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414138.ts
 #EXTINF:-1 tvg-id="fightnetwork.ca" tvg-name="THE FIGHT NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3942.png?35331" group-title="CANADA SPORTS" channel-studio-id="WyIiLCJUSEUgRklHSFQgTkVUV09SSyIsIkNBTkFEQSBTUE9SVFMiLCJUSEUgRklHSFQgTkVUV09SSyIsIiIsMF0",THE FIGHT NETWORK
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/414074.ts
@@ -795,7 +795,7 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/996783.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/996782.ts
 #EXTINF:-1 tvg-id="" tvg-name="ROGERS SUPER SPORTS PACK 40" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13810.png?ver=95240" group-title="CANADA ROGERS SUPER SPORTS PACK",ROGERS SUPER SPORTS PACK 40
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/996781.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | ENGLAND TOUR OF SOUTH AFRICA 2026-27 - 1ST TEST - SOUTH AFRICA VS ENGLAND | ALL | 8K EXCLUSIVE | CA: SOCCER PPV 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",LIVE | ENGLAND TOUR OF SOUTH AFRICA 2026-27 - 1ST TEST - SOUTH AFRICA VS ENGLAND | ALL | 8K EXCLUSIVE | CA: SOCCER PPV 1
+#EXTINF:-1 tvg-id="" tvg-name="END | ENGLAND TOUR OF SOUTH AFRICA 2026-27 - 1ST TEST - SOUTH AFRICA VS ENGLAND | ALL | 19-12-2026 | 08:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",END | ENGLAND TOUR OF SOUTH AFRICA 2026-27 - 1ST TEST - SOUTH AFRICA VS ENGLAND | ALL | 19-12-2026 | 08:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 1
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939955.ts
 #EXTINF:-1 tvg-id="" tvg-name="END | BIG BASH LEAGUE 2026-27 - 6TH MATCH - SYDNEY THUNDER VS SYDNEY SIXERS | ALL | 19-12-2026 | 08:45 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",END | BIG BASH LEAGUE 2026-27 - 6TH MATCH - SYDNEY THUNDER VS SYDNEY SIXERS | ALL | 19-12-2026 | 08:45 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 2
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939954.ts
@@ -819,7 +819,7 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939946.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939945.ts
 #EXTINF:-1 tvg-id="" tvg-name="NEXT | LIVERPOOL VS. SPURS | ALL | 19-12-2026 | 18:15 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 12" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NEXT | LIVERPOOL VS. SPURS | ALL | 19-12-2026 | 18:15 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 12
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939944.ts
-#EXTINF:-1 tvg-id="" tvg-name="END | FLAMES VS. PANTHERS | ALL | 19-12-2026 | 19:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 13" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",END | FLAMES VS. PANTHERS | ALL | 19-12-2026 | 19:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 13
+#EXTINF:-1 tvg-id="" tvg-name="NEXT | FLAMES VS. PANTHERS | ALL | 19-12-2026 | 19:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 13" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NEXT | FLAMES VS. PANTHERS | ALL | 19-12-2026 | 19:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 13
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939943.ts
 #EXTINF:-1 tvg-id="" tvg-name="END | DAY 1 | ALL | 19-12-2026 | 20:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 14" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",END | DAY 1 | ALL | 19-12-2026 | 20:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 14
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939942.ts
@@ -843,7 +843,7 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939934.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939933.ts
 #EXTINF:-1 tvg-id="" tvg-name="LIVE | KHYZHNIAK VS. KONGOLO | ALL | 8K EXCLUSIVE | CA: SOCCER PPV 24" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",LIVE | KHYZHNIAK VS. KONGOLO | ALL | 8K EXCLUSIVE | CA: SOCCER PPV 24
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939932.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | SASSUOLO VS. PARMA | ALL | 8K EXCLUSIVE | CA: SOCCER PPV 25" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",LIVE | SASSUOLO VS. PARMA | ALL | 8K EXCLUSIVE | CA: SOCCER PPV 25
+#EXTINF:-1 tvg-id="" tvg-name="END | SASSUOLO VS. PARMA | ALL | 19-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 25" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",END | SASSUOLO VS. PARMA | ALL | 19-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 25
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939931.ts
 #EXTINF:-1 tvg-id="" tvg-name="LIVE | BUNDESLIGA CONFERENCE | MATCHDAY 14 | ALL | 8K EXCLUSIVE | CA: SOCCER PPV 26" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",LIVE | BUNDESLIGA CONFERENCE | MATCHDAY 14 | ALL | 8K EXCLUSIVE | CA: SOCCER PPV 26
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939930.ts
@@ -873,7 +873,7 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939919.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939918.ts
 #EXTINF:-1 tvg-id="" tvg-name="END | NCAA DIVISION III TOURNAMENT: BALDWIN-WALLACE AT CORTLAND | ALL | 19-12-2026 | 18:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 39" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",END | NCAA DIVISION III TOURNAMENT: BALDWIN-WALLACE AT CORTLAND | ALL | 19-12-2026 | 18:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 39
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939917.ts
-#EXTINF:-1 tvg-id="" tvg-name="END | BURGOS CF VS. GIRONA FC | ALL | 19-12-2026 | 18:18 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 40" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",END | BURGOS CF VS. GIRONA FC | ALL | 19-12-2026 | 18:18 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 40
+#EXTINF:-1 tvg-id="" tvg-name="NEXT | BURGOS CF VS. GIRONA FC | ALL | 19-12-2026 | 18:18 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 40" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NEXT | BURGOS CF VS. GIRONA FC | ALL | 19-12-2026 | 18:18 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 40
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939916.ts
 #EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 41" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 41
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939915.ts
@@ -1621,13 +1621,13 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1912554.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1912553.ts
 #EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 51" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="CANADA DAZN PPV VIP",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 51
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1912552.ts
-#EXTINF:-1 tvg-id="" tvg-name="NEXT | ONZE CRÉATEURS VS. US BOUGOUBA | PREMIÈRE DIVISION - MALI | 2026-12-19 | 16:00 (GMT) | 8K EXCLUSIVE | CA: DAZN PPV 52" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="CANADA DAZN PPV VIP",NEXT | ONZE CRÉATEURS VS. US BOUGOUBA | PREMIÈRE DIVISION - MALI | 2026-12-19 | 16:00 (GMT) | 8K EXCLUSIVE | CA: DAZN PPV 52
+#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 52" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="CANADA DAZN PPV VIP",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 52
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1912551.ts
-#EXTINF:-1 tvg-id="" tvg-name="NEXT | EAST END LIONS FC VS. WUSUM STARS FC | PREMIER LEAGUE - SIERRA LEONE | 2026-12-19 | 16:15 (GMT) | 8K EXCLUSIVE | CA: DAZN PPV 53" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="CANADA DAZN PPV VIP",NEXT | EAST END LIONS FC VS. WUSUM STARS FC | PREMIER LEAGUE - SIERRA LEONE | 2026-12-19 | 16:15 (GMT) | 8K EXCLUSIVE | CA: DAZN PPV 53
+#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 53" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="CANADA DAZN PPV VIP",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 53
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1912550.ts
-#EXTINF:-1 tvg-id="" tvg-name="NEXT | OLD EDWARDIANS FC VS. BHANTAL FC | PREMIER LEAGUE - SIERRA LEONE | 2026-12-19 | 16:15 (GMT) | 8K EXCLUSIVE | CA: DAZN PPV 54" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="CANADA DAZN PPV VIP",NEXT | OLD EDWARDIANS FC VS. BHANTAL FC | PREMIER LEAGUE - SIERRA LEONE | 2026-12-19 | 16:15 (GMT) | 8K EXCLUSIVE | CA: DAZN PPV 54
+#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 54" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="CANADA DAZN PPV VIP",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 54
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1912549.ts
-#EXTINF:-1 tvg-id="" tvg-name="NEXT | STAR SPORT ACADEMY VS. WILBERFORCE STRIKERS FC | PREMIER LEAGUE - SIERRA LEONE | 2026-12-19 | 16:15 (GMT) | 8K EXCLUSIVE | CA: DAZN PPV 55" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="CANADA DAZN PPV VIP",NEXT | STAR SPORT ACADEMY VS. WILBERFORCE STRIKERS FC | PREMIER LEAGUE - SIERRA LEONE | 2026-12-19 | 16:15 (GMT) | 8K EXCLUSIVE | CA: DAZN PPV 55
+#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 55" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="CANADA DAZN PPV VIP",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 55
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1912548.ts
 #EXTINF:-1 tvg-id="" tvg-name="NEXT | CACACE VS. BALL: PRELIMS | QUEENSBERRY PROMOTIONS | 2026-12-19 | 16:30 (GMT) | 8K EXCLUSIVE | CA: DAZN PPV 56" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="CANADA DAZN PPV VIP",NEXT | CACACE VS. BALL: PRELIMS | QUEENSBERRY PROMOTIONS | 2026-12-19 | 16:30 (GMT) | 8K EXCLUSIVE | CA: DAZN PPV 56
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1912547.ts
@@ -2135,67 +2135,67 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239038.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239037.ts
 #EXTINF:-1 tvg-id="tsn2.ca" tvg-name="TSN 2 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6587.png?99081" group-title="CANADA TSN SPORT",TSN 2 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239036.ts
-#EXTINF:-1 tvg-id="tsn3.ca" tvg-name="TSN 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU04zLmNhIiwiVFNOIDMg4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVFNOIDMg4bS_4bSs4bWCIiwiIiwwXQ",TSN 3
+#EXTINF:-1 tvg-id="TSN3.ca" tvg-name="TSN 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU04zLmNhIiwiVFNOIDMg4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVFNOIDMg4bS_4bSs4bWCIiwiIiwwXQ",TSN 3
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239032.ts
-#EXTINF:-1 tvg-id="tsn3.ca" tvg-name="TSN 3 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU04zLmNhIiwiVFNOIDMg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRTTiAzIOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCIiLDBd",TSN 3 (BK)
+#EXTINF:-1 tvg-id="TSN3.ca" tvg-name="TSN 3 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU04zLmNhIiwiVFNOIDMg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRTTiAzIOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCIiLDBd",TSN 3 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239030.ts
-#EXTINF:-1 tvg-id="tsn3.ca" tvg-name="TSN 3 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT",TSN 3 (BK)
+#EXTINF:-1 tvg-id="TSN3.ca" tvg-name="TSN 3 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT",TSN 3 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239029.ts
-#EXTINF:-1 tvg-id="tsn3.ca" tvg-name="TSN 3 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT",TSN 3 (BK)
+#EXTINF:-1 tvg-id="TSN3.ca" tvg-name="TSN 3 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11146.png?59759" group-title="CANADA TSN SPORT",TSN 3 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239028.ts
-#EXTINF:-1 tvg-id="tsn4.ca" tvg-name="TSN 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1889.png?ver=47267" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU040LmNhIiwiVFNOIDQg4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVFNOIDQg4bS_4bSs4bWCIiwiIiwwXQ",TSN 4
+#EXTINF:-1 tvg-id="TSN4.ca" tvg-name="TSN 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1889.png?ver=47267" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU040LmNhIiwiVFNOIDQg4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVFNOIDQg4bS_4bSs4bWCIiwiIiwwXQ",TSN 4
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239023.ts
 #EXTINF:-1 tvg-id="tsn2.ca" tvg-name="TSN 4 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1889.png?ver=47267" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU04yLmNhIiwiVFNOIDQg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRTTiA0IOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCIiLDBd",TSN 4 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239022.ts
-#EXTINF:-1 tvg-id="tsn4.ca" tvg-name="TSN 4 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1889.png?ver=47267" group-title="CANADA TSN SPORT",TSN 4 (BK)
+#EXTINF:-1 tvg-id="TSN4.ca" tvg-name="TSN 4 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1889.png?ver=47267" group-title="CANADA TSN SPORT",TSN 4 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239021.ts
-#EXTINF:-1 tvg-id="tsn4.ca" tvg-name="TSN 4 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1889.png?ver=47267" group-title="CANADA TSN SPORT",TSN 4 (BK)
+#EXTINF:-1 tvg-id="TSN4.ca" tvg-name="TSN 4 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1889.png?ver=47267" group-title="CANADA TSN SPORT",TSN 4 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239020.ts
-#EXTINF:-1 tvg-id="tsn5.ca" tvg-name="TSN 5" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU041LmNhIiwiVFNOIDUg4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVFNOIDUg4bS_4bSs4bWCIiwiIiwwXQ",TSN 5
+#EXTINF:-1 tvg-id="TSN5.ca" tvg-name="TSN 5" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU041LmNhIiwiVFNOIDUg4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVFNOIDUg4bS_4bSs4bWCIiwiIiwwXQ",TSN 5
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239014.ts
-#EXTINF:-1 tvg-id="tsn5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU041LmNhIiwiVFNOIDUg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRTTiA1IOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCIiLDBd",TSN 5 (BK)
+#EXTINF:-1 tvg-id="TSN5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT" channel-studio-id="WyJUU041LmNhIiwiVFNOIDUg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRTTiA1IOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCIiLDBd",TSN 5 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239013.ts
-#EXTINF:-1 tvg-id="tsn5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT",TSN 5 (BK)
+#EXTINF:-1 tvg-id="TSN5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT",TSN 5 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239012.ts
-#EXTINF:-1 tvg-id="tsn5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT",TSN 5 (BK)
+#EXTINF:-1 tvg-id="TSN5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT",TSN 5 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239011.ts
-#EXTINF:-1 tvg-id="tsn5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT",TSN 5 (BK)
+#EXTINF:-1 tvg-id="TSN5.ca" tvg-name="TSN 5 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1966.png?78624" group-title="CANADA TSN SPORT",TSN 5 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239009.ts
-#EXTINF:-1 tvg-id="sportsnet360.ca" tvg-name="SPORTSN ET 360" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXQzNjAuY2EiLCJTUE9SVFNOIEVUIDM2MCDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIDM2MCDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET 360
+#EXTINF:-1 tvg-id="Sportsnet360.ca" tvg-name="SPORTSN ET 360" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXQzNjAuY2EiLCJTUE9SVFNOIEVUIDM2MCDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIDM2MCDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET 360
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239006.ts
-#EXTINF:-1 tvg-id="sportsnet360.ca" tvg-name="SPORTSN ET 360 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXQzNjAuY2EiLCJTUE9SVFNOIEVUIDM2MCDigb3htK7htLfigb4g4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiU1BPUlRTTiBFVCAzNjAg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET 360 (BK)
+#EXTINF:-1 tvg-id="Sportsnet360.ca" tvg-name="SPORTSN ET 360 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXQzNjAuY2EiLCJTUE9SVFNOIEVUIDM2MCDigb3htK7htLfigb4g4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiU1BPUlRTTiBFVCAzNjAg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET 360 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239005.ts
-#EXTINF:-1 tvg-id="sportsnet360.ca" tvg-name="SPORTSN ET 360 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET 360 (BK)
+#EXTINF:-1 tvg-id="Sportsnet360.ca" tvg-name="SPORTSN ET 360 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET 360 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239004.ts
-#EXTINF:-1 tvg-id="sportsnet360.ca" tvg-name="SPORTSN ET 360 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET 360 (BK)
+#EXTINF:-1 tvg-id="Sportsnet360.ca" tvg-name="SPORTSN ET 360 (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET 360 (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1239001.ts
-#EXTINF:-1 tvg-id="sportsneteast.ca" tvg-name="SPORTSN ET EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRFYXN0LmNhIiwiU1BPUlRTTiBFVCBFQVNUIOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlNQT1JUU04gRVQgRUFTVCDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET EAST
+#EXTINF:-1 tvg-id="SportsnetEast.ca" tvg-name="SPORTSN ET EAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRFYXN0LmNhIiwiU1BPUlRTTiBFVCBFQVNUIOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlNQT1JUU04gRVQgRUFTVCDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET EAST
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238999.ts
-#EXTINF:-1 tvg-id="sportsneteast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRFYXN0LmNhIiwiU1BPUlRTTiBFVCBFQVNUIOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIEVBU1Qg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET EAST (BK)
+#EXTINF:-1 tvg-id="SportsnetEast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRFYXN0LmNhIiwiU1BPUlRTTiBFVCBFQVNUIOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIEVBU1Qg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET EAST (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238998.ts
-#EXTINF:-1 tvg-id="sportsneteast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET EAST (BK)
+#EXTINF:-1 tvg-id="SportsnetEast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET EAST (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238997.ts
-#EXTINF:-1 tvg-id="sportsneteast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET EAST (BK)
+#EXTINF:-1 tvg-id="SportsnetEast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET EAST (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238996.ts
-#EXTINF:-1 tvg-id="sportsneteast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET EAST (BK)
+#EXTINF:-1 tvg-id="SportsnetEast.ca" tvg-name="SPORTSN ET EAST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?42580" group-title="CANADA TSN SPORT",SPORTSN ET EAST (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238993.ts
-#EXTINF:-1 tvg-id="sportsnetone.ca" tvg-name="SPORTSN ET ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbmUuY2EiLCJTUE9SVFNOIEVUIE9ORSDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIE9ORSDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET ONE
+#EXTINF:-1 tvg-id="SportsnetOne.ca" tvg-name="SPORTSN ET ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbmUuY2EiLCJTUE9SVFNOIEVUIE9ORSDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIE9ORSDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET ONE
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238991.ts
-#EXTINF:-1 tvg-id="sportsnetone.ca" tvg-name="SPORTSN ET ONE (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbmUuY2EiLCJTUE9SVFNOIEVUIE9ORSDigb3htK7htLfigb4g4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiU1BPUlRTTiBFVCBPTkUg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET ONE (BK)
+#EXTINF:-1 tvg-id="SportsnetOne.ca" tvg-name="SPORTSN ET ONE (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbmUuY2EiLCJTUE9SVFNOIEVUIE9ORSDigb3htK7htLfigb4g4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiU1BPUlRTTiBFVCBPTkUg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET ONE (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238990.ts
-#EXTINF:-1 tvg-id="sportsnetone.ca" tvg-name="SPORTSN ET ONE (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT",SPORTSN ET ONE (BK)
+#EXTINF:-1 tvg-id="SportsnetOne.ca" tvg-name="SPORTSN ET ONE (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT",SPORTSN ET ONE (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238988.ts
-#EXTINF:-1 tvg-id="sportsnetone.ca" tvg-name="SPORTSN ET ONE (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT",SPORTSN ET ONE (BK)
+#EXTINF:-1 tvg-id="SportsnetOne.ca" tvg-name="SPORTSN ET ONE (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13857.png?39062" group-title="CANADA TSN SPORT",SPORTSN ET ONE (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238986.ts
-#EXTINF:-1 tvg-id="sportsnetontario.ca" tvg-name="SPORTSN ET ONTARIO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbnRhcmlvLmNhIiwiU1BPUlRTTiBFVCBPTlRBUklPIOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlNQT1JUU04gRVQgT05UQVJJTyDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET ONTARIO
+#EXTINF:-1 tvg-id="SportsnetOntario.ca" tvg-name="SPORTSN ET ONTARIO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbnRhcmlvLmNhIiwiU1BPUlRTTiBFVCBPTlRBUklPIOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlNQT1JUU04gRVQgT05UQVJJTyDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET ONTARIO
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238984.ts
-#EXTINF:-1 tvg-id="sportsnetontario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbnRhcmlvLmNhIiwiU1BPUlRTTiBFVCBPTlRBUklPIOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIE9OVEFSSU8g4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET ONTARIO (BK)
+#EXTINF:-1 tvg-id="SportsnetOntario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRPbnRhcmlvLmNhIiwiU1BPUlRTTiBFVCBPTlRBUklPIOKBveG0ruG0t-KBviDhtL_htKzhtYIiLCJDQU5BREEgVFNOIFNQT1JUIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJTUE9SVFNOIEVUIE9OVEFSSU8g4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET ONTARIO (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238983.ts
-#EXTINF:-1 tvg-id="sportsnetontario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT",SPORTSN ET ONTARIO (BK)
+#EXTINF:-1 tvg-id="SportsnetOntario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT",SPORTSN ET ONTARIO (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238982.ts
-#EXTINF:-1 tvg-id="sportsnetontario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT",SPORTSN ET ONTARIO (BK)
+#EXTINF:-1 tvg-id="SportsnetOntario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT",SPORTSN ET ONTARIO (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238981.ts
-#EXTINF:-1 tvg-id="sportsnetontario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT",SPORTSN ET ONTARIO (BK)
+#EXTINF:-1 tvg-id="SportsnetOntario.ca" tvg-name="SPORTSN ET ONTARIO (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13858.png?62189" group-title="CANADA TSN SPORT",SPORTSN ET ONTARIO (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238980.ts
 #EXTINF:-1 tvg-id="SportsnetPacific.ca" tvg-name="SPORTSN ET PACIFIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13859.png?13376" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRQYWNpZmljLmNhIiwiU1BPUlRTTiBFVCBQQUNJRklDIOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlNQT1JUU04gRVQgUEFDSUZJQyDhtL_htKzhtYIiLCIiLDBd",SPORTSN ET PACIFIC
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238976.ts
@@ -2215,13 +2215,13 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238967.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238966.ts
 #EXTINF:-1 tvg-id="sportsnetwest.ca" tvg-name="SPORTSN ET WEST (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13860.png?37813" group-title="CANADA TSN SPORT",SPORTSN ET WEST (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238964.ts
-#EXTINF:-1 tvg-id="sportsnetworld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRXb3JsZC5jYSIsIlNQT1JUU04gRVQgV09STEQg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlNQT1JUU04gRVQgV09STEQg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET WORLD (BK)
+#EXTINF:-1 tvg-id="SportsnetWorld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT" channel-studio-id="WyJTcG9ydHNuZXRXb3JsZC5jYSIsIlNQT1JUU04gRVQgV09STEQg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIkNBTkFEQSBUU04gU1BPUlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlNQT1JUU04gRVQgV09STEQg4oG94bSu4bS34oG-IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET WORLD (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238961.ts
-#EXTINF:-1 tvg-id="sportsnetworld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT",SPORTSN ET WORLD (BK)
+#EXTINF:-1 tvg-id="SportsnetWorld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT",SPORTSN ET WORLD (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238960.ts
-#EXTINF:-1 tvg-id="sportsnetworld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT",SPORTSN ET WORLD (BK)
+#EXTINF:-1 tvg-id="SportsnetWorld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT",SPORTSN ET WORLD (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238959.ts
-#EXTINF:-1 tvg-id="sportsnetworld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT",SPORTSN ET WORLD (BK)
+#EXTINF:-1 tvg-id="SportsnetWorld.ca" tvg-name="SPORTSN ET WORLD (BK)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13861.png?94212" group-title="CANADA TSN SPORT",SPORTSN ET WORLD (BK)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238955.ts
 #EXTINF:-1 tvg-id="" tvg-name="SPORTSN ET WORLD EXTRA 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9726.png?2217" group-title="CANADA TSN SPORT" channel-studio-id="WyIiLCJTUE9SVFNOIEVUIFdPUkxEIEVYVFJBIDQg4bS_4bSs4bWCIiwiQ0FOQURBIFRTTiBTUE9SVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiU1BPUlRTTiBFVCBXT1JMRCBFWFRSQSA0IOG0v-G0rOG1giIsIiIsMF0",SPORTSN ET WORLD EXTRA 4
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1238948.ts
@@ -16903,9 +16903,9 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940149.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940148.ts
 #EXTINF:-1 tvg-id="" tvg-name="END | M DOWNHILL: VAL GARDENA | ALL | 19-12-2026 | 12:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 10" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",END | M DOWNHILL: VAL GARDENA | ALL | 19-12-2026 | 12:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 10
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940147.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | NAIZA FIGHTING CHAMPIONSHIP 87 | ALL | 8K EXCLUSIVE | US: SOCCER PPV 11" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",LIVE | NAIZA FIGHTING CHAMPIONSHIP 87 | ALL | 8K EXCLUSIVE | US: SOCCER PPV 11
+#EXTINF:-1 tvg-id="" tvg-name="END | NAIZA FIGHTING CHAMPIONSHIP 87 | ALL | 19-12-2026 | 12:55 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 11" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",END | NAIZA FIGHTING CHAMPIONSHIP 87 | ALL | 19-12-2026 | 12:55 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 11
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940146.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | NAIZA FC 87 | ALL | 8K EXCLUSIVE | US: SOCCER PPV 12" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",LIVE | NAIZA FC 87 | ALL | 8K EXCLUSIVE | US: SOCCER PPV 12
+#EXTINF:-1 tvg-id="" tvg-name="END | NAIZA FC 87 | ALL | 19-12-2026 | 13:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 12" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",END | NAIZA FC 87 | ALL | 19-12-2026 | 13:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 12
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940145.ts
 #EXTINF:-1 tvg-id="" tvg-name="LIVE | SOUTH AFRICA VS. INDIA | ALL | 8K EXCLUSIVE | US: SOCCER PPV 13" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",LIVE | SOUTH AFRICA VS. INDIA | ALL | 8K EXCLUSIVE | US: SOCCER PPV 13
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940144.ts
@@ -16939,7 +16939,7 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940131.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940130.ts
 #EXTINF:-1 tvg-id="" tvg-name="LIVE | KHYZHNIAK VS. KONGOLO | ALL | 8K EXCLUSIVE | US: SOCCER PPV 28" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",LIVE | KHYZHNIAK VS. KONGOLO | ALL | 8K EXCLUSIVE | US: SOCCER PPV 28
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940129.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | SASSUOLO VS. PARMA | ALL | 8K EXCLUSIVE | US: SOCCER PPV 29" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",LIVE | SASSUOLO VS. PARMA | ALL | 8K EXCLUSIVE | US: SOCCER PPV 29
+#EXTINF:-1 tvg-id="" tvg-name="END | SASSUOLO VS. PARMA | ALL | 19-12-2026 | 14:45 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 29" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",END | SASSUOLO VS. PARMA | ALL | 19-12-2026 | 14:45 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 29
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940128.ts
 #EXTINF:-1 tvg-id="" tvg-name="LIVE | BAYER 04 VS. FRANKFURT | ALL | 8K EXCLUSIVE | US: SOCCER PPV 30" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",LIVE | BAYER 04 VS. FRANKFURT | ALL | 8K EXCLUSIVE | US: SOCCER PPV 30
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940127.ts
@@ -16959,7 +16959,7 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940121.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940120.ts
 #EXTINF:-1 tvg-id="" tvg-name="LIVE | MAINZ VS. KÖLN | ALL | 8K EXCLUSIVE | US: SOCCER PPV 38" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",LIVE | MAINZ VS. KÖLN | ALL | 8K EXCLUSIVE | US: SOCCER PPV 38
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940119.ts
-#EXTINF:-1 tvg-id="" tvg-name="LIVE | ELVERSBERG VS. HAMBURG | ALL | 8K EXCLUSIVE | US: SOCCER PPV 39" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",LIVE | ELVERSBERG VS. HAMBURG | ALL | 8K EXCLUSIVE | US: SOCCER PPV 39
+#EXTINF:-1 tvg-id="" tvg-name="END | ELVERSBERG VS. HAMBURG | ALL | 19-12-2026 | 15:25 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 39" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",END | ELVERSBERG VS. HAMBURG | ALL | 19-12-2026 | 15:25 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 39
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940118.ts
 #EXTINF:-1 tvg-id="" tvg-name="LIVE | SOUTHAMPTON VS. BLACKBURN ROVERS | ALL | 8K EXCLUSIVE | US: SOCCER PPV 40" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",LIVE | SOUTHAMPTON VS. BLACKBURN ROVERS | ALL | 8K EXCLUSIVE | US: SOCCER PPV 40
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940117.ts
@@ -16969,13 +16969,13 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940116.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940115.ts
 #EXTINF:-1 tvg-id="" tvg-name="LIVE | AL QADSIAH VS. AL AHLI | ALL | 8K EXCLUSIVE | US: SOCCER PPV 43" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",LIVE | AL QADSIAH VS. AL AHLI | ALL | 8K EXCLUSIVE | US: SOCCER PPV 43
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940114.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 44" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 44
+#EXTINF:-1 tvg-id="" tvg-name="LIVE | ZAMALEK SC VS. YOUNG AFRICANS SC | ALL | 8K EXCLUSIVE | US: SOCCER PPV 44" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",LIVE | ZAMALEK SC VS. YOUNG AFRICANS SC | ALL | 8K EXCLUSIVE | US: SOCCER PPV 44
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940113.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 45" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 45
+#EXTINF:-1 tvg-id="" tvg-name="LIVE | CLUB AFRICAIN VS. MC ALGER | ALL | 8K EXCLUSIVE | US: SOCCER PPV 45" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",LIVE | CLUB AFRICAIN VS. MC ALGER | ALL | 8K EXCLUSIVE | US: SOCCER PPV 45
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940112.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 46" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 46
+#EXTINF:-1 tvg-id="" tvg-name="LIVE | GALATASARAY VS. ALANYASPOR KULÜBÜ | ALL | 8K EXCLUSIVE | US: SOCCER PPV 46" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",LIVE | GALATASARAY VS. ALANYASPOR KULÜBÜ | ALL | 8K EXCLUSIVE | US: SOCCER PPV 46
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940111.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 47" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 47
+#EXTINF:-1 tvg-id="" tvg-name="LIVE | PRELIMS: CACACE VS. BALL | ALL | 8K EXCLUSIVE | US: SOCCER PPV 47" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",LIVE | PRELIMS: CACACE VS. BALL | ALL | 8K EXCLUSIVE | US: SOCCER PPV 47
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940110.ts
 #EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 48" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 48
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940109.ts
@@ -17371,11 +17371,11 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1899860.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1899859.ts
 #EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 44" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 44
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1899858.ts
-#EXTINF:-1 tvg-id="" tvg-name="NEXT | EAST END LIONS FC VS. WUSUM STARS FC | PREMIER LEAGUE - SIERRA LEONE | 2026-12-19 | 16:15 (GMT) | 8K EXCLUSIVE | US: DAZN PPV 45" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NEXT | EAST END LIONS FC VS. WUSUM STARS FC | PREMIER LEAGUE - SIERRA LEONE | 2026-12-19 | 16:15 (GMT) | 8K EXCLUSIVE | US: DAZN PPV 45
+#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 45" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 45
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1899857.ts
-#EXTINF:-1 tvg-id="" tvg-name="NEXT | OLD EDWARDIANS FC VS. BHANTAL FC | PREMIER LEAGUE - SIERRA LEONE | 2026-12-19 | 16:15 (GMT) | 8K EXCLUSIVE | US: DAZN PPV 46" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NEXT | OLD EDWARDIANS FC VS. BHANTAL FC | PREMIER LEAGUE - SIERRA LEONE | 2026-12-19 | 16:15 (GMT) | 8K EXCLUSIVE | US: DAZN PPV 46
+#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 46" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 46
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1899856.ts
-#EXTINF:-1 tvg-id="" tvg-name="NEXT | STAR SPORT ACADEMY VS. WILBERFORCE STRIKERS FC | PREMIER LEAGUE - SIERRA LEONE | 2026-12-19 | 16:15 (GMT) | 8K EXCLUSIVE | US: DAZN PPV 47" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NEXT | STAR SPORT ACADEMY VS. WILBERFORCE STRIKERS FC | PREMIER LEAGUE - SIERRA LEONE | 2026-12-19 | 16:15 (GMT) | 8K EXCLUSIVE | US: DAZN PPV 47
+#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 47" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 47
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1899855.ts
 #EXTINF:-1 tvg-id="" tvg-name="NEXT | CACACE VS. BALL: PRELIMS | QUEENSBERRY PROMOTIONS | 2026-12-19 | 16:30 (GMT) | 8K EXCLUSIVE | US: DAZN PPV 48" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="USA DAZN PPV",NEXT | CACACE VS. BALL: PRELIMS | QUEENSBERRY PROMOTIONS | 2026-12-19 | 16:30 (GMT) | 8K EXCLUSIVE | US: DAZN PPV 48
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1899854.ts
@@ -18293,7 +18293,7 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1665965.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1665964.ts
 #EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 100" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14666.png?ver=69677" group-title="USA NFHS PPV",NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 100
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1665963.ts
-#EXTINF:-1 tvg-id="" tvg-name="NEXT | NHL NHL ON THE FLY | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?ver=93333" group-title="USA VIAPLAY NHL PPV",NEXT | NHL NHL ON THE FLY | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 1
+#EXTINF:-1 tvg-id="" tvg-name="LIVE | NHL NHL ON THE FLY | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?ver=93333" group-title="USA VIAPLAY NHL PPV",LIVE | NHL NHL ON THE FLY | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 1
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1126471.ts
 #EXTINF:-1 tvg-id="" tvg-name="NEXT | NHL NEW JERSEY - BOSTON | SAT 19 DEC 12:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12878.png?ver=93333" group-title="USA VIAPLAY NHL PPV",NEXT | NHL NEW JERSEY - BOSTON | SAT 19 DEC 12:05 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 2
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1126470.ts
@@ -20657,9 +20657,9 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1924721.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1924720.ts
 #EXTINF:-1 tvg-id="game.1924719" tvg-name="LIVE | FC INGOLSTADT 04 VS. SV MEPPEN | SAT 19 DEC 10:30 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 11" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV VIP",LIVE | FC INGOLSTADT 04 VS. SV MEPPEN | SAT 19 DEC 10:30 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 11
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1924719.ts
-#EXTINF:-1 tvg-id="game.1924718" tvg-name="NEXT | NORTH CAROLINA CENTRAL VS. FLORIDA INTERNATIONAL | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 12" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV VIP",NEXT | NORTH CAROLINA CENTRAL VS. FLORIDA INTERNATIONAL | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 12
+#EXTINF:-1 tvg-id="game.1924718" tvg-name="LIVE | NORTH CAROLINA CENTRAL VS. FLORIDA INTERNATIONAL | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 12" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV VIP",LIVE | NORTH CAROLINA CENTRAL VS. FLORIDA INTERNATIONAL | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 12
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1924718.ts
-#EXTINF:-1 tvg-id="game.1924717" tvg-name="NEXT | PFL LYON | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 13" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV VIP",NEXT | PFL LYON | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 13
+#EXTINF:-1 tvg-id="game.1924717" tvg-name="LIVE | PFL LYON | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 13" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV VIP",LIVE | PFL LYON | SAT 19 DEC 11:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 13
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1924717.ts
 #EXTINF:-1 tvg-id="game.1924716" tvg-name="NEXT | BOSTON BRUINS VS. NEW JERSEY DEVILS | SAT 19 DEC 12:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 14" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13699.png?ver=19438" group-title="USA ESPN+ PPV VIP",NEXT | BOSTON BRUINS VS. NEW JERSEY DEVILS | SAT 19 DEC 12:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 14
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1924716.ts
@@ -27089,305 +27089,305 @@ http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1537789.ts
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1537788.ts
 #EXTINF:-1 tvg-id="" tvg-name="GOLF 20" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14410.jpg?ver=40614" group-title="USA GOLF PPV",GOLF 20
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1537787.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 001) | BASKETBALL (W): UMBC AT #19 MARYLAND (2026-12-18 10:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 001) | BASKETBALL (W): UMBC AT #19 MARYLAND (2026-12-18 10:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 001) | BASKETBALL (W): MONTANA ST. AT OREGON (2026-12-19 16:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 001) | BASKETBALL (W): MONTANA ST. AT OREGON (2026-12-19 16:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954461.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 002) | BASKETBALL (W): GEORGE WASHINGTON AT NORTHWESTERN (2026-12-18 11:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 002) | BASKETBALL (W): GEORGE WASHINGTON AT NORTHWESTERN (2026-12-18 11:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 002) | WRESTLING: CAMPBELL AT #3 NEBRASKA (2026-12-19 18:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 002) | WRESTLING: CAMPBELL AT #3 NEBRASKA (2026-12-19 18:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954460.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 003) | BASKETBALL (W): W. ILLINOIS AT #18 ILLINOIS (2026-12-18 18:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 003) | BASKETBALL (W): W. ILLINOIS AT #18 ILLINOIS (2026-12-18 18:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 003) | BASKETBALL (W): GRAMBLING ST. AT #13 MINNESOTA (2026-12-20 10:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 003) | BASKETBALL (W): GRAMBLING ST. AT #13 MINNESOTA (2026-12-20 10:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954459.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 004) | WRESTLING: KENT ST. AT #9 OHIO STATE (2026-12-18 18:50:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 004) | WRESTLING: KENT ST. AT #9 OHIO STATE (2026-12-18 18:50:05)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 004) | BASKETBALL (W): FORDHAM AT PENN STATE (2026-12-20 11:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 004) | BASKETBALL (W): FORDHAM AT PENN STATE (2026-12-20 11:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954458.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 005) | GYMNASTICS (W): PURPLE AND GOLD SHOWCASE (2026-12-18 21:20:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 005) | GYMNASTICS (W): PURPLE AND GOLD SHOWCASE (2026-12-18 21:20:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 005) | BASKETBALL (W): NEBRASKA OMAHA AT WISCONSIN (2026-12-20 11:50:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 005) | BASKETBALL (W): NEBRASKA OMAHA AT WISCONSIN (2026-12-20 11:50:05)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954457.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 006) | BASKETBALL (W): MONTANA ST. AT OREGON (2026-12-19 16:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 006) | BASKETBALL (W): MONTANA ST. AT OREGON (2026-12-19 16:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 006) | BASKETBALL (W): FLORIDA STATE AT INDIANA (2026-12-20 12:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 006) | BASKETBALL (W): FLORIDA STATE AT INDIANA (2026-12-20 12:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954456.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 007) | WRESTLING: CAMPBELL AT #3 NEBRASKA (2026-12-19 18:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 007) | WRESTLING: CAMPBELL AT #3 NEBRASKA (2026-12-19 18:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 007) | WRESTLING: VIRGINIA AT #3 NEBRASKA (2026-12-20 14:20:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 007) | WRESTLING: VIRGINIA AT #3 NEBRASKA (2026-12-20 14:20:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954455.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 008) | BASKETBALL (W): GRAMBLING ST. AT #13 MINNESOTA (2026-12-20 10:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 008) | BASKETBALL (W): GRAMBLING ST. AT #13 MINNESOTA (2026-12-20 10:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 008) | BASKETBALL (W): WRIGHT ST. AT #18 ILLINOIS (2026-12-20 14:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 008) | BASKETBALL (W): WRIGHT ST. AT #18 ILLINOIS (2026-12-20 14:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954454.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 009) | BASKETBALL (W): FORDHAM AT PENN STATE (2026-12-20 11:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 009) | BASKETBALL (W): FORDHAM AT PENN STATE (2026-12-20 11:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 009) | BASKETBALL (W): LAFAYETTE AT RUTGERS (2026-12-20 16:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 009) | BASKETBALL (W): LAFAYETTE AT RUTGERS (2026-12-20 16:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954453.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 010) | BASKETBALL (W): NEBRASKA OMAHA AT WISCONSIN (2026-12-20 11:50:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 010) | BASKETBALL (W): NEBRASKA OMAHA AT WISCONSIN (2026-12-20 11:50:05)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 010) | BASKETBALL (W): PORTLAND ST. AT #15 WASHINGTON (2026-12-20 16:50:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 010) | BASKETBALL (W): PORTLAND ST. AT #15 WASHINGTON (2026-12-20 16:50:05)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954452.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 011) | BASKETBALL (W): FLORIDA STATE AT INDIANA (2026-12-20 12:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 011) | BASKETBALL (W): FLORIDA STATE AT INDIANA (2026-12-20 12:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 011) | BASKETBALL (W): N. ILLINOIS AT #8 IOWA (2026-12-20 20:20:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 011) | BASKETBALL (W): N. ILLINOIS AT #8 IOWA (2026-12-20 20:20:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954451.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 012) | BASKETBALL (W): WRIGHT ST. AT #18 ILLINOIS (2026-12-20 14:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 012) | BASKETBALL (W): WRIGHT ST. AT #18 ILLINOIS (2026-12-20 14:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 012) | BASKETBALL (W): DETROIT MERCY AT MICHIGAN (2026-12-21 11:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 012) | BASKETBALL (W): DETROIT MERCY AT MICHIGAN (2026-12-21 11:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954450.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 013) | BASKETBALL (W): LAFAYETTE AT RUTGERS (2026-12-20 16:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 013) | BASKETBALL (W): LAFAYETTE AT RUTGERS (2026-12-20 16:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 013) | BASKETBALL (W): E. ILLINOIS AT NORTHWESTERN (2026-12-21 18:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 013) | BASKETBALL (W): E. ILLINOIS AT NORTHWESTERN (2026-12-21 18:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954449.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 014) | BASKETBALL (W): PORTLAND ST. AT #15 WASHINGTON (2026-12-20 16:50:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 014) | BASKETBALL (W): PORTLAND ST. AT #15 WASHINGTON (2026-12-20 16:50:05)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 014) | BASKETBALL (W): W. MICHIGAN AT PURDUE (2026-12-22 11:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 014) | BASKETBALL (W): W. MICHIGAN AT PURDUE (2026-12-22 11:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954448.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 015) | BASKETBALL (W): N. ILLINOIS AT #8 IOWA (2026-12-20 20:20:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 015) | BASKETBALL (W): N. ILLINOIS AT #8 IOWA (2026-12-20 20:20:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 015) | BASKETBALL (W): OLD DOMINION AT ILLINOIS (2026-12-22 11:50:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 015) | BASKETBALL (W): OLD DOMINION AT ILLINOIS (2026-12-22 11:50:05)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954447.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 016) | BASKETBALL (W): DETROIT MERCY AT MICHIGAN (2026-12-21 11:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 016) | BASKETBALL (W): DETROIT MERCY AT MICHIGAN (2026-12-21 11:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 016) | BASKETBALL (M): UC RIVERSIDE AT UCLA (2026-12-22 15:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 016) | BASKETBALL (M): UC RIVERSIDE AT UCLA (2026-12-22 15:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954446.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 017) | BASKETBALL (W): E. ILLINOIS AT NORTHWESTERN (2026-12-21 18:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 017) | BASKETBALL (W): E. ILLINOIS AT NORTHWESTERN (2026-12-21 18:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 017) | BASKETBALL (M): FDU AT INDIANA (2026-12-22 18:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 017) | BASKETBALL (M): FDU AT INDIANA (2026-12-22 18:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954445.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 018) | BASKETBALL (W): W. MICHIGAN AT PURDUE (2026-12-22 11:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 018) | BASKETBALL (W): W. MICHIGAN AT PURDUE (2026-12-22 11:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 018) | BASKETBALL (M): SAINT JOSEPH`S VS. PENN STATE (2026-12-22 18:50:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 018) | BASKETBALL (M): SAINT JOSEPH`S VS. PENN STATE (2026-12-22 18:50:05)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954444.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 019) | BASKETBALL (W): OLD DOMINION AT ILLINOIS (2026-12-22 11:50:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 019) | BASKETBALL (W): OLD DOMINION AT ILLINOIS (2026-12-22 11:50:05)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 019) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 1 (2026-12-29 10:20:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 019) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 1 (2026-12-29 10:20:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954443.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 020) | BASKETBALL (M): UC RIVERSIDE AT UCLA (2026-12-22 15:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 020) | BASKETBALL (M): UC RIVERSIDE AT UCLA (2026-12-22 15:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 020) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 2 (2026-12-29 10:20:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 020) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 2 (2026-12-29 10:20:05)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954442.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 021) | BASKETBALL (M): FDU AT INDIANA (2026-12-22 18:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 021) | BASKETBALL (M): FDU AT INDIANA (2026-12-22 18:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 021) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 3 (2026-12-29 10:20:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 021) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 3 (2026-12-29 10:20:10)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954441.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 022) | BASKETBALL (M): SAINT JOSEPH`S VS. PENN STATE (2026-12-22 18:50:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 022) | BASKETBALL (M): SAINT JOSEPH`S VS. PENN STATE (2026-12-22 18:50:05)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 022) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 4 (2026-12-29 10:20:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 022) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 4 (2026-12-29 10:20:15)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954440.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 023) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 1 (2026-12-29 10:20:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 023) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 1 (2026-12-29 10:20:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 023) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 5 (2026-12-29 10:20:20)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 023) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 5 (2026-12-29 10:20:20)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954439.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 024) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 2 (2026-12-29 10:20:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 024) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 2 (2026-12-29 10:20:05)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 024) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 6 (2026-12-29 10:20:25)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 024) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 6 (2026-12-29 10:20:25)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954438.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 025) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 3 (2026-12-29 10:20:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 025) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 3 (2026-12-29 10:20:10)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 025) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 7 (2026-12-29 10:20:30)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 025) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 7 (2026-12-29 10:20:30)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954437.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 026) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 4 (2026-12-29 10:20:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 026) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 4 (2026-12-29 10:20:15)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 026) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 8 (2026-12-29 10:20:35)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 026) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 8 (2026-12-29 10:20:35)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954436.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 027) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 5 (2026-12-29 10:20:20)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 027) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 5 (2026-12-29 10:20:20)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 027) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 9 (2026-12-29 10:20:40)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 027) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 9 (2026-12-29 10:20:40)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954435.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 028) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 6 (2026-12-29 10:20:25)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 028) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 6 (2026-12-29 10:20:25)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 028) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 10 (2026-12-29 10:20:45)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 028) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 10 (2026-12-29 10:20:45)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954434.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 029) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 7 (2026-12-29 10:20:30)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 029) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 7 (2026-12-29 10:20:30)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 029) | ICE HOCKEY (M): KWIK TRIP HOLIDAY FACE OFF: UMASS VS. ARIZONA ST. (2026-12-29 16:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 029) | ICE HOCKEY (M): KWIK TRIP HOLIDAY FACE OFF: UMASS VS. ARIZONA ST. (2026-12-29 16:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954433.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 030) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 8 (2026-12-29 10:20:35)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 030) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 8 (2026-12-29 10:20:35)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 030) | BASKETBALL (W): PURDUE AT PENN STATE (2026-12-29 17:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 030) | BASKETBALL (W): PURDUE AT PENN STATE (2026-12-29 17:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954432.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 031) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 9 (2026-12-29 10:20:40)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 031) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 9 (2026-12-29 10:20:40)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 031) | BASKETBALL (W): OREGON AT OHIO STATE (2026-12-29 18:20:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 031) | BASKETBALL (W): OREGON AT OHIO STATE (2026-12-29 18:20:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954431.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 032) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 10 (2026-12-29 10:20:45)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 032) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 1 MAT 10 (2026-12-29 10:20:45)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 032) | BASKETBALL (M): SEATTLE AT #1 ILLINOIS (2026-12-29 18:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 032) | BASKETBALL (M): SEATTLE AT #1 ILLINOIS (2026-12-29 18:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954430.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 033) | ICE HOCKEY (M): KWIK TRIP HOLIDAY FACE OFF: UMASS VS. ARIZONA ST. (2026-12-29 16:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 033) | ICE HOCKEY (M): KWIK TRIP HOLIDAY FACE OFF: UMASS VS. ARIZONA ST. (2026-12-29 16:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 033) | BASKETBALL (W): RUTGERS AT INDIANA (2026-12-29 18:50:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 033) | BASKETBALL (W): RUTGERS AT INDIANA (2026-12-29 18:50:05)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954429.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 034) | BASKETBALL (W): PURDUE AT PENN STATE (2026-12-29 17:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 034) | BASKETBALL (W): PURDUE AT PENN STATE (2026-12-29 17:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 034) | ICE HOCKEY (M): GREAT LAKES INVITATIONAL (2026-12-29 18:50:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 034) | ICE HOCKEY (M): GREAT LAKES INVITATIONAL (2026-12-29 18:50:10)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954428.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 035) | BASKETBALL (W): OREGON AT OHIO STATE (2026-12-29 18:20:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 035) | BASKETBALL (W): OREGON AT OHIO STATE (2026-12-29 18:20:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 035) | BASKETBALL (W): WASHINGTON AT NEBRASKA (2026-12-29 19:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 035) | BASKETBALL (W): WASHINGTON AT NEBRASKA (2026-12-29 19:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954427.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 036) | BASKETBALL (M): SEATTLE AT ILLINOIS (2026-12-29 18:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 036) | BASKETBALL (M): SEATTLE AT ILLINOIS (2026-12-29 18:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 036) | BASKETBALL (M): UT SAN ANTONIO AT MINNESOTA (2026-12-29 19:50:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 036) | BASKETBALL (M): UT SAN ANTONIO AT MINNESOTA (2026-12-29 19:50:05)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954426.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 037) | BASKETBALL (W): RUTGERS AT INDIANA (2026-12-29 18:50:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 037) | BASKETBALL (W): RUTGERS AT INDIANA (2026-12-29 18:50:05)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 037) | ICE HOCKEY (M): KWIK TRIP HOLIDAY FACE OFF (2026-12-29 21:20:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 037) | ICE HOCKEY (M): KWIK TRIP HOLIDAY FACE OFF (2026-12-29 21:20:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954425.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 038) | ICE HOCKEY (M): GREAT LAKES INVITATIONAL (2026-12-29 18:50:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 038) | ICE HOCKEY (M): GREAT LAKES INVITATIONAL (2026-12-29 18:50:10)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 038) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 1 (2026-12-30 11:20:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 038) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 1 (2026-12-30 11:20:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954424.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 039) | BASKETBALL (W): WASHINGTON AT NEBRASKA (2026-12-29 19:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 039) | BASKETBALL (W): WASHINGTON AT NEBRASKA (2026-12-29 19:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 039) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 2 (2026-12-30 11:20:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 039) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 2 (2026-12-30 11:20:05)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954423.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 040) | BASKETBALL (M): UT SAN ANTONIO AT MINNESOTA (2026-12-29 19:50:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 040) | BASKETBALL (M): UT SAN ANTONIO AT MINNESOTA (2026-12-29 19:50:05)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 040) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 3 (2026-12-30 11:20:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 040) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 3 (2026-12-30 11:20:10)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954422.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 041) | ICE HOCKEY (M): KWIK TRIP HOLIDAY FACE OFF (2026-12-29 21:20:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 041) | ICE HOCKEY (M): KWIK TRIP HOLIDAY FACE OFF (2026-12-29 21:20:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 041) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 4 (2026-12-30 11:20:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 041) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 4 (2026-12-30 11:20:15)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954421.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 042) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 1 (2026-12-30 11:20:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 042) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 1 (2026-12-30 11:20:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 042) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 5 (2026-12-30 11:20:20)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 042) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 5 (2026-12-30 11:20:20)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954420.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 043) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 2 (2026-12-30 11:20:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 043) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 2 (2026-12-30 11:20:05)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 043) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 6 (2026-12-30 11:20:25)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 043) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 6 (2026-12-30 11:20:25)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954419.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 044) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 3 (2026-12-30 11:20:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 044) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 3 (2026-12-30 11:20:10)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 044) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 7 (2026-12-30 11:20:30)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 044) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 7 (2026-12-30 11:20:30)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954418.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 045) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 4 (2026-12-30 11:20:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 045) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 4 (2026-12-30 11:20:15)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 045) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 8 (2026-12-30 11:20:35)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 045) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 8 (2026-12-30 11:20:35)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954417.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 046) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 5 (2026-12-30 11:20:20)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 046) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 5 (2026-12-30 11:20:20)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 046) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 9 (2026-12-30 11:20:40)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 046) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 9 (2026-12-30 11:20:40)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954416.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 047) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 6 (2026-12-30 11:20:25)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 047) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 6 (2026-12-30 11:20:25)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 047) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 10 (2026-12-30 11:20:45)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 047) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 10 (2026-12-30 11:20:45)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954415.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 048) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 7 (2026-12-30 11:20:30)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 048) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 7 (2026-12-30 11:20:30)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 048) | BASKETBALL (W): MINNESOTA AT MARYLAND (2026-12-30 15:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 048) | BASKETBALL (W): MINNESOTA AT MARYLAND (2026-12-30 15:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954414.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 049) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 8 (2026-12-30 11:20:35)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 049) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 8 (2026-12-30 11:20:35)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 049) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: CHAMPIONSHIP (2026-12-30 16:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 049) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: CHAMPIONSHIP (2026-12-30 16:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954413.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 050) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 9 (2026-12-30 11:20:40)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 050) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 9 (2026-12-30 11:20:40)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 050) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: 3RD PLACE MAT (2026-12-30 16:50:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 050) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: 3RD PLACE MAT (2026-12-30 16:50:05)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954412.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 051) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 10 (2026-12-30 11:20:45)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 051) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 2 MAT 10 (2026-12-30 11:20:45)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 051) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: 5TH PLACE MAT (2026-12-30 16:50:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 051) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: 5TH PLACE MAT (2026-12-30 16:50:10)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954411.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 052) | BASKETBALL (W): MINNESOTA AT MARYLAND (2026-12-30 15:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 052) | BASKETBALL (W): MINNESOTA AT MARYLAND (2026-12-30 15:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 052) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: 7TH PLACE MAT (2026-12-30 16:50:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 052) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: 7TH PLACE MAT (2026-12-30 16:50:15)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954410.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 053) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: CHAMPIONSHIP (2026-12-30 16:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 053) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: CHAMPIONSHIP (2026-12-30 16:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 053) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3 WOMEN`S FINALS (2026-12-30 16:50:20)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 053) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3 WOMEN`S FINALS (2026-12-30 16:50:20)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954409.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 054) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: 3RD PLACE MAT (2026-12-30 16:50:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 054) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: 3RD PLACE MAT (2026-12-30 16:50:05)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 054) | BASKETBALL (W): NORTHWESTERN AT UCLA (2026-12-30 20:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 054) | BASKETBALL (W): NORTHWESTERN AT UCLA (2026-12-30 20:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954408.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 055) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: 5TH PLACE MAT (2026-12-30 16:50:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 055) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: 5TH PLACE MAT (2026-12-30 16:50:10)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 055) | ICE HOCKEY (M): NIAGARA AT PENN STATE (2026-12-31 18:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 055) | ICE HOCKEY (M): NIAGARA AT PENN STATE (2026-12-31 18:50:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954407.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 056) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: 7TH PLACE MAT (2026-12-30 16:50:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 056) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3: 7TH PLACE MAT (2026-12-30 16:50:15)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 056) | (2098-12-31 08:00:01)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 056) | (2098-12-31 08:00:01)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954406.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 057) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3 WOMEN`S FINALS (2026-12-30 16:50:20)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 057) | WRESTLING: MIDLANDS CHAMPIONSHIPS: SESSION 3 WOMEN`S FINALS (2026-12-30 16:50:20)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 057) | (2098-12-31 08:00:02)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 057) | (2098-12-31 08:00:02)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954405.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 058) | BASKETBALL (W): NORTHWESTERN AT UCLA (2026-12-30 20:50:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 058) | BASKETBALL (W): NORTHWESTERN AT UCLA (2026-12-30 20:50:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 058) | (2098-12-31 08:00:03)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 058) | (2098-12-31 08:00:03)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954404.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 059) | (2098-12-31 08:00:01)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 059) | (2098-12-31 08:00:01)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 059) | (2098-12-31 08:00:04)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 059) | (2098-12-31 08:00:04)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954403.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 060) | (2098-12-31 08:00:02)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 060) | (2098-12-31 08:00:02)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 060) | (2098-12-31 08:00:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 060) | (2098-12-31 08:00:05)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954402.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 061) | (2098-12-31 08:00:03)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 061) | (2098-12-31 08:00:03)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 061) | (2098-12-31 08:00:06)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 061) | (2098-12-31 08:00:06)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954401.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 062) | (2098-12-31 08:00:04)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 062) | (2098-12-31 08:00:04)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 062) | (2098-12-31 08:00:07)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 062) | (2098-12-31 08:00:07)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954400.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 063) | (2098-12-31 08:00:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 063) | (2098-12-31 08:00:05)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 063) | (2098-12-31 08:00:08)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 063) | (2098-12-31 08:00:08)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954399.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 064) | (2098-12-31 08:00:06)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 064) | (2098-12-31 08:00:06)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 064) | (2098-12-31 08:00:09)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 064) | (2098-12-31 08:00:09)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954398.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 065) | (2098-12-31 08:00:07)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 065) | (2098-12-31 08:00:07)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 065) | (2098-12-31 08:00:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 065) | (2098-12-31 08:00:10)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954397.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 066) | (2098-12-31 08:00:08)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 066) | (2098-12-31 08:00:08)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 066) | (2098-12-31 08:00:11)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 066) | (2098-12-31 08:00:11)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954396.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 067) | (2098-12-31 08:00:09)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 067) | (2098-12-31 08:00:09)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 067) | (2098-12-31 08:00:12)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 067) | (2098-12-31 08:00:12)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954395.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 068) | (2098-12-31 08:00:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 068) | (2098-12-31 08:00:10)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 068) | (2098-12-31 08:00:13)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 068) | (2098-12-31 08:00:13)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954394.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 069) | (2098-12-31 08:00:11)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 069) | (2098-12-31 08:00:11)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 069) | (2098-12-31 08:00:14)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 069) | (2098-12-31 08:00:14)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954393.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 070) | (2098-12-31 08:00:12)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 070) | (2098-12-31 08:00:12)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 070) | (2098-12-31 08:00:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 070) | (2098-12-31 08:00:15)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954392.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 071) | (2098-12-31 08:00:13)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 071) | (2098-12-31 08:00:13)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 071) | (2098-12-31 08:00:16)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 071) | (2098-12-31 08:00:16)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954391.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 072) | (2098-12-31 08:00:14)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 072) | (2098-12-31 08:00:14)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 072) | (2098-12-31 08:00:17)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 072) | (2098-12-31 08:00:17)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954390.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 073) | (2098-12-31 08:00:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 073) | (2098-12-31 08:00:15)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 073) | (2098-12-31 08:00:18)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 073) | (2098-12-31 08:00:18)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954389.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 074) | (2098-12-31 08:00:16)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 074) | (2098-12-31 08:00:16)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 074) | (2098-12-31 08:00:19)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 074) | (2098-12-31 08:00:19)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954388.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 075) | (2098-12-31 08:00:17)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 075) | (2098-12-31 08:00:17)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 075) | (2098-12-31 08:00:20)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 075) | (2098-12-31 08:00:20)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954387.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 076) | (2098-12-31 08:00:18)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 076) | (2098-12-31 08:00:18)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 076) | (2098-12-31 08:00:21)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 076) | (2098-12-31 08:00:21)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954386.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 077) | (2098-12-31 08:00:19)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 077) | (2098-12-31 08:00:19)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 077) | (2098-12-31 08:00:22)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 077) | (2098-12-31 08:00:22)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954385.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 078) | (2098-12-31 08:00:20)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 078) | (2098-12-31 08:00:20)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 078) | (2098-12-31 08:00:23)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 078) | (2098-12-31 08:00:23)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954384.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 079) | (2098-12-31 08:00:21)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 079) | (2098-12-31 08:00:21)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 079) | (2098-12-31 08:00:24)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 079) | (2098-12-31 08:00:24)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954383.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 080) | (2098-12-31 08:00:22)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 080) | (2098-12-31 08:00:22)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 080) | (2098-12-31 08:00:25)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 080) | (2098-12-31 08:00:25)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954382.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 081) | (2098-12-31 08:00:23)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 081) | (2098-12-31 08:00:23)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 081) | (2098-12-31 08:00:26)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 081) | (2098-12-31 08:00:26)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954381.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 082) | (2098-12-31 08:00:24)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 082) | (2098-12-31 08:00:24)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 082) | (2098-12-31 08:00:27)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 082) | (2098-12-31 08:00:27)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954380.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 083) | (2098-12-31 08:00:25)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 083) | (2098-12-31 08:00:25)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 083) | (2098-12-31 08:00:28)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 083) | (2098-12-31 08:00:28)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954379.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 084) | (2098-12-31 08:00:26)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 084) | (2098-12-31 08:00:26)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 084) | (2098-12-31 08:00:29)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 084) | (2098-12-31 08:00:29)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954378.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 085) | (2098-12-31 08:00:27)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 085) | (2098-12-31 08:00:27)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 085) | (2098-12-31 08:00:30)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 085) | (2098-12-31 08:00:30)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954377.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 086) | (2098-12-31 08:00:28)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 086) | (2098-12-31 08:00:28)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 086) | (2098-12-31 08:00:31)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 086) | (2098-12-31 08:00:31)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954376.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 087) | (2098-12-31 08:00:29)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 087) | (2098-12-31 08:00:29)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 087) | (2098-12-31 08:00:32)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 087) | (2098-12-31 08:00:32)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954375.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 088) | (2098-12-31 08:00:30)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 088) | (2098-12-31 08:00:30)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 088) | (2098-12-31 08:00:33)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 088) | (2098-12-31 08:00:33)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954374.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 089) | (2098-12-31 08:00:31)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 089) | (2098-12-31 08:00:31)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 089) | (2098-12-31 08:00:34)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 089) | (2098-12-31 08:00:34)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954373.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 090) | (2098-12-31 08:00:32)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 090) | (2098-12-31 08:00:32)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 090) | (2098-12-31 08:00:35)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 090) | (2098-12-31 08:00:35)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954372.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 091) | (2098-12-31 08:00:33)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 091) | (2098-12-31 08:00:33)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 091) | (2098-12-31 08:00:36)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 091) | (2098-12-31 08:00:36)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954371.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 092) | (2098-12-31 08:00:34)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 092) | (2098-12-31 08:00:34)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 092) | (2098-12-31 08:00:37)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 092) | (2098-12-31 08:00:37)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954370.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 093) | (2098-12-31 08:00:35)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 093) | (2098-12-31 08:00:35)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 093) | (2098-12-31 08:00:38)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 093) | (2098-12-31 08:00:38)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954369.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 094) | (2098-12-31 08:00:36)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 094) | (2098-12-31 08:00:36)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 094) | (2098-12-31 08:00:39)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 094) | (2098-12-31 08:00:39)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954368.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 095) | (2098-12-31 08:00:37)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 095) | (2098-12-31 08:00:37)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 095) | (2098-12-31 08:00:40)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 095) | (2098-12-31 08:00:40)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954367.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 096) | (2098-12-31 08:00:38)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 096) | (2098-12-31 08:00:38)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 096) | (2098-12-31 08:00:41)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 096) | (2098-12-31 08:00:41)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954366.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 097) | (2098-12-31 08:00:39)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 097) | (2098-12-31 08:00:39)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 097) | (2098-12-31 08:00:42)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 097) | (2098-12-31 08:00:42)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954365.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 098) | (2098-12-31 08:00:40)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 098) | (2098-12-31 08:00:40)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 098) | (2098-12-31 08:00:43)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 098) | (2098-12-31 08:00:43)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954364.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 099) | (2098-12-31 08:00:41)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 099) | (2098-12-31 08:00:41)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 099) | (2098-12-31 08:00:44)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 099) | (2098-12-31 08:00:44)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954363.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 100) | (2098-12-31 08:00:42)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 100) | (2098-12-31 08:00:42)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 100) | (2098-12-31 08:00:45)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 100) | (2098-12-31 08:00:45)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954362.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 101) | (2098-12-31 08:00:43)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 101) | (2098-12-31 08:00:43)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 101) | (2098-12-31 08:00:46)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 101) | (2098-12-31 08:00:46)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954361.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 102) | (2098-12-31 08:00:44)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 102) | (2098-12-31 08:00:44)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 102) | (2098-12-31 08:00:47)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 102) | (2098-12-31 08:00:47)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954360.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 103) | (2098-12-31 08:00:45)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 103) | (2098-12-31 08:00:45)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 103) | (2098-12-31 08:00:48)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 103) | (2098-12-31 08:00:48)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954359.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 104) | (2098-12-31 08:00:46)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 104) | (2098-12-31 08:00:46)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 104) | (2098-12-31 08:00:49)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 104) | (2098-12-31 08:00:49)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954358.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 105) | (2098-12-31 08:00:47)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 105) | (2098-12-31 08:00:47)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 105) | (2098-12-31 08:00:50)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 105) | (2098-12-31 08:00:50)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954357.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 106) | (2098-12-31 08:00:48)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 106) | (2098-12-31 08:00:48)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 106) | (2098-12-31 08:00:51)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 106) | (2098-12-31 08:00:51)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954356.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 107) | (2098-12-31 08:00:49)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 107) | (2098-12-31 08:00:49)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 107) | (2098-12-31 08:00:52)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 107) | (2098-12-31 08:00:52)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954355.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 108) | (2098-12-31 08:00:50)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 108) | (2098-12-31 08:00:50)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 108) | (2098-12-31 08:00:53)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 108) | (2098-12-31 08:00:53)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954354.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 109) | (2098-12-31 08:00:51)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 109) | (2098-12-31 08:00:51)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 109) | (2098-12-31 08:00:54)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 109) | (2098-12-31 08:00:54)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954353.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 110) | (2098-12-31 08:00:52)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 110) | (2098-12-31 08:00:52)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 110) | (2098-12-31 08:00:55)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 110) | (2098-12-31 08:00:55)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954352.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 111) | (2098-12-31 08:00:53)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 111) | (2098-12-31 08:00:53)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 111) | (2098-12-31 08:00:56)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 111) | (2098-12-31 08:00:56)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954351.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 112) | (2098-12-31 08:00:54)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 112) | (2098-12-31 08:00:54)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 112) | (2098-12-31 08:00:57)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 112) | (2098-12-31 08:00:57)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954350.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 113) | (2098-12-31 08:00:55)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 113) | (2098-12-31 08:00:55)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 113) | (2098-12-31 08:00:58)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 113) | (2098-12-31 08:00:58)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954349.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 114) | (2098-12-31 08:00:56)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 114) | (2098-12-31 08:00:56)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 114) | (2098-12-31 08:00:59)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 114) | (2098-12-31 08:00:59)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954348.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 115) | (2098-12-31 08:00:57)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 115) | (2098-12-31 08:00:57)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 115) | (2098-12-31 08:01:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 115) | (2098-12-31 08:01:00)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954347.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 116) | (2098-12-31 08:00:58)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 116) | (2098-12-31 08:00:58)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 116) | (2098-12-31 08:01:01)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 116) | (2098-12-31 08:01:01)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954346.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 117) | (2098-12-31 08:00:59)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 117) | (2098-12-31 08:00:59)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 117) | (2098-12-31 08:01:02)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 117) | (2098-12-31 08:01:02)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954345.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 118) | (2098-12-31 08:01:00)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 118) | (2098-12-31 08:01:00)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 118) | (2098-12-31 08:01:03)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 118) | (2098-12-31 08:01:03)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954344.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 119) | (2098-12-31 08:01:01)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 119) | (2098-12-31 08:01:01)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 119) | (2098-12-31 08:01:04)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 119) | (2098-12-31 08:01:04)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954343.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 120) | (2098-12-31 08:01:02)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 120) | (2098-12-31 08:01:02)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 120) | (2098-12-31 08:01:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 120) | (2098-12-31 08:01:05)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954342.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 121) | (2098-12-31 08:01:03)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 121) | (2098-12-31 08:01:03)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 121) | (2098-12-31 08:01:06)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 121) | (2098-12-31 08:01:06)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954341.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 122) | (2098-12-31 08:01:04)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 122) | (2098-12-31 08:01:04)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 122) | (2098-12-31 08:01:07)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 122) | (2098-12-31 08:01:07)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954340.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 123) | (2098-12-31 08:01:05)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 123) | (2098-12-31 08:01:05)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 123) | (2098-12-31 08:01:08)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 123) | (2098-12-31 08:01:08)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954339.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 124) | (2098-12-31 08:01:06)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 124) | (2098-12-31 08:01:06)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 124) | (2098-12-31 08:01:09)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 124) | (2098-12-31 08:01:09)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954338.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 125) | (2098-12-31 08:01:07)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 125) | (2098-12-31 08:01:07)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 125) | (2098-12-31 08:01:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 125) | (2098-12-31 08:01:10)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954337.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 126) | (2098-12-31 08:01:08)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 126) | (2098-12-31 08:01:08)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 126) | (2098-12-31 08:01:11)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 126) | (2098-12-31 08:01:11)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954336.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 127) | (2098-12-31 08:01:09)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 127) | (2098-12-31 08:01:09)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 127) | (2098-12-31 08:01:12)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 127) | (2098-12-31 08:01:12)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954335.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 128) | (2098-12-31 08:01:10)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 128) | (2098-12-31 08:01:10)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 128) | (2098-12-31 08:01:13)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 128) | (2098-12-31 08:01:13)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954334.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 129) | (2098-12-31 08:01:11)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 129) | (2098-12-31 08:01:11)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 129) | (2098-12-31 08:01:14)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 129) | (2098-12-31 08:01:14)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954333.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 130) | (2098-12-31 08:01:12)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 130) | (2098-12-31 08:01:12)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 130) | (2098-12-31 08:01:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 130) | (2098-12-31 08:01:15)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954332.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 131) | (2098-12-31 08:01:13)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 131) | (2098-12-31 08:01:13)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 131) | (2098-12-31 08:01:16)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 131) | (2098-12-31 08:01:16)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954331.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 132) | (2098-12-31 08:01:14)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 132) | (2098-12-31 08:01:14)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 132) | (2098-12-31 08:01:17)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 132) | (2098-12-31 08:01:17)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954330.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 133) | (2098-12-31 08:01:15)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 133) | (2098-12-31 08:01:15)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 133) | (2098-12-31 08:01:18)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 133) | (2098-12-31 08:01:18)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954329.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 134) | (2098-12-31 08:01:16)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 134) | (2098-12-31 08:01:16)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 134) | (2098-12-31 08:01:19)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 134) | (2098-12-31 08:01:19)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954328.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 135) | (2098-12-31 08:01:17)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 135) | (2098-12-31 08:01:17)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 135) | (2098-12-31 08:01:20)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 135) | (2098-12-31 08:01:20)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954327.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 136) | (2098-12-31 08:01:18)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 136) | (2098-12-31 08:01:18)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 136) | (2098-12-31 08:01:21)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 136) | (2098-12-31 08:01:21)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954326.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 137) | (2098-12-31 08:01:19)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 137) | (2098-12-31 08:01:19)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 137) | (2098-12-31 08:01:22)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 137) | (2098-12-31 08:01:22)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954325.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 138) | (2098-12-31 08:01:20)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 138) | (2098-12-31 08:01:20)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 138) | (2098-12-31 08:01:23)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 138) | (2098-12-31 08:01:23)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954324.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 139) | (2098-12-31 08:01:21)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 139) | (2098-12-31 08:01:21)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 139) | (2098-12-31 08:01:24)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 139) | (2098-12-31 08:01:24)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954323.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 140) | (2098-12-31 08:01:22)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 140) | (2098-12-31 08:01:22)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 140) | (2098-12-31 08:01:25)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 140) | (2098-12-31 08:01:25)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954322.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 141) | (2098-12-31 08:01:23)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 141) | (2098-12-31 08:01:23)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 141) | (2098-12-31 08:01:26)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 141) | (2098-12-31 08:01:26)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954321.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 142) | (2098-12-31 08:01:24)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 142) | (2098-12-31 08:01:24)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 142) | (2098-12-31 08:01:27)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 142) | (2098-12-31 08:01:27)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954320.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 143) | (2098-12-31 08:01:25)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 143) | (2098-12-31 08:01:25)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 143) | (2098-12-31 08:01:28)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 143) | (2098-12-31 08:01:28)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954319.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 144) | (2098-12-31 08:01:26)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 144) | (2098-12-31 08:01:26)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 144) | (2098-12-31 08:01:29)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 144) | (2098-12-31 08:01:29)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954318.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 145) | (2098-12-31 08:01:27)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 145) | (2098-12-31 08:01:27)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 145) | (2098-12-31 08:01:30)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 145) | (2098-12-31 08:01:30)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954317.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 146) | (2098-12-31 08:01:28)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 146) | (2098-12-31 08:01:28)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 146) | (2098-12-31 08:01:31)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 146) | (2098-12-31 08:01:31)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954316.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 147) | (2098-12-31 08:01:29)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 147) | (2098-12-31 08:01:29)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 147) | (2098-12-31 08:01:32)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 147) | (2098-12-31 08:01:32)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954315.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 148) | (2098-12-31 08:01:30)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 148) | (2098-12-31 08:01:30)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 148) | (2098-12-31 08:01:33)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 148) | (2098-12-31 08:01:33)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954314.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 149) | (2098-12-31 08:01:31)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 149) | (2098-12-31 08:01:31)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 149) | (2098-12-31 08:01:34)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 149) | (2098-12-31 08:01:34)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954313.ts
-#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 150) | (2098-12-31 08:01:32)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 150) | (2098-12-31 08:01:32)
+#EXTINF:-1 tvg-id="" tvg-name="(US) (BTN+ 150) | (2098-12-31 08:01:35)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13725.jpg?ver=63614" group-title="USA BTN+ PPV",(US) (BTN+ 150) | (2098-12-31 08:01:35)
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/1954312.ts
 #EXTINF:-1 tvg-id="" tvg-name="#17 SOUTH CAROLINA VS ARKANSAS @ NOV 19 5:00 AM :DISNEY+ USA 01" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14863.png?ver=13962" group-title="USA DISNEY+ PPV VIP",#17 SOUTH CAROLINA VS ARKANSAS @ NOV 19 5:00 AM :DISNEY+ USA 01
 http://cf.hrshsauras.top/live/1867a8dea2/c34ad28eba/2238766.ts
