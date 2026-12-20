@@ -86,9 +86,13 @@ KEEP_SPORTS = True
 
 # TV guide sources
 WEBGRAB_GUIDES = r"\\ragnar\f\WebGrabFiles\list*\guide.xml"
-# Extra XMLTV files merged after WebGrab. temp900.xml was being picked up by
-# the old BuildEPG.ps1 from the Temp folder; delete this line if it's stale.
-EXTRA_GUIDES = [r"\\ragnar\f\Temp\temp900.xml"]
+# Guides merged BEFORE WebGrab. A channel declared here replaces WebGrab's
+# listings for that channel. epg_scrapper.xml is written by EPG_Scrapper
+# (run from gitScript.ps1): TVPassport, GitHub EPGs and renamed channels
+# for playlist tvg-ids that WebGrab doesn't cover or that are mapped by hand.
+PRIORITY_GUIDES = [str(WORK / "epg_scrapper.xml")]
+# Extra XMLTV files merged after WebGrab (only fill gaps).
+EXTRA_GUIDES = []
 # The vendor's xmltv.php currently has channel names but no programmes, so
 # it adds nothing. Turn on if that changes.
 USE_VENDOR_EPG = False
@@ -442,13 +446,24 @@ def build_epg(game_chans, vendor_future, keep_ids, report):
     if not files:
         log(f"  No WebGrab guides found at {WEBGRAB_GUIDES}")
     # Read files in parallel (network share), parse in order so list1 wins over list2.
+    priority_ids = set()
+    for path in PRIORITY_GUIDES:
+        if not os.path.exists(path):
+            continue
+        data = _safe_read(path)
+        if data is None:
+            continue
+        ids, c, p = g.add(data, os.path.basename(path))
+        priority_ids |= ids
+        log(f"  {os.path.basename(path)}: {c} channels, {p} programmes (replace WebGrab)")
     with concurrent.futures.ThreadPoolExecutor(8) as pool:
         blobs = pool.map(lambda p: (p, _safe_read(p)), files)
         webgrab_ids = set()
         for path, data in blobs:
             if data is None:
                 continue
-            ids, c, p = g.add(data, os.path.basename(os.path.dirname(path)) or path)
+            ids, c, p = g.add(data, os.path.basename(os.path.dirname(path)) or path,
+                              skip_ids=priority_ids)
             webgrab_ids |= ids
     log(f"  WebGrab: {len(files)} files, {len(webgrab_ids)} channels ({time.time() - t0:.1f}s)")
 
