@@ -1,0 +1,323 @@
+"""
+epg_extra.py - extra guide listings for channels WebGrab doesn't cover.
+
+build.py calls build_supplement() while building EPG.xml. The result is
+merged BEFORE the WebGrab guides, so a channel listed here replaces
+WebGrab's listings for it. If a source returns nothing for a channel, that
+channel is left out and WebGrab's listings (if any) are used instead.
+
+Mappings live in epg_mappings.json in the repo root: playlist tvg-id -> source.
+
+    "https://www.tvpassport.com/tv-listings/stations/amc-canada/3822"
+        scrape that TVPassport station page (EPG_DAYS days)
+    "externalepg" or "externalepg:<id>"
+        the ferteque/Curated-M3U-Repository guides on GitHub, under the
+        same id or under <id>
+    "provider:<id>"
+        WebGrab's listings for channel <id>, published under this tvg-id
+
+Only uses the Python standard library.
+"""
+import copy
+import gzip
+import http.cookiejar
+import io
+import json
+import os
+import re
+import shutil
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
+from pathlib import Path
+
+EPG_DAYS = 4
+TVPASSPORT_TZ = "America/New_York"   # the timezone TVPassport is told to show
+SAVE_TZ_URL = "https://www.tvpassport.com/my-passport/dashboard/save_timezone"
+GITHUB_EPGS = {
+    "epg14": "https://github.com/ferteque/Curated-M3U-Repository/raw/refs/heads/main/epg14.xml.gz",
+    "epg6": "https://github.com/ferteque/Curated-M3U-Repository/raw/refs/heads/main/epg6.xml.gz",
+}
+UA = "Mozilla/5.0"
+
+
+def _noop(msg):
+    pass
+
+
+# ------------------------------------------------------------------ mappings
+def load_mappings(path):
+    """{lower tvg-id: (kind, target)} for every non-blank entry."""
+    path = Path(path)
+    if not path.exists():
+        return {}
+    with path.open("r", encoding="utf-8") as f:
+        raw = json.load(f)
+    result = {}
+    for tvg_id, value in raw.items():
+        value = (value or "").strip() if isinstance(value, str) else ""
+        lower = value.lower()
+        if not value:
+            continue
+        if lower.startswith(("http://", "https://")):
+            result[tvg_id.lower()] = ("tvpassport", value)
+        elif lower == "externalepg":
+            result[tvg_id.lower()] = ("github", tvg_id)
+        elif lower.startswith("externalepg:"):
+            result[tvg_id.lower()] = ("github", value.split(":", 1)[1].strip() or tvg_id)
+        elif lower.startswith("provider:"):
+            result[tvg_id.lower()] = ("provider", value.split(":", 1)[1].strip() or tvg_id)
+    return result
+
+
+# ------------------------------------------------------------------ XMLTV
+def _xmltv_time(value):
+    value = value.strip()
+    if " " not in value:
+        value = value[:14] + " +0000"
+    return datetime.strptime(value, "%Y%m%d%H%M%S %z")
+
+
+def read_xmltv(source, wanted):
+    """Stream XMLTV (path or bytes) and keep only the wanted channels.
+
+    wanted: {lower source channel id: [output ids]}.
+    Returns ({out id: <channel>}, {out id: [<programme>, ...]}).
+    """
+    channels, programmes, seen = {}, {}, set()
+    if isinstance(source, (bytes, bytearray)):
+        f = io.BytesIO(gzip.decompress(source) if source[:2] == b"\x1f\x8b" else source)
+    else:
+        with open(source, "rb") as fh:
+            magic = fh.read(2)
+        f = gzip.open(source, "rb") if magic == b"\x1f\x8b" else open(source, "rb")
+    with f:
+        root = None
+        for event, elem in ET.iterparse(f, events=("start", "end")):
+            if root is None:
+                root = elem
+                continue
+            if event != "end" or elem.tag not in ("channel", "programme"):
+                continue
+            attr = "id" if elem.tag == "channel" else "channel"
+            out_ids = wanted.get((elem.get(attr) or "").lower(), [])
+            if elem.tag == "channel":
+                for out in out_ids:
+                    if out not in channels:
+                        ch = copy.deepcopy(elem)
+                        ch.set("id", out)
+                        channels[out] = ch
+            elif out_ids:
+                start, stop = elem.get("start"), elem.get("stop")
+                title = (elem.findtext("title") or "").strip()
+                try:
+                    good = bool(start and title) and (not stop or _xmltv_time(stop) > _xmltv_time(start))
+                except ValueError:
+                    good = False
+                if good:
+                    for out in out_ids:
+                        key = (out, start[:14])
+                        if key not in seen:
+                            seen.add(key)
+                            prog = copy.deepcopy(elem)
+                            prog.set("channel", out)
+                            programmes.setdefault(out, []).append(prog)
+            root.clear()
+    return channels, programmes
+
+
+def _reverse(pairs):
+    wanted = {}
+    for out_id, source_id in pairs:
+        wanted.setdefault(source_id.lower(), []).append(out_id)
+    return wanted
+
+
+# ------------------------------------------------------------------ TVPassport
+class _ListingParser(HTMLParser):
+    """Collects the data-* attributes of every <div class="list-group-item">."""
+
+    def __init__(self):
+        super().__init__()
+        self.items = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag != "div":
+            return
+        a = dict(attrs)
+        if "list-group-item" in (a.get("class") or "").split():
+            self.items.append(a)
+
+
+def tvpassport_session():
+    """Opener whose cookie tells TVPassport to show Eastern times (VPN-proof)."""
+    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+    opener.addheaders = [("User-Agent", UA)]
+    data = urllib.parse.urlencode({"timezone": TVPASSPORT_TZ}).encode()
+    with opener.open(SAVE_TZ_URL, data=data, timeout=15) as r:
+        r.read()
+    return opener
+
+
+def _eastern_to_utc(local):
+    """US Eastern wall time -> UTC. Done by hand because Windows Python has
+    no timezone database without the tzdata package."""
+    def nth_sunday(year, month, n):
+        d = datetime(year, month, 1)
+        return d + timedelta(days=(6 - d.weekday()) % 7 + 7 * (n - 1))
+    dst_start = nth_sunday(local.year, 3, 2).replace(hour=2)
+    dst_end = nth_sunday(local.year, 11, 1).replace(hour=2)
+    offset = 4 if dst_start <= local < dst_end else 5
+    return (local + timedelta(hours=offset)).replace(tzinfo=timezone.utc)
+
+
+def tvpassport_programmes(opener, base_url, days=EPG_DAYS, log=_noop):
+    today = datetime.now(timezone.utc) - timedelta(hours=5)   # Eastern date, near enough
+    progs, seen = [], set()
+    for i in range(days):
+        date = (today + timedelta(days=i)).strftime("%Y-%m-%d")
+        try:
+            with opener.open(f"{base_url.rstrip('/')}/{date}", timeout=15) as r:
+                html = r.read().decode("utf-8", "replace")
+        except Exception as e:
+            log(f"    {date}: {e}")
+            continue
+        p = _ListingParser()
+        p.feed(html)
+        for a in p.items:
+            st = a.get("data-st")
+            title = (a.get("data-episodetitle") or a.get("data-showname") or a.get("data-showtitle")
+                     or a.get("data-seriesname") or a.get("data-showtype"))
+            if not st or not title:
+                continue
+            start = _eastern_to_utc(datetime.strptime(st, "%Y-%m-%d %H:%M:%S"))
+            stop = start + timedelta(minutes=int(a.get("data-duration") or 30))
+            key = (start, title)
+            if key in seen:
+                continue
+            seen.add(key)
+            progs.append({"start": start.strftime("%Y%m%d%H%M%S +0000"),
+                          "stop": stop.strftime("%Y%m%d%H%M%S +0000"),
+                          "title": title, "desc": a.get("data-description") or ""})
+    return sorted(progs, key=lambda p: p["start"])
+
+
+# ------------------------------------------------------------------ GitHub guides
+def github_guides(cache_dir, log=_noop):
+    """Download each GitHub guide when it changed. Returns usable .gz paths."""
+    cache_dir = Path(cache_dir)
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    meta_file = cache_dir / "meta.json"
+    try:
+        meta = json.loads(meta_file.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        meta = {}
+    paths = []
+    for key, url in GITHUB_EPGS.items():
+        gz = cache_dir / f"{key}.xml.gz"
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA}, method="HEAD")
+            with urllib.request.urlopen(req, timeout=60) as r:
+                etag = r.headers.get("ETag") or r.headers.get("Content-Length")
+            if gz.exists() and etag and meta.get(key) == etag:
+                paths.append(gz)
+                continue
+            log(f"    downloading {key}.xml.gz")
+            tmp = gz.with_name(gz.name + ".tmp")
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=180) as r, open(tmp, "wb") as out:
+                shutil.copyfileobj(r, out)
+            os.replace(tmp, gz)
+            meta[key] = etag
+            meta_file.write_text(json.dumps(meta, indent=2), encoding="utf-8")
+        except Exception as e:
+            log(f"    {key}: {e}" + ("; using cached copy" if gz.exists() else "; skipped"))
+            if not gz.exists():
+                continue
+        paths.append(gz)
+    return paths
+
+
+# ------------------------------------------------------------------ main entry
+def build_supplement(playlist_ids, mappings_file, webgrab_blobs, cache_dir, log=_noop):
+    """Build the extra listings for mapped playlist channels.
+
+    playlist_ids: {lower tvg-id: exact tvg-id as the playlists spell it}
+    webgrab_blobs: list of XMLTV bytes (for provider:<id> mappings)
+    Returns XMLTV bytes, or None when nothing was mapped or found.
+    """
+    mappings = load_mappings(mappings_file)
+    active = {low: m for low, m in mappings.items() if low in playlist_ids}
+    if not active:
+        return None
+    out_channels, out_progs, counts = {}, {}, {"tvpassport": 0, "github": 0, "provider": 0}
+
+    # provider:<id> -> WebGrab channel under another id
+    wanted = _reverse((playlist_ids[low], t) for low, (k, t) in active.items() if k == "provider")
+    if wanted:
+        for blob in webgrab_blobs:
+            chans, progs = read_xmltv(blob, wanted)
+            for cid, progs_ in progs.items():
+                if cid not in out_progs:
+                    out_progs[cid] = progs_
+                    out_channels[cid] = chans.get(cid)
+                    counts["provider"] += 1
+
+    # externalepg -> GitHub guides
+    wanted = _reverse((playlist_ids[low], t) for low, (k, t) in active.items() if k == "github")
+    if wanted:
+        for path in github_guides(cache_dir, log):
+            try:
+                chans, progs = read_xmltv(path, wanted)
+            except Exception as e:
+                log(f"    could not read {path.name}: {e}")
+                continue
+            for cid, progs_ in progs.items():
+                if cid not in out_progs:
+                    out_progs[cid] = progs_
+                    out_channels[cid] = chans.get(cid)
+                    counts["github"] += 1
+
+    # TVPassport
+    tvp = [(playlist_ids[low], t) for low, (k, t) in active.items() if k == "tvpassport"]
+    if tvp:
+        try:
+            opener = tvpassport_session()
+        except Exception as e:
+            log(f"    TVPassport unavailable: {e}")
+            opener = None
+        cache = {}
+        for cid, url in tvp if opener else []:
+            if url not in cache:
+                cache[url] = tvpassport_programmes(opener, url, log=log)
+            if not cache[url]:
+                log(f"    TVPassport: nothing for {cid}")
+                continue
+            progs = []
+            for p in cache[url]:
+                el = ET.Element("programme", start=p["start"], stop=p["stop"], channel=cid)
+                ET.SubElement(el, "title").text = p["title"]
+                if p["desc"]:
+                    ET.SubElement(el, "desc").text = p["desc"]
+                progs.append(el)
+            out_progs[cid] = progs
+            out_channels[cid] = None
+            counts["tvpassport"] += 1
+
+    log("  Extra listings: " + ", ".join(f"{k} {v}" for k, v in counts.items())
+        + f" (of {len(active)} mapped playlist channels)")
+    if not out_progs:
+        return None
+
+    tv = ET.Element("tv")
+    for cid in out_progs:
+        ch = out_channels.get(cid)
+        if ch is None:
+            ch = ET.Element("channel", id=cid)
+            ET.SubElement(ch, "display-name").text = cid
+        tv.append(ch)
+    for progs in out_progs.values():
+        tv.extend(progs)
+    return ET.tostring(tv, encoding="utf-8", xml_declaration=True)

@@ -1,7 +1,6 @@
 # gitScript.ps1 - get latest edits, build everything, push to GitHub.
 #
 # All the real work is in build.py (playlists + EPG.xml + copy to the web root).
-# EPG_Scrapper (in the folder next to this repo) runs first and adds extra guide listings.
 # Logins live in config\accounts.csv (Name,Server,User,Pass), which is in .gitignore.
 # Start it with gitScript.bat in the repo root (double-click or Task Scheduler).
 
@@ -37,28 +36,12 @@ if ($LASTEXITCODE -ne 0) {
     Write-Host "Pull failed; building from the local copy anyway." -ForegroundColor Yellow
 }
 
-# 2. Extra guide listings from EPG_Scrapper (next to this repo). It reads the
-#    current wes.m3u and EPG.xml and writes work\epg_scrapper.xml, which build.py
-#    merges ahead of WebGrab. A failure here doesn't stop the build: build.py
-#    just uses the last epg_scrapper.xml.
-$EpgScrapper = Join-Path (Split-Path $Repo -Parent) "EPG_Scrapper\run_all.ps1"
-if (Test-Path $EpgScrapper) {
-    Write-Host "===== EPG_Scrapper (TVPassport + GitHub guides) =====" -ForegroundColor Cyan
-    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $EpgScrapper -Python $Python
-    if ($LASTEXITCODE -ne 0) {
-        Write-Host "EPG_Scrapper failed (see EPG_Scrapper\epg_builder.log); using its last output." -ForegroundColor Yellow
-    }
-    Set-Location $Repo
-} else {
-    Write-Host "EPG_Scrapper not found at $EpgScrapper; skipping." -ForegroundColor Yellow
-}
-
-# 3. Build
+# 2. Build
 Write-Host "===== Building playlists and EPG =====" -ForegroundColor Cyan
 & $Python (Join-Path $PSScriptRoot "build.py")
 if ($LASTEXITCODE -ne 0) { Write-Host "Build failed. Not pushing." -ForegroundColor Red; exit 1 }
 
-# 4. Commit and push
+# 3. Commit and push
 Write-Host "===== GitHub =====" -ForegroundColor Cyan
 & $Git -C $Repo add -A
 & $Git -C $Repo diff --cached --quiet

@@ -14,7 +14,9 @@ How it works
   3. For each playlist in PLAYLISTS: apply the extra "family" filters if the
      name is in Xtream2m3u.AGGRESSIVE_FILTER_PLAYLISTS, apply edits.json,
      write it with that account's login in the stream URLs.
-  4. Build EPG.xml: WebGrab guides first, then the generated sports/PPV
+  4. Build EPG.xml: extra listings from epg_mappings.json first (see
+     epg_extra.py; they replace WebGrab for those channels), then WebGrab
+     guides, then the generated sports/PPV
      event listings, then (optionally) the vendor's guide for anything
      WebGrab doesn't cover. Duplicates and broken entries are dropped.
 
@@ -41,6 +43,7 @@ import urllib.request
 from pathlib import Path
 
 import Xtream2m3u as X
+import epg_extra
 import apply_playlist_config as APC
 
 HERE = Path(__file__).resolve().parent      # scripts/
@@ -72,6 +75,10 @@ ACCOUNTS_FILE = ROOT / "config" / "accounts.csv"
 EDITS_FILE = ROOT / "edits.json"
 REMOVED_REPORT = WORK / "removed_channels.csv"
 EPG_FILE = ROOT / "EPG.xml"
+# Extra guide sources per tvg-id (TVPassport, GitHub guides, renamed WebGrab
+# channels). See epg_extra.py. These replace WebGrab for the channels listed.
+EPG_MAPPINGS_FILE = ROOT / "epg_mappings.json"
+EPG_MISSING_REPORT = WORK / "epg_missing.txt"   # playlist channels with no listings
 STREAM_FORMAT = "ts"               # or "m3u8"
 # Strip "ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"-style decorations from channel and group names in the
 # published playlists. strong.m3u keeps the provider's names because Channel
@@ -86,12 +93,7 @@ KEEP_SPORTS = True
 
 # TV guide sources
 WEBGRAB_GUIDES = r"\\ragnar\f\WebGrabFiles\list*\guide.xml"
-# Guides merged BEFORE WebGrab. A channel declared here replaces WebGrab's
-# listings for that channel. epg_scrapper.xml is written by EPG_Scrapper
-# (run from gitScript.ps1): TVPassport, GitHub EPGs and renamed channels
-# for playlist tvg-ids that WebGrab doesn't cover or that are mapped by hand.
-PRIORITY_GUIDES = [str(WORK / "epg_scrapper.xml")]
-# Extra XMLTV files merged after WebGrab (only fill gaps).
+# Extra XMLTV files merged after WebGrab (they only fill gaps).
 EXTRA_GUIDES = []
 # The vendor's xmltv.php currently has channel names but no programmes, so
 # it adds nothing. Turn on if that changes.
@@ -439,32 +441,34 @@ def guide_files():
     return files
 
 
-def build_epg(game_chans, vendor_future, keep_ids, report):
+def build_epg(game_chans, vendor_future, keep_ids, report, playlist_ids=None):
     t0 = time.time()
     g = Guide()
     files = guide_files()
     if not files:
         log(f"  No WebGrab guides found at {WEBGRAB_GUIDES}")
     # Read files in parallel (network share), parse in order so list1 wins over list2.
-    priority_ids = set()
-    for path in PRIORITY_GUIDES:
-        if not os.path.exists(path):
-            continue
-        data = _safe_read(path)
-        if data is None:
-            continue
-        ids, c, p = g.add(data, os.path.basename(path))
-        priority_ids |= ids
-        log(f"  {os.path.basename(path)}: {c} channels, {p} programmes (replace WebGrab)")
     with concurrent.futures.ThreadPoolExecutor(8) as pool:
-        blobs = pool.map(lambda p: (p, _safe_read(p)), files)
-        webgrab_ids = set()
-        for path, data in blobs:
-            if data is None:
-                continue
-            ids, c, p = g.add(data, os.path.basename(os.path.dirname(path)) or path,
-                              skip_ids=priority_ids)
-            webgrab_ids |= ids
+        blobs = [(p, d) for p, d in pool.map(lambda p: (p, _safe_read(p)), files) if d is not None]
+
+    # Extra listings first: a channel listed there replaces WebGrab's.
+    extra_ids = set()
+    if playlist_ids:
+        try:
+            extra = epg_extra.build_supplement(playlist_ids, EPG_MAPPINGS_FILE,
+                                               [d for _, d in blobs], WORK / "github_epg", log)
+        except Exception as e:
+            extra = None
+            log(f"  Extra listings failed ({e}); using WebGrab only")
+        if extra:
+            (WORK / "epg_extra.xml").write_bytes(extra)
+            extra_ids, c, p = g.add(extra, "epg_extra")
+
+    webgrab_ids = set()
+    for path, data in blobs:
+        ids, c, p = g.add(data, os.path.basename(os.path.dirname(path)) or path,
+                          skip_ids=extra_ids)
+        webgrab_ids |= ids
     log(f"  WebGrab: {len(files)} files, {len(webgrab_ids)} channels ({time.time() - t0:.1f}s)")
 
     chans, progs = X.game_epg_xml(game_chans)
@@ -593,6 +597,7 @@ def main():
 
     edit_bundle = load_edits()
     written, skipped, keep_ids, built = [], [], set(), {}
+    playlist_ids, playlist_names = {}, {}   # lower tvg-id -> exact spelling / channel name
     all_playlists = {**PLAYLISTS, **VPN_PLAYLISTS}
     for playlist, acct_name in all_playlists.items():
         key = acct_name.casefold()
@@ -618,6 +623,11 @@ def main():
             clean_display(lines)
         built[playlist] = lines
         keep_ids |= {i.lower() for i in TVG_ID_RE.findall("\n".join(lines[0::2])) if i}
+        for info in lines[0::2]:
+            m = TVG_ID_RE.search(info)
+            if m and m.group(1):
+                playlist_ids.setdefault(m.group(1).lower(), m.group(1))
+                playlist_names.setdefault(m.group(1).lower(), info.rsplit(",", 1)[-1].strip())
         log(f"Built {playlist} ({len(lines) // 2} channels, {acct_name}: {msg}; "
             f"{applied} edits applied" + (f", {missing} not matched" if missing else "") + ")")
 
@@ -625,7 +635,15 @@ def main():
     if not a.no_epg:
         log("Building EPG.xml...")
         exact_ids = build_epg(game_chans, vendor,
-                              {i.encode() for i in keep_ids} if TRIM_EPG else None, a.epg_report)
+                              {i.encode() for i in keep_ids} if TRIM_EPG else None, a.epg_report,
+                              playlist_ids)
+        missing = sorted(i for i in keep_ids if i not in exact_ids)
+        EPG_MISSING_REPORT.write_text(
+            "Playlist tvg-ids with no guide listings. Map them in epg_mappings.json.\n\n"
+            + "".join(f"{playlist_ids[i]}\t{playlist_names.get(i, '')}\n" for i in missing),
+            encoding="utf-8")
+        log(f"  {len(keep_ids) - len(missing)} of {len(keep_ids)} playlist tvg-ids have listings; "
+            f"the rest are in {EPG_MISSING_REPORT.relative_to(ROOT)}")
 
     # Copy the guide's exact spelling of each tvg-id into the playlists
     # ("AMC.ca" -> "amc.ca"), so players that match case-sensitively find it.
