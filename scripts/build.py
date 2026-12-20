@@ -44,6 +44,7 @@ from pathlib import Path
 
 import Xtream2m3u as X
 import epg_extra
+import favorites as FAV
 import apply_playlist_config as APC
 
 HERE = Path(__file__).resolve().parent      # scripts/
@@ -78,6 +79,9 @@ EPG_FILE = ROOT / "EPG.xml"
 # Extra guide sources per tvg-id (TVPassport, GitHub guides, renamed WebGrab
 # channels). See epg_extra.py. These replace WebGrab for the channels listed.
 EPG_MAPPINGS_FILE = ROOT / "epg_mappings.json"
+# Per-person favourites, copied into a "#FAVS" group at the top. See favorites.py.
+FAVORITES_FILE = ROOT / "favorites.json"
+FAVORITES_REPORT = WORK / "favorites_report.txt"
 EPG_MISSING_REPORT = WORK / "epg_missing.txt"   # playlist channels with no listings
 STREAM_FORMAT = "ts"               # or "m3u8"
 # Strip "ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"-style decorations from channel and group names in the
@@ -596,6 +600,8 @@ def main():
         X.write_removed_channels_report(str(REMOVED_REPORT), "VPN all playlists", vpn_removed)
 
     edit_bundle = load_edits()
+    favs = FAV.load_favorites(FAVORITES_FILE)
+    fav_report = []
     written, skipped, keep_ids, built = [], [], set(), {}
     playlist_ids, playlist_names = {}, {}   # lower tvg-id -> exact spelling / channel name
     all_playlists = {**PLAYLISTS, **VPN_PLAYLISTS}
@@ -621,6 +627,12 @@ def main():
             APC.apply_playlist_rules(lines, playlist)   # re-check after edits move groups
         if CLEAN_NAMES:
             clean_display(lines)
+        person = FAV.person_for(playlist, favs)
+        if person:
+            lines, rep = FAV.add_favorites(lines, favs[person])
+            fav_report.append(FAV.format_report(playlist, rep))
+            found = sum(1 for _, title, _ in rep if title)
+            log(f"  {playlist}: {found} of {len(rep)} favourites found")
         built[playlist] = lines
         keep_ids |= {i.lower() for i in TVG_ID_RE.findall("\n".join(lines[0::2])) if i}
         for info in lines[0::2]:
@@ -630,6 +642,9 @@ def main():
                 playlist_names.setdefault(m.group(1).lower(), info.rsplit(",", 1)[-1].strip())
         log(f"Built {playlist} ({len(lines) // 2} channels, {acct_name}: {msg}; "
             f"{applied} edits applied" + (f", {missing} not matched" if missing else "") + ")")
+
+    if fav_report:
+        write_text(FAVORITES_REPORT, "\n".join(fav_report))
 
     exact_ids = {}
     if not a.no_epg:
