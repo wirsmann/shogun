@@ -19,7 +19,8 @@ Names are matched loosely: case, punctuation and source prefixes such as
 "AT&T:" or "PRIME:" are ignored, and "East", "TV" and "HD" are optional
 ("FX East" finds "FX", "Fuse TV" finds "FUSE"). Write "West" when you want
 the West feed. To pick one exact entry, write its full playlist name, e.g.
-"AT&T: FX". When several channels match, the one with a tvg-id (so it has
+"AT&T: FX". To pick from one group, add "@ GROUP", e.g.
+"Game TV @ USA ENTERTAINMENT". When several channels match, the one with a tvg-id (so it has
 a guide) and no source prefix wins. Unmatched names are listed in
 work/favorites_report.txt with close suggestions.
 
@@ -91,6 +92,10 @@ def add_favorites(lines, names):
 
     picked, report, fav_lines = set(), [], []
     for name in names:
+        pool_all = channels
+        if "@" in name:   # "Game TV @ USA ENTERTAINMENT" -> only look in that group
+            name, group = (part.strip() for part in name.rsplit("@", 1))
+            channels = [c for c in pool_all if c[4].casefold() == group.casefold()]
         # An exact title (e.g. "AT&T: FX") picks that entry; otherwise match loosely.
         hits = [c for c in channels if _compact(c[1]) == _compact(name)]
         if not hits or not PREFIX_RE.match(name):
@@ -99,7 +104,9 @@ def add_favorites(lines, names):
         if not hits:
             pool = {PREFIX_RE.sub("", c[1]): None for c in channels}
             report.append((name, None, difflib.get_close_matches(name.upper(), list(pool), 3, 0.5)))
+            channels = pool_all
             continue
+        channels = pool_all
         best = min(hits, key=lambda c: (not c[3], c[2], c[0]))
         if best[0] in picked:
             report.append((name, best[1], "already a favourite"))

@@ -29,6 +29,11 @@ class FavoritesTests(unittest.TestCase):
         new, _ = F.add_favorites(list(LINES), ["AT&T: FX"])
         self.assertEqual(new[1], "http://x/1")
 
+    def test_group_filter(self):
+        new, report = F.add_favorites(list(LINES), ["FX @ USA AT&T", "FUSE @ CANADA ENTERTAINMENT"])
+        self.assertEqual(new[1], "http://x/1")
+        self.assertIsNone(report[1][1])
+
     def test_person_for_vpn_twin(self):
         with tempfile.TemporaryDirectory() as d:
             p = Path(d) / "f.json"
