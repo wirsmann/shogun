@@ -2808,6 +2808,244 @@
       "set": {
         "tvg_id": "QelloConcertsbyStingray.us"
       }
+    },
+    {
+      "id": "WyIiLCJBVCZUOiBJT04g4bS_4bSs4bWCIiwiVVNBIEFUJlQg4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQVQmVDogSU9OIOG0v-G0rOG1giIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "AT&T: ION ᴿᴬᵂ",
+        "group_title": "USA AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "AT&T: ION ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionny.us"
+      }
+    },
+    {
+      "id": "WyIiLCJBVCZUOiBJT04gTVlTVEVSWSDhtL_htKzhtYIiLCJVU0EgQVQmVCDhtL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJBVCZUOiBJT04gTVlTVEVSWSDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "AT&T: ION MYSTERY ᴿᴬᵂ",
+        "group_title": "USA AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "AT&T: ION MYSTERY ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionmystery.us"
+      }
+    },
+    {
+      "id": "WyIiLCJBVCZUOiBJT04gUExVUyDhtL_htKzhtYIiLCJVU0EgQVQmVCDhtL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJBVCZUOiBJT04gUExVUyDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "AT&T: ION PLUS ᴿᴬᵂ",
+        "group_title": "USA AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "AT&T: ION PLUS ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionplus.us"
+      }
+    },
+    {
+      "id": "WyIiLCJQUklNRTogSU9OIOG0v-G0rOG1giIsIlVTQSBQUklNRSDhtL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJQUklNRTogSU9OIOG0v-G0rOG1giIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "PRIME: ION ᴿᴬᵂ",
+        "group_title": "USA PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "PRIME: ION ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionny.us"
+      }
+    },
+    {
+      "id": "WyIiLCJQUklNRTogSU9OIE1ZU1RFUlkg4bS_4bSs4bWCIiwiVVNBIFBSSU1FIOG0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlBSSU1FOiBJT04gTVlTVEVSWSDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "PRIME: ION MYSTERY ᴿᴬᵂ",
+        "group_title": "USA PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "PRIME: ION MYSTERY ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionmystery.us"
+      }
+    },
+    {
+      "id": "WyIiLCJQUklNRTogSU9OIFBMVVMg4bS_4bSs4bWCIiwiVVNBIFBSSU1FIOG0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlBSSU1FOiBJT04gUExVUyDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "PRIME: ION PLUS ᴿᴬᵂ",
+        "group_title": "USA PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "PRIME: ION PLUS ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionplus.us"
+      }
+    },
+    {
+      "id": "WyIiLCJUVUJJOiBJT04g4bS_4bSs4bWCIiwiVVNBIFRVQkkg4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVFVCSTogSU9OIOG0v-G0rOG1giIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "TUBI: ION ᴿᴬᵂ",
+        "group_title": "USA TUBI ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "TUBI: ION ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionny.us"
+      }
+    },
+    {
+      "id": "WyIiLCJUVUJJOiBJT04gTVlTVEVSWSDhtL_htKzhtYIiLCJVU0EgVFVCSSDhtL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJUVUJJOiBJT04gTVlTVEVSWSDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "TUBI: ION MYSTERY ᴿᴬᵂ",
+        "group_title": "USA TUBI ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "TUBI: ION MYSTERY ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionmystery.us"
+      }
+    },
+    {
+      "id": "WyIiLCJUVUJJOiBJT04gUExVUyDhtL_htKzhtYIiLCJVU0EgVFVCSSDhtL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJUVUJJOiBJT04gUExVUyDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "TUBI: ION PLUS ᴿᴬᵂ",
+        "group_title": "USA TUBI ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "TUBI: ION PLUS ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionplus.us"
+      }
+    },
+    {
+      "id": "WyIiLCJJT04g4bS_4bSs4bWCIiwiVVNBIFBFQUNPQ0sg4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiSU9OIOG0v-G0rOG1giIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "ION ᴿᴬᵂ",
+        "group_title": "USA PEACOCK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "ION ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionny.us"
+      }
+    },
+    {
+      "id": "WyIiLCJJT04gTVlTVEVSWSDhtL_htKzhtYIiLCJVU0EgUEVBQ09DSyDhtL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJJT04gTVlTVEVSWSDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "ION MYSTERY ᴿᴬᵂ",
+        "group_title": "USA PEACOCK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "ION MYSTERY ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionmystery.us"
+      }
+    },
+    {
+      "id": "WyIiLCJJT04iLCJVU0EgRU5URVJUQUlOTUVOVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiSU9OIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "ION",
+        "group_title": "USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "ION",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionny.us"
+      }
+    },
+    {
+      "id": "WyIiLCJJT04gTVlTVEVSWSIsIlVTQSBFTlRFUlRBSU5NRU5UIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJJT04gTVlTVEVSWSIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "ION MYSTERY",
+        "group_title": "USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "ION MYSTERY",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionmystery.us"
+      }
+    },
+    {
+      "id": "WyIiLCJJT04gUExVUyIsIlVTQSBFTlRFUlRBSU5NRU5UIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJJT04gUExVUyIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "ION PLUS",
+        "group_title": "USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "ION PLUS",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionplus.us"
+      }
+    },
+    {
+      "id": "WyIiLCJSSzogSU9OIOG0v-G0rOG1giIsIlVTQSBST0tVIOG0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlJLOiBJT04g4bS_4bSs4bWCIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "RK: ION ᴿᴬᵂ",
+        "group_title": "USA ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "RK: ION ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionny.us"
+      }
+    },
+    {
+      "id": "WyIiLCJSSzogSU9OIE1ZU1RFUlkg4bS_4bSs4bWCIiwiVVNBIFJPS1Ug4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiUks6IElPTiBNWVNURVJZIOG0v-G0rOG1giIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "RK: ION MYSTERY ᴿᴬᵂ",
+        "group_title": "USA ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "RK: ION MYSTERY ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionmystery.us"
+      }
+    },
+    {
+      "id": "WyIiLCJSSzogSU9OIFBMVVMg4bS_4bSs4bWCIiwiVVNBIFJPS1Ug4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiUks6IElPTiBQTFVTIOG0v-G0rOG1giIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "RK: ION PLUS ᴿᴬᵂ",
+        "group_title": "USA ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "RK: ION PLUS ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ionplus.us"
+      }
     }
   ]
 }
