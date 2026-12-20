@@ -2780,6 +2780,34 @@
       },
       "set": {},
       "remove": true
+    },
+    {
+      "id": "WyIiLCJBVCZUOiBRRUxMTyBDT05DRVJUUyBCWSBTVElOR1JBWSDhtL_htKzhtYIiLCJVU0EgQVQmVCDhtL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJBVCZUOiBRRUxMTyBDT05DRVJUUyBCWSBTVElOR1JBWSDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "AT&T: QELLO CONCERTS BY STINGRAY ᴿᴬᵂ",
+        "group_title": "USA AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "AT&T: QELLO CONCERTS BY STINGRAY ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "QelloConcertsbyStingray.us"
+      }
+    },
+    {
+      "id": "WyIiLCJQUklNRTogUUVMTE8gQ09OQ0VSVFMgQlkgU1RJTkdSQVkg4bS_4bSs4bWCIiwiVVNBIFBSSU1FIOG0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlBSSU1FOiBRRUxMTyBDT05DRVJUUyBCWSBTVElOR1JBWSDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "PRIME: QELLO CONCERTS BY STINGRAY ᴿᴬᵂ",
+        "group_title": "USA PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "PRIME: QELLO CONCERTS BY STINGRAY ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "QelloConcertsbyStingray.us"
+      }
     }
   ]
 }
