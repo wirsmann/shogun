@@ -6,11 +6,13 @@ favorites.json (repo root) lists channel names per person:
     {
       "wes":  ["Adult Swim", "CP24", "TBS West"],
       "mom":  ["CTV Kitchener"],
-      "josh": ["FX"]
+      "josh": ["FX"],
+      "test": "wes"
     }
 
 A person's list applies to their playlist and its VPN twin (wes -> wes.m3u
-and wesv.m3u). Each favourite is COPIED into the group "#FAVS" at the top of
+and wesv.m3u). A name instead of a list ("test": "wes") reuses that
+person's list. Each favourite is COPIED into the group "#FAVS" at the top of
 the playlist, in the order listed; the channel also stays in its own group.
 
 Names are matched loosely: case, punctuation and source prefixes such as
@@ -39,9 +41,14 @@ def load_favorites(path):
     path = Path(path)
     if not path.exists():
         return {}
-    data = json.loads(path.read_text(encoding="utf-8-sig"))
-    return {k.casefold(): [n for n in v if isinstance(n, str) and n.strip()]
-            for k, v in data.items() if isinstance(v, list)}
+    data = {k.casefold(): v for k, v in json.loads(path.read_text(encoding="utf-8-sig")).items()}
+    result = {k: [n for n in v if isinstance(n, str) and n.strip()]
+              for k, v in data.items() if isinstance(v, list)}
+    # "test": "wes" -> test uses wes's list
+    for k, v in data.items():
+        if isinstance(v, str) and v.casefold() in result:
+            result[k] = result[v.casefold()]
+    return result
 
 
 def person_for(playlist_name, favorites):

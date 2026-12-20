@@ -32,11 +32,13 @@ class FavoritesTests(unittest.TestCase):
     def test_person_for_vpn_twin(self):
         with tempfile.TemporaryDirectory() as d:
             p = Path(d) / "f.json"
-            p.write_text(json.dumps({"Wes": ["FX"], "mom": []}), encoding="utf-8")
+            p.write_text(json.dumps({"Wes": ["FX"], "mom": [], "test": "wes"}), encoding="utf-8")
             favs = F.load_favorites(p)
         self.assertEqual(F.person_for("wesv.m3u", favs), "wes")
         self.assertEqual(F.person_for("mom.m3u", favs), "mom")
         self.assertIsNone(F.person_for("tom.m3u", favs))
+        self.assertEqual(F.person_for("testv.m3u", favs), "test")
+        self.assertEqual(favs["test"], ["FX"])
 
 
 if __name__ == "__main__":
