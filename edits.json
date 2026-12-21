@@ -3228,6 +3228,20 @@
       "set": {
         "tvg_id": "CartoonNetwork.us"
       }
+    },
+    {
+      "id": "WyJBZHVsdFN3aW0udXMiLCJBRFVMVCBTV0lNIiwiVVNBIEVOVEVSVEFJTk1FTlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkFEVUxUIFNXSU0iLCIiLDBd",
+      "match": {
+        "tvg_id": "AdultSwim.us",
+        "tvg_name": "ADULT SWIM",
+        "group_title": "USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "ADULT SWIM",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "CartoonNetwork.us"
+      }
     }
   ]
 }
