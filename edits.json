@@ -3340,7 +3340,8 @@
         "occurrence": 0
       },
       "set": {
-        "tvg_id": "my38wsbk.us"
+        "tvg_id": "my38wsbk.us",
+        "group_title": "USA LOCALS"
       }
     }
   ]
