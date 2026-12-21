@@ -3060,6 +3060,34 @@
       "set": {
         "tvg_id": "ahc.ca"
       }
+    },
+    {
+      "id": "WyIiLCJBVCZUOiBBTUVSSUNBTiBIRVJPRVMgQ0hBTk5FTCDhtL_htKzhtYIiLCJVU0EgQVQmVCDhtL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJBVCZUOiBBTUVSSUNBTiBIRVJPRVMgQ0hBTk5FTCDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "AT&T: AMERICAN HEROES CHANNEL ᴿᴬᵂ",
+        "group_title": "USA AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "AT&T: AMERICAN HEROES CHANNEL ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ahc.ca"
+      }
+    },
+    {
+      "id": "WyIiLCJUVjogQU1FUklDQU4gSEVST0VTIOG0v-G0rOG1giIsIlVTQSBUViDhtL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJUVjogQU1FUklDQU4gSEVST0VTIOG0v-G0rOG1giIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "TV: AMERICAN HEROES ᴿᴬᵂ",
+        "group_title": "USA TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "TV: AMERICAN HEROES ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ahc.ca"
+      }
     }
   ]
 }
