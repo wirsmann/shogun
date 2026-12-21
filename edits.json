@@ -3200,6 +3200,20 @@
       "set": {
         "tvg_id": "FuseTV.us"
       }
+    },
+    {
+      "id": "WyJGcmVlZm9ybS51cyIsIkZSRUVGT1JNIEVBU1QiLCJVU0EgRU5URVJUQUlOTUVOVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiRlJFRUZPUk0gRUFTVCIsIiIsMF0",
+      "match": {
+        "tvg_id": "Freeform.us",
+        "tvg_name": "FREEFORM EAST",
+        "group_title": "USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "FREEFORM EAST",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "FreeformEast.us"
+      }
     }
   ]
 }
