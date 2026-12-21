@@ -175,7 +175,7 @@ class ChannelNameRemovalTests(unittest.TestCase):
         examples = (
             ("ADDIK TV", "ADDIK TV"),
             ("PRIME: ADDIK TV HD", "ADDIK TV"),
-            ("ZEE TV CANADA", "ZEE TV CANADA"),
+            ("ZEE TV CANADA", "ZEE TV"),
             ("CHANNEL TVA HD", "TVA"),
             ("AWARDS", None),
             ("CTV", None),

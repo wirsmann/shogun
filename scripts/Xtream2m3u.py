@@ -517,7 +517,7 @@ CHANNEL_NAME_REMOVAL_TERMS = (
     "ICI MONTREAL", "ICI RDI", "ICI VANCOUVER", "LCN", "MIRACLE", "PRISE 2",
     "RDS", "SERIES", "TELE QUEBEC", "TELE TOON FRENCH", "TELEMAGINO", "TFO",
     "TSC", "TV5 QUEBEC", "TVA", "UNIS TV", "UNIVISION", "VIE", "VRAK TV",
-    "VTM", "YOOPA", "Z TELE", "ZEE TV CANADA",
+    "VTM", "YOOPA", "Z TELE", "ZEE TV",
     # Religious (Vision TV), Spanish novela and rural (RFD-TV) channels
     "VISION", "PASIONES", "RFD TV", "RFD-TV",
 )
@@ -528,6 +528,8 @@ CHANNEL_NAME_REMOVAL_EXCEPTIONS = frozenset()
 # CHANNEL_NAME_REMOVAL_TERMS (e.g. "MAX" would also catch "HBO MAX ORIGINAL 1").
 CHANNEL_EXACT_REMOVALS = {
     "MAX": ("CA|",),   # Quebec French-language channel (formerly MusiMax)
+    # Broken Movie Network copies; the working ones are "CRAVE n / TMN n"
+    "TMN 1": ("",), "TMN 2": ("",), "TMN 3": ("",),
 }
 
 
