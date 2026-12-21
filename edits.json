@@ -3272,6 +3272,76 @@
         "tvg_id": "BBCWorld.ca",
         "group_title": "CANADA NEWS"
       }
+    },
+    {
+      "id": "WyIiLCJGT1ggRUFTVCIsIkNBTkFEQSBFTlRFUlRBSU5NRU5UIiwiRk9YIEVBU1QiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "FOX EAST",
+        "group_title": "CANADA ENTERTAINMENT",
+        "title": "FOX EAST",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "WUTV.us"
+      }
+    },
+    {
+      "id": "WyIiLCJOQkMgRUFTVCIsIkNBTkFEQSBFTlRFUlRBSU5NRU5UIiwiTkJDIEVBU1QiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "NBC EAST",
+        "group_title": "CANADA ENTERTAINMENT",
+        "title": "NBC EAST",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "nbc2wgrz.us"
+      }
+    },
+    {
+      "id": "WyIiLCJOQkMgV0VTVCIsIkNBTkFEQSBFTlRFUlRBSU5NRU5UIiwiTkJDIFdFU1QiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "NBC WEST",
+        "group_title": "CANADA ENTERTAINMENT",
+        "title": "NBC WEST",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "nbcking.us"
+      }
+    },
+    {
+      "id": "WyIiLCJPTkUiLCJDQU5BREEgRU5URVJUQUlOTUVOVCIsIk9ORSIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "ONE",
+        "group_title": "CANADA ENTERTAINMENT",
+        "title": "ONE",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "onetv.ca"
+      }
+    },
+    {
+      "id": "WyIiLCJXU0JLIiwiQ0FOQURBIEVOVEVSVEFJTk1FTlQiLCJXU0JLIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "WSBK",
+        "group_title": "CANADA ENTERTAINMENT",
+        "title": "WSBK",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "my38wsbk.us"
+      }
     }
   ]
 }
