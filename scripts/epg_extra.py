@@ -41,6 +41,10 @@ GITHUB_EPGS = {
     "epg6": "https://github.com/ferteque/Curated-M3U-Repository/raw/refs/heads/main/epg6.xml.gz",
 }
 UA = "Mozilla/5.0"
+# Keep EPG.xml small (GitHub rejects files over 100 MB): only these programme
+# details are copied from the GitHub guides, and finished programmes are dropped.
+KEEP_TAGS = {"title", "sub-title", "desc", "category", "episode-num", "new", "live",
+             "previously-shown", "date"}
 
 
 def _noop(msg):
@@ -80,12 +84,14 @@ def _xmltv_time(value):
     return datetime.strptime(value, "%Y%m%d%H%M%S %z")
 
 
-def read_xmltv(source, wanted):
+def read_xmltv(source, wanted, trim=False):
     """Stream XMLTV (path or bytes) and keep only the wanted channels.
 
     wanted: {lower source channel id: [output ids]}.
     Returns ({out id: <channel>}, {out id: [<programme>, ...]}).
+    trim=True drops finished programmes and details not in KEEP_TAGS.
     """
+    now = datetime.now(timezone.utc)
     channels, programmes, seen = {}, {}, set()
     if isinstance(source, (bytes, bytearray)):
         f = io.BytesIO(gzip.decompress(source) if source[:2] == b"\x1f\x8b" else source)
@@ -116,7 +122,13 @@ def read_xmltv(source, wanted):
                     good = bool(start and title) and (not stop or _xmltv_time(stop) > _xmltv_time(start))
                 except ValueError:
                     good = False
+                if good and trim and _xmltv_time(stop or start) < now:
+                    good = False
                 if good:
+                    if trim:
+                        for child in list(elem):
+                            if child.tag not in KEEP_TAGS:
+                                elem.remove(child)
                     for out in out_ids:
                         key = (out, start[:14])
                         if key not in seen:
@@ -270,7 +282,7 @@ def build_supplement(playlist_ids, mappings_file, webgrab_blobs, cache_dir, log=
     if wanted:
         for path in github_guides(cache_dir, log):
             try:
-                chans, progs = read_xmltv(path, wanted)
+                chans, progs = read_xmltv(path, wanted, trim=True)
             except Exception as e:
                 log(f"    could not read {path.name}: {e}")
                 continue

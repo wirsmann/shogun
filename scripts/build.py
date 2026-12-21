@@ -45,6 +45,7 @@ from pathlib import Path
 import Xtream2m3u as X
 import epg_extra
 import favorites as FAV
+import auto_ids
 import apply_playlist_config as APC
 
 HERE = Path(__file__).resolve().parent      # scripts/
@@ -81,6 +82,8 @@ EPG_FILE = ROOT / "EPG.xml"
 EPG_MAPPINGS_FILE = ROOT / "epg_mappings.json"
 # Per-person favourites, copied into a "#FAVS" group at the top. See favorites.py.
 FAVORITES_FILE = ROOT / "favorites.json"
+# Channel name -> tvg-id for channels the provider leaves blank. See auto_ids.py.
+TVG_IDS_FILE = ROOT / "tvg_ids.json"
 FAVORITES_REPORT = WORK / "favorites_report.txt"
 EPG_MISSING_REPORT = WORK / "epg_missing.txt"   # playlist channels with no listings
 STREAM_FORMAT = "ts"               # or "m3u8"
@@ -602,6 +605,7 @@ def main():
 
     edit_bundle = load_edits()
     favs = FAV.load_favorites(FAVORITES_FILE)
+    tvg_table = auto_ids.load(TVG_IDS_FILE)
     fav_report = []
     written, skipped, keep_ids, built = [], [], set(), {}
     playlist_ids, playlist_names = {}, {}   # lower tvg-id -> exact spelling / channel name
@@ -624,6 +628,7 @@ def main():
         source_entries = vpn_entries if playlist in VPN_PLAYLISTS else entries
         lines = render(source_entries, accounts[key], playlist)
         applied, missing = apply_edits(lines, edit_bundle, playlist)
+        auto_filled = auto_ids.apply(lines, tvg_table)
         if playlist.casefold() in X.AGGRESSIVE_FILTER_PLAYLISTS:
             APC.apply_playlist_rules(lines, playlist)   # re-check after edits move groups
         if CLEAN_NAMES:
@@ -642,7 +647,8 @@ def main():
                 playlist_ids.setdefault(m.group(1).lower(), m.group(1))
                 playlist_names.setdefault(m.group(1).lower(), info.rsplit(",", 1)[-1].strip())
         log(f"Built {playlist} ({len(lines) // 2} channels, {acct_name}: {msg}; "
-            f"{applied} edits applied" + (f", {missing} not matched" if missing else "") + ")")
+            f"{applied} edits applied" + (f", {missing} not matched" if missing else "")
+            + (f", {auto_filled} tvg-ids filled by name" if auto_filled else "") + ")")
 
     if fav_report:
         write_text(FAVORITES_REPORT, "\n".join(fav_report))
