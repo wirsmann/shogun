@@ -3242,6 +3242,36 @@
       "set": {
         "tvg_id": "CartoonNetwork.us"
       }
+    },
+    {
+      "id": "WyIiLCJCQkMgQ0FOQURBIiwiQ0FOQURBIEVOVEVSVEFJTk1FTlQiLCJCQkMgQ0FOQURBIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "BBC CANADA",
+        "group_title": "CANADA ENTERTAINMENT",
+        "title": "BBC CANADA",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "BBCWorld.ca",
+        "group_title": "CANADA NEWS"
+      }
+    },
+    {
+      "id": "WyIiLCJCQkMgQ0FOQURBIiwiQ0FOQURBIEVOVEVSVEFJTk1FTlQiLCJCQkMgQ0FOQURBIiwiIiwxXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "BBC CANADA",
+        "group_title": "CANADA ENTERTAINMENT",
+        "title": "BBC CANADA",
+        "epg_source": "",
+        "occurrence": 1
+      },
+      "set": {
+        "tvg_id": "BBCWorld.ca",
+        "group_title": "CANADA NEWS"
+      }
     }
   ]
 }
