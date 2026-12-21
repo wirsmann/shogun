@@ -92,10 +92,9 @@ class HiddenGroupTests(unittest.TestCase):
             "testv.m3u": "Mainv",
             "joshv.m3u": "Joshv",
             "momv.m3u": "Momv",
-            "tomv.m3u": "Tomv",
         })
         for playlist in build.VPN_PLAYLISTS:
-            if playlist in ("joshv.m3u", "momv.m3u", "testv.m3u", "tomv.m3u"):
+            if playlist in ("joshv.m3u", "momv.m3u", "testv.m3u"):
                 self.assertIn(playlist, Xtream2m3u.AGGRESSIVE_FILTER_PLAYLISTS)
     def test_hides_matching_group_substrings_case_insensitively(self):
         group = "USA TELEMUNDO NETWORK ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ"

@@ -551,8 +551,8 @@ CHANNEL_NAME_REMOVAL_PATTERNS = tuple(
 
 # Additional group filters for these playlists only. Update these lists as needed.
 AGGRESSIVE_FILTER_PLAYLISTS = frozenset((
-    "josh.m3u", "mom.m3u", "test.m3u", "tom.m3u",
-    "joshv.m3u", "momv.m3u", "testv.m3u", "tomv.m3u",
+    "josh.m3u", "mom.m3u", "test.m3u",
+    "joshv.m3u", "momv.m3u", "testv.m3u",
 ))
 AGGRESSIVE_FILTER_HIDDEN_GROUP_SUBSTRINGS = (
     "CANADA CBC",

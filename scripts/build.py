@@ -54,21 +54,19 @@ WORK = ROOT / "work"                        # caches and reports, not pushed to 
 
 # ------------------------------------------------------------------ settings
 # playlist file -> account Name in accounts.csv.
-# josh/mom/test/tom get the extra group filters because they are listed in
+# josh/mom/test get the extra group filters because they are listed in
 # AGGRESSIVE_FILTER_PLAYLISTS in Xtream2m3u.py; wes.m3u does not.
 PLAYLISTS = {
     "wes.m3u": "Main",
     "test.m3u": "Main",
     "josh.m3u": "Josh",
     "mom.m3u": "Mom",
-    "tom.m3u": "Tom",
 }
 VPN_PLAYLISTS = {
     "wesv.m3u": "Mainv",
     "testv.m3u": "Mainv",
     "joshv.m3u": "Joshv",
     "momv.m3u": "Momv",
-    "tomv.m3u": "Tomv",
 }
 MAIN_ACCOUNT = "Main"
 BASELINE = "strong.m3u"            # unedited Main playlist; set to None to stop writing it
