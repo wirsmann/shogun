@@ -518,8 +518,8 @@ CHANNEL_NAME_REMOVAL_TERMS = (
     "RDS", "SERIES", "TELE QUEBEC", "TELE TOON FRENCH", "TELEMAGINO", "TFO",
     "TSC", "TV5 QUEBEC", "TVA", "UNIS TV", "UNIVISION", "VIE", "VRAK TV",
     "VTM", "YOOPA", "Z TELE", "ZEE TV CANADA",
-    # Religious (Vision TV) and Spanish novela channels
-    "VISION", "PASIONES",
+    # Religious (Vision TV), Spanish novela and rural (RFD-TV) channels
+    "VISION", "PASIONES", "RFD TV", "RFD-TV",
 )
 CHANNEL_NAME_REMOVAL_EXCEPTIONS = frozenset()
 
