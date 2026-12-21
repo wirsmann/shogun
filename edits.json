@@ -3158,6 +3158,20 @@
       "set": {
         "tvg_id": "TBS(Pacific).us"
       }
+    },
+    {
+      "id": "WyJIYWxsbWFyay51cyIsIkhBTExNQVJLIE0gJiBNIiwiVVNBIE1PVklFUyDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiSEFMTE1BUksgTSAmIE0iLCIiLDBd",
+      "match": {
+        "tvg_id": "Hallmark.us",
+        "tvg_name": "HALLMARK M & M",
+        "group_title": "USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "HALLMARK M & M",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "HallmarkMoviesMysteries.us"
+      }
     }
   ]
 }

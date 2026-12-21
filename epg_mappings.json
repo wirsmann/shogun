@@ -454,7 +454,7 @@
   "hallmarkchannel.us": "externalepg",
   "hallmarkdrama.us": "externalepg",
   "HallmarkFamily.us": "externalepg",
-  "HallmarkMoviesMysteries.us": "externalepg:hallmarkmystery.us",
+  "HallmarkMoviesMysteries.us": "externalepg",
   "hallmarkmystery.us": "externalepg",
   "HallmarkMysteryPacific.us": "externalepg",
   "HauntTV.us": "externalepg",
@@ -1706,5 +1706,6 @@
   "YESNetwork.us": "externalepg:yesnetwork.us",
   "yugioh.us": "externalepg",
   "yurview.us": "externalepg",
-  "zenlifebystingray.us": "externalepg"
+  "zenlifebystingray.us": "externalepg",
+  "HallmarkMoviesAndMore.us": "externalepg:hallmarkmovies&more.us"
 }
