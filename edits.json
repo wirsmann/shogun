@@ -3046,6 +3046,20 @@
       "set": {
         "tvg_id": "ionplus.us"
       }
+    },
+    {
+      "id": "WyIiLCJBSEMiLCJDQU5BREEgRE9DVU1FTlRBUlkiLCJBSEMiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "AHC",
+        "group_title": "CANADA DOCUMENTARY",
+        "title": "AHC",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "ahc.ca"
+      }
     }
   ]
 }
