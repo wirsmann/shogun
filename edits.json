@@ -3172,6 +3172,20 @@
       "set": {
         "tvg_id": "HallmarkMoviesMysteries.us"
       }
+    },
+    {
+      "id": "WyJIQk9GYW1pbHkudXMiLCJIQk8gRkFNSUxZIiwiVVNBIE1PVklFUyDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiSEJPIEZBTUlMWSIsIiIsMF0",
+      "match": {
+        "tvg_id": "HBOFamily.us",
+        "tvg_name": "HBO FAMILY",
+        "group_title": "USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "HBO FAMILY",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "Nickelodeon.us"
+      }
     }
   ]
 }
