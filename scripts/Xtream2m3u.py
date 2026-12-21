@@ -518,6 +518,8 @@ CHANNEL_NAME_REMOVAL_TERMS = (
     "RDS", "SERIES", "TELE QUEBEC", "TELE TOON FRENCH", "TELEMAGINO", "TFO",
     "TSC", "TV5 QUEBEC", "TVA", "UNIS TV", "UNIVISION", "VIE", "VRAK TV",
     "VTM", "YOOPA", "Z TELE", "ZEE TV CANADA",
+    # Religious (Vision TV) and Spanish novela channels
+    "VISION", "PASIONES",
 )
 CHANNEL_NAME_REMOVAL_EXCEPTIONS = frozenset()
 
@@ -700,7 +702,7 @@ CHANNEL_GROUP_MOVES = {
     # (CANADA ENTERTAINMENT / USA ENTERTAINMENT) wherever the provider filed them.
     "General": ("LIFETIME", "ABC SPARK", "FOX SOUL", "FX", "FXX", "SHOWCASE", "ADULT SWIM",
                 "CTV DRAMA", "CTV COMEDY", "CTV SCIFI", "SPIKE", "FETV", "START TV",
-                "VISION", "INSP", "BYU TV"),
+                "INSP", "BYU TV"),
     "Lifestyle": ("HGTV", "FOOD NETWORK", "COOKING", "THE COOKING CHANNEL", "DIY", "TLC",
                   "TRAVEL", "W NETWORK", "W-NETWORK", "SLICE", "GUSTO", "MAKEFUL",
                   "COTTAGE LIFE", "CTV LIFE", "DTOUR", "MAGNOLIA", "TASTEMADE", "FASHION ONE",
@@ -1160,7 +1162,7 @@ def main():
             continue
         if is_separator(name):
             continue
-        if not a.all and foreign_name(name):  # "FR: ...", "IT| ..." etc.
+        if not a.all and (foreign_name(name) or foreign_name(tidy_name(name))):  # "FR: ...", "IT| ..." etc.
             foreign += 1
             continue
         if not keep_live(group) and not (a.keep_adult and is_adult(group)):

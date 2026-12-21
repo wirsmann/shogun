@@ -171,7 +171,8 @@ def build_baseline(cats, live):
             removed.append((name, group, rule))
             continue
         if (X.hidden_group(group, BASELINE) or X.is_adult(group) or X.is_separator(name)
-                or X.foreign_name(name) or X.excluded(group, EXCLUDE)
+                or X.foreign_name(name) or X.foreign_name(X.tidy_name(name))
+                or X.excluded(group, EXCLUDE)
                 or X.is_french_canada(group)):
             continue
         if not (X.country_of(group, COUNTRIES) or (KEEP_SPORTS and X.is_sports(group))):
