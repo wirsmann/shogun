@@ -2655,7 +2655,7 @@
         "occurrence": 0
       },
       "set": {
-        "tvg_id": "abcspark.ca",
+        "tvg_id": "WCBS.us",
         "epg_source": "segment-nkkh9f"
       }
     },
@@ -3213,20 +3213,6 @@
       },
       "set": {
         "tvg_id": "FreeformEast.us"
-      }
-    },
-    {
-      "id": "WyJBQkNTcGFyay5jYSIsIkFCQyBTUEFSSyIsIkNBTkFEQSBFTlRFUlRBSU5NRU5UIiwiQUJDIFNQQVJLIiwiIiwwXQ",
-      "match": {
-        "tvg_id": "ABCSpark.ca",
-        "tvg_name": "ABC SPARK",
-        "group_title": "CANADA ENTERTAINMENT",
-        "title": "ABC SPARK",
-        "epg_source": "",
-        "occurrence": 0
-      },
-      "set": {
-        "tvg_id": "WCBS.us"
       }
     }
   ]
