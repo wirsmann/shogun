@@ -3186,6 +3186,20 @@
       "set": {
         "tvg_id": "Nickelodeon.us"
       }
+    },
+    {
+      "id": "WyIwMVRWLmZyIiwiRlVTRSBNVVNJQyIsIlVTQSBNVVNJQyIsIkZVU0UgTVVTSUMiLCIiLDBd",
+      "match": {
+        "tvg_id": "01TV.fr",
+        "tvg_name": "FUSE MUSIC",
+        "group_title": "USA MUSIC",
+        "title": "FUSE MUSIC",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "FuseTV.us"
+      }
     }
   ]
 }
