@@ -3340,8 +3340,21 @@
         "occurrence": 0
       },
       "set": {
-        "tvg_id": "my38wsbk.us",
-        "group_title": "USA LOCALS"
+        "tvg_id": "my38wsbk.us"
+      }
+    },
+    {
+      "id": "WyJXQloudXMiLCJDQlMgKFdTQkspIEJPU1RPTiIsIlVTQSBDQlMg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNCUyAoV1NCSykgQk9TVE9OIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "WBZ.us",
+        "tvg_name": "CBS (WSBK) BOSTON",
+        "group_title": "USA CBS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "CBS (WSBK) BOSTON",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "my38wsbk.us"
       }
     }
   ]

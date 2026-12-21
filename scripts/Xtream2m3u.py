@@ -841,7 +841,7 @@ USA_LOCALS_CALL_SIGNS = (
     "WLS", "WBBM", "WFLD", "WMAQ", "WGN",               # Chicago
     "KABC", "KCBS", "KTTV", "KNBC", "KTLA",             # Los Angeles
     "KOMO", "KIRO", "KCPQ", "KING", "KSTW",             # Seattle
-    "KGNS",                                             # Laredo (Wes asked)
+    "KGNS", "WSBK",                                     # Laredo, Boston (Wes asked)
 )
 USA_LOCALS_OTHER_NAMES = ("ABC (EAST)", "CBS", "CW", "CW PIX 11")   # national feeds
 USA_LOCALS_SKIP_WORDS = ("NEWS", "SPORTS", "SPORT", "GOLF", "WEATHER")
