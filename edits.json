@@ -3088,6 +3088,76 @@
       "set": {
         "tvg_id": "ahc.ca"
       }
+    },
+    {
+      "id": "WyIiLCJBVCZUOiBUQlMg4bS_4bSs4bWCIiwiVVNBIEFUJlQg4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQVQmVDogVEJTIOG0v-G0rOG1giIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "AT&T: TBS ᴿᴬᵂ",
+        "group_title": "USA AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "AT&T: TBS ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "tbs.us"
+      }
+    },
+    {
+      "id": "WyIiLCJUVjogVEJTIOG0v-G0rOG1giIsIlVTQSBUViDhtL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJUVjogVEJTIOG0v-G0rOG1giIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "TV: TBS ᴿᴬᵂ",
+        "group_title": "USA TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "TV: TBS ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "tbs.us"
+      }
+    },
+    {
+      "id": "WyIiLCJUQlMiLCJVU0EgRU5URVJUQUlOTUVOVCDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiVEJTIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "TBS",
+        "group_title": "USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "TBS",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "tbs.us"
+      }
+    },
+    {
+      "id": "WyIiLCJUVjogVEJTIFdFU1Qg4bS_4bSs4bWCIiwiVVNBIFRWIOG0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRWOiBUQlMgV0VTVCDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "TV: TBS WEST ᴿᴬᵂ",
+        "group_title": "USA TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "TV: TBS WEST ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "TBS(Pacific).us"
+      }
+    },
+    {
+      "id": "WyIiLCJUQlMgV0VTVCIsIlVTQSBFTlRFUlRBSU5NRU5UIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJUQlMgV0VTVCIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "TBS WEST",
+        "group_title": "USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "TBS WEST",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "TBS(Pacific).us"
+      }
     }
   ]
 }
