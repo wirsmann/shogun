@@ -3214,6 +3214,20 @@
       "set": {
         "tvg_id": "FreeformEast.us"
       }
+    },
+    {
+      "id": "WyJBZHVsdFN3aW0uY2EiLCJBRFVMVCBTV0lNIiwiQ0FOQURBIEVOVEVSVEFJTk1FTlQiLCJBRFVMVCBTV0lNIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "AdultSwim.ca",
+        "tvg_name": "ADULT SWIM",
+        "group_title": "CANADA ENTERTAINMENT",
+        "title": "ADULT SWIM",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "CartoonNetwork.us"
+      }
     }
   ]
 }
