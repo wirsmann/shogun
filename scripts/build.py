@@ -7,9 +7,10 @@ build.py - one run builds every playlist and the combined TV guide.
     python scripts/build.py --epg-report    also write work/WebGrabDuplicates.csv
 
 How it works
-  1. Log in with the Main account and download the live channel list ONCE.
-     All accounts are on the same server with the same catalogue, so the
-     other playlists reuse that download and only swap in their own login.
+  1. Download the live channel list ONCE, from the Main account (Mainv only
+     if Main fails). Every account has the same catalogue and stream ids, so
+     all playlists, VPN ones included, reuse that download and only swap in
+     their own server and login. No other account is contacted.
   2. Filter it into the baseline (strong.m3u, unedited).
   3. For each playlist in PLAYLISTS: apply the extra "family" filters if the
      name is in Xtream2m3u.AGGRESSIVE_FILTER_PLAYLISTS, apply edits.json,
@@ -145,18 +146,6 @@ def api_retry(base, user, pw, action=None, tries=3, **extra):
             if attempt == tries - 1:
                 raise
             time.sleep(3 * (attempt + 1))
-
-
-def check_login(acct):
-    """Returns (ok, message). One small API call."""
-    try:
-        info = api_retry(acct["server"], acct["user"], acct["pw"])
-    except Exception as e:
-        return False, f"couldn't reach server ({e})"
-    ui = info.get("user_info", {}) if isinstance(info, dict) else {}
-    if str(ui.get("auth")) != "1":
-        return False, "login failed"
-    return True, f"{ui.get('status')}, expires {X.format_expiry(ui.get('exp_date'))}"
 
 
 # ------------------------------------------------------------------ playlists
@@ -533,73 +522,44 @@ def main():
         sys.exit(f"accounts.csv needs a '{MAIN_ACCOUNT}' row.")
     vpn_main_acct = accounts.get("mainv")
 
-    # Log every needed account in at once; start the vendor guide download early.
-    needed = (
-        {p for p in (PLAYLISTS.values())}
-        | {p for p in (VPN_PLAYLISTS.values())}
-        | {MAIN_ACCOUNT}
-    )
-    needed = {name.casefold() for name in needed}
+    # Every account sees the same channel list (same stream ids, only the server
+    # and login differ), so download it once from Main and render every playlist
+    # from it. Mainv is only contacted if Main fails.
     pool = concurrent.futures.ThreadPoolExecutor(8)
-    logins = {}
-    for key in needed:
-        if key in accounts:
-            logins[key] = pool.submit(check_login, accounts[key])
-    ok, msg = logins[MAIN_ACCOUNT.casefold()].result()
-    log(f"{MAIN_ACCOUNT}: {msg}")
-    vpn_ok = False
-    vpn_msg = ""
-    if vpn_main_acct:
-        vpn_ok, vpn_msg = logins["mainv"].result()
-        log(f"Mainv: {vpn_msg}")
-    if not ok and not vpn_ok:
-        sys.exit("Main and Mainv account logins failed - nothing built.")
-
-    vendor_acct = main_acct if ok else vpn_main_acct
-    vendor = pool.submit(download_vendor_epg, vendor_acct) if (USE_VENDOR_EPG and not a.no_epg) else None
-
-    entries = None
-    removed = []
-    game_chans = []
-    if ok:
-        cats_f = pool.submit(X.cat_map, main_acct["server"], main_acct["user"], main_acct["pw"],
+    source_acct, entries, removed, game_chans = None, None, [], []
+    for name, acct in ((MAIN_ACCOUNT, main_acct), ("Mainv", vpn_main_acct)):
+        if not acct:
+            continue
+        cats_f = pool.submit(X.cat_map, acct["server"], acct["user"], acct["pw"],
                              "get_live_categories")
-        live_f = pool.submit(api_retry, main_acct["server"], main_acct["user"], main_acct["pw"],
+        live_f = pool.submit(api_retry, acct["server"], acct["user"], acct["pw"],
                              "get_live_streams")
-        cats, live = cats_f.result(), live_f.result() or []
+        try:
+            cats, live = cats_f.result(), live_f.result() or []
+        except Exception as e:
+            log(f"{name}: couldn't download the channel list ({e})")
+            continue
         if cats and live:
             entries, removed, game_chans = build_baseline(cats, live)
-            log(f"Baseline: kept {len(entries)} of {len(live)} live channels "
+            source_acct = acct
+            log(f"Channel list from {name}: kept {len(entries)} of {len(live)} live channels "
                 f"({time.time() - t0:.1f}s)")
-            if BASELINE:
-                write_playlist(ROOT / BASELINE, render(entries, main_acct, None))
-                log(f"Saved {BASELINE} (unedited baseline)")
-        else:
-            log("Baseline: server returned no live categories/channels")
+            break
+        log(f"{name}: server returned no live categories/channels")
+    if entries is None:
+        sys.exit("Couldn't get the channel list from Main or Mainv - nothing built.")
 
-    vpn_entries = None
-    vpn_removed = []
-    vpn_game_chans = []
-    if vpn_main_acct and vpn_ok:
-        vpn_cats_f = pool.submit(X.cat_map, vpn_main_acct["server"], vpn_main_acct["user"],
-                                 vpn_main_acct["pw"], "get_live_categories")
-        vpn_live_f = pool.submit(api_retry, vpn_main_acct["server"], vpn_main_acct["user"],
-                                 vpn_main_acct["pw"], "get_live_streams")
-        vpn_cats, vpn_live = vpn_cats_f.result(), vpn_live_f.result() or []
-        if vpn_cats and vpn_live:
-            vpn_entries, vpn_removed, vpn_game_chans = build_baseline(vpn_cats, vpn_live)
-            log(f"VPN baseline: kept {len(vpn_entries)} of {len(vpn_live)} live channels "
-                f"({time.time() - t0:.1f}s)")
-            if VPN_BASELINE:
-                write_playlist(ROOT / VPN_BASELINE, render(vpn_entries, vpn_main_acct, None))
-                log(f"Saved {VPN_BASELINE} (unedited VPN baseline)")
-            game_chans.extend(vpn_game_chans)
-        else:
-            log("VPN baseline: server returned no live categories/channels")
+    vendor = (pool.submit(download_vendor_epg, source_acct)
+              if (USE_VENDOR_EPG and not a.no_epg) else None)
+
+    if BASELINE:
+        write_playlist(ROOT / BASELINE, render(entries, main_acct, None))
+        log(f"Saved {BASELINE} (unedited baseline)")
+    if VPN_BASELINE and vpn_main_acct:
+        write_playlist(ROOT / VPN_BASELINE, render(entries, vpn_main_acct, None))
+        log(f"Saved {VPN_BASELINE} (unedited VPN baseline)")
 
     X.write_removed_channels_report(str(REMOVED_REPORT), "all playlists", removed, reset=True)
-    if vpn_removed:
-        X.write_removed_channels_report(str(REMOVED_REPORT), "VPN all playlists", vpn_removed)
 
     edit_bundle = load_edits()
     favs = FAV.load_favorites(FAVORITES_FILE)
@@ -613,18 +573,7 @@ def main():
         if key not in accounts:
             skipped.append(f"{playlist}: no '{acct_name}' row in accounts.csv")
             continue
-        if playlist in PLAYLISTS and entries is None:
-            skipped.append(f"{playlist}: normal account/server unavailable")
-            continue
-        if playlist in VPN_PLAYLISTS and vpn_entries is None:
-            skipped.append(f"{playlist}: VPN account/server unavailable")
-            continue
-        ok, msg = logins[key].result()
-        if not ok:
-            skipped.append(f"{playlist}: {acct_name} {msg}")
-            continue
-        source_entries = vpn_entries if playlist in VPN_PLAYLISTS else entries
-        lines = render(source_entries, accounts[key], playlist)
+        lines = render(entries, accounts[key], playlist)
         applied, missing = apply_edits(lines, edit_bundle, playlist)
         auto_filled = auto_ids.apply(lines, tvg_table)
         if playlist.casefold() in X.AGGRESSIVE_FILTER_PLAYLISTS:
@@ -644,7 +593,7 @@ def main():
             if m and m.group(1):
                 playlist_ids.setdefault(m.group(1).lower(), m.group(1))
                 playlist_names.setdefault(m.group(1).lower(), info.rsplit(",", 1)[-1].strip())
-        log(f"Built {playlist} ({len(lines) // 2} channels, {acct_name}: {msg}; "
+        log(f"Built {playlist} ({len(lines) // 2} channels, {acct_name}; "
             f"{applied} edits applied" + (f", {missing} not matched" if missing else "")
             + (f", {auto_filled} tvg-ids filled by name" if auto_filled else "") + ")")
 
