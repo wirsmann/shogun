@@ -75,6 +75,8 @@ VPN_BASELINE = "strongv.m3u"       # unedited Mainv playlist
 ACCOUNTS_FILE = ROOT / "config" / "accounts.csv"
 EDITS_FILE = ROOT / "edits.json"
 REMOVED_REPORT = WORK / "removed_channels.csv"
+ACCOUNT_INFO_FILE = WORK / "account_info.json"   # Main's expiry, checked once a day
+ACCOUNT_CHECK_HOURS = 24
 EPG_FILE = ROOT / "EPG.xml"
 # Extra guide sources per tvg-id (TVPassport, GitHub guides, renamed WebGrab
 # channels). See epg_extra.py. These replace WebGrab for the channels listed.
@@ -146,6 +148,33 @@ def api_retry(base, user, pw, action=None, tries=3, **extra):
             if attempt == tries - 1:
                 raise
             time.sleep(3 * (attempt + 1))
+
+
+def account_expiry(acct, name):
+    """Main's status and expiry. Asks the server at most once a day (saved in
+    work/account_info.json) to keep provider requests down. Never fails the build."""
+    cached = {}
+    try:
+        cached = json.loads(ACCOUNT_INFO_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        pass
+    fresh = (cached.get("account") == name
+             and time.time() - cached.get("checked", 0) < ACCOUNT_CHECK_HOURS * 3600)
+    if not fresh:
+        try:
+            info = X.api(acct["server"], acct["user"], acct["pw"])
+            ui = info.get("user_info", {}) if isinstance(info, dict) else {}
+            if str(ui.get("auth")) != "1":
+                return f"{name}: login failed"
+            cached = {"account": name, "checked": time.time(),
+                      "status": ui.get("status"), "exp_date": ui.get("exp_date")}
+            ACCOUNT_INFO_FILE.write_text(json.dumps(cached), encoding="utf-8")
+        except Exception as e:
+            if not cached:
+                return f"{name}: couldn't check expiry ({e})"
+    when = time.strftime("%Y-%m-%d %H:%M", time.localtime(cached["checked"]))
+    return (f"{name}: {cached.get('status')}, expires {X.format_expiry(cached.get('exp_date'))}"
+            f" (checked {when})")
 
 
 # ------------------------------------------------------------------ playlists
@@ -548,6 +577,7 @@ def main():
         log(f"{name}: server returned no live categories/channels")
     if entries is None:
         sys.exit("Couldn't get the channel list from Main or Mainv - nothing built.")
+    log(account_expiry(source_acct, MAIN_ACCOUNT if source_acct is main_acct else "Mainv"))
 
     vendor = (pool.submit(download_vendor_epg, source_acct)
               if (USE_VENDOR_EPG and not a.no_epg) else None)
