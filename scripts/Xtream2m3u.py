@@ -521,7 +521,7 @@ CHANNEL_NAME_REMOVAL_TERMS = (
     # Religious (Vision TV), Spanish novela and rural (RFD-TV) channels
     "VISION", "PASIONES", "RFD TV", "RFD-TV",
     # Wes asked to drop these (2026-12-22)
-    "MEGA TV", "INFOWARS",
+    "MEGA TV", "INFOWARS", "CNC 3",
 )
 CHANNEL_NAME_REMOVAL_EXCEPTIONS = frozenset()
 
