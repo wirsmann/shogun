@@ -9,7 +9,6 @@
     "Game TV @ CANADA ENTERTAINMENT",
     "GSN @ USA ENTERTAINMENT",
     "Global Toronto",
-    "Much Music",
     "Qello Concerts by Stingray @ USA AT&T",
     "Qello Concerts by Stingray @ USA PRIME",
     "Comet",
@@ -43,7 +42,9 @@
     "ION Mystery",
     "ION Plus",
     "Dabl",
-    "Comedy Central"
+    "Comedy Central",
+    "MTV @ USA MUSIC",
+    "MTV 2 @ USA MUSIC"
   ],
   "mom": [
     "Adult Swim",
@@ -55,7 +56,6 @@
     "Game TV @ CANADA ENTERTAINMENT",
     "GSN @ USA ENTERTAINMENT",
     "Global Toronto",
-    "Much Music",
     "Qello Concerts by Stingray @ USA AT&T",
     "Qello Concerts by Stingray @ USA PRIME",
     "Comet",
@@ -86,7 +86,9 @@
     "Lifetime @ CANADA ENTERTAINMENT",
     "Hallmark",
     "Dabl",
-    "Comedy Central"
+    "Comedy Central",
+    "MTV @ USA MUSIC",
+    "MTV 2 @ USA MUSIC"
   ],
   "josh": [
     "Adult Swim",
@@ -98,7 +100,6 @@
     "Game TV @ CANADA ENTERTAINMENT",
     "GSN @ USA ENTERTAINMENT",
     "Global Toronto",
-    "Much Music",
     "Qello Concerts by Stingray @ USA AT&T",
     "Qello Concerts by Stingray @ USA PRIME",
     "Comet",
@@ -129,7 +130,9 @@
     "Lifetime @ CANADA ENTERTAINMENT",
     "Hallmark",
     "Dabl",
-    "Comedy Central"
+    "Comedy Central",
+    "MTV @ USA MUSIC",
+    "MTV 2 @ USA MUSIC"
   ],
   "test": "wes"
 }
