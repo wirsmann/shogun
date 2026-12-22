@@ -335,7 +335,8 @@
         "occurrence": 0
       },
       "set": {
-        "group_title": "CANADA PRIME"
+        "group_title": "CANADA PRIME",
+        "tvg_id": "amcplus.us"
       }
     },
     {
@@ -3355,6 +3356,370 @@
       },
       "set": {
         "tvg_id": "my38wsbk.us"
+      }
+    },
+    {
+      "id": "WyIiLCJDQlMgRUFTVCIsIkNBTkFEQSBFTlRFUlRBSU5NRU5UIiwiQ0JTIEVBU1QiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "CBS EAST",
+        "group_title": "CANADA ENTERTAINMENT",
+        "title": "CBS EAST",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "wivb.us"
+      }
+    },
+    {
+      "id": "WyIiLCJCVCIsIkNBTkFEQSBFTlRFUlRBSU5NRU5UIiwiQlQiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "BT",
+        "group_title": "CANADA ENTERTAINMENT",
+        "title": "BT",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "citytvtoronto.ca"
+      }
+    },
+    {
+      "id": "WyIiLCJOQkMgNSAoS0lORykgU0VBVFRMRSBXQSAoRCkg4bS_4bSs4bWCIiwiVVNBIExPQ0FMUyIsIk5CQyA1IChLSU5HKSBTRUFUVExFIFdBIChEKSDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "NBC 5 (KING) SEATTLE WA (D) ᴿᴬᵂ",
+        "group_title": "USA LOCALS",
+        "title": "NBC 5 (KING) SEATTLE WA (D) ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "king.us"
+      }
+    },
+    {
+      "id": "WyIiLCJOQkMgKEtJTkcpIFNFQVRUTEUgV0EgKEQpIOG0v-G0rOG1giIsIlVTQSBMT0NBTFMiLCJOQkMgKEtJTkcpIFNFQVRUTEUgV0EgKEQpIOG0v-G0rOG1giIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "NBC (KING) SEATTLE WA (D) ᴿᴬᵂ",
+        "group_title": "USA LOCALS",
+        "title": "NBC (KING) SEATTLE WA (D) ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "king.us"
+      }
+    },
+    {
+      "id": "WyIiLCJTRUFUVExFIFdBIEtJTkcgTkJDIDUgKEEpIOG0v-G0rOG1giIsIlVTQSBMT0NBTFMiLCJTRUFUVExFIFdBIEtJTkcgTkJDIDUgKEEpIOG0v-G0rOG1giIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "SEATTLE WA KING NBC 5 (A) ᴿᴬᵂ",
+        "group_title": "USA LOCALS",
+        "title": "SEATTLE WA KING NBC 5 (A) ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "king.us"
+      }
+    },
+    {
+      "id": "WyIiLCJUVjogU0VBVFRMRSBXQSBLSU5HIE5CQyA1IEEzIFNFQVRUTEUg4bac4bam4bWXyrgg4bS_4bSs4bWCIiwiVVNBIFRWIOG2nOG2puG1l8q4IOG0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIlRWOiBTRUFUVExFIFdBIEtJTkcgTkJDIDUgQTMgU0VBVFRMRSDhtpzhtqbhtZfKuCDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "TV: SEATTLE WA KING NBC 5 A3 SEATTLE ᶜᶦᵗʸ ᴿᴬᵂ",
+        "group_title": "USA TV ᶜᶦᵗʸ ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "TV: SEATTLE WA KING NBC 5 A3 SEATTLE ᶜᶦᵗʸ ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "king.us"
+      }
+    },
+    {
+      "id": "WyIiLCJOQkMgKFdDQVUpIEJBTEEgQ1lOV1lEIFBBIChEKSDhtL_htKzhtYIiLCJVU0EgTkJDIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJOQkMgKFdDQVUpIEJBTEEgQ1lOV1lEIFBBIChEKSDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "NBC (WCAU) BALA CYNWYD PA (D) ᴿᴬᵂ",
+        "group_title": "USA NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "NBC (WCAU) BALA CYNWYD PA (D) ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "wcau.us"
+      }
+    },
+    {
+      "id": "WyIiLCJOQkMgKFdDQVUpIExPUyBBTkdFTEVTIENBIChEKSDhtL_htKzhtYIiLCJVU0EgTE9DQUxTIiwiTkJDIChXQ0FVKSBMT1MgQU5HRUxFUyBDQSAoRCkg4bS_4bSs4bWCIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "NBC (WCAU) LOS ANGELES CA (D) ᴿᴬᵂ",
+        "group_title": "USA LOCALS",
+        "title": "NBC (WCAU) LOS ANGELES CA (D) ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "wcau.us"
+      }
+    },
+    {
+      "id": "WyIiLCJBIFdFQUxUSCBPRiBFTlRFUlRBSU5NRU5UIChBV0UpIiwiVVNBIEVOVEVSVEFJTk1FTlQg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkEgV0VBTFRIIE9GIEVOVEVSVEFJTk1FTlQgKEFXRSkiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "A WEALTH OF ENTERTAINMENT (AWE)",
+        "group_title": "USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "A WEALTH OF ENTERTAINMENT (AWE)",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "AWealthofEntertainment.us"
+      }
+    },
+    {
+      "id": "WyIiLCJDVyIsIlVTQSBMT0NBTFMiLCJDVyIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "CW",
+        "group_title": "USA LOCALS",
+        "title": "CW",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "cw11wpix.us"
+      }
+    },
+    {
+      "id": "WyIiLCJDVyA1IFtQQUxNIFNQUklOR1NdIiwiVVNBIENXIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDVyA1IFtQQUxNIFNQUklOR1NdIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "CW 5 [PALM SPRINGS]",
+        "group_title": "USA CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "CW 5 [PALM SPRINGS]",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "kcwqld.us"
+      }
+    },
+    {
+      "id": "WyIiLCJDVyAxMSBbU0VBVFRMRV0iLCJVU0EgTE9DQUxTIiwiQ1cgMTEgW1NFQVRUTEVdIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "CW 11 [SEATTLE]",
+        "group_title": "USA LOCALS",
+        "title": "CW 11 [SEATTLE]",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "KSTW.us"
+      }
+    },
+    {
+      "id": "WyIiLCJDVyAxOCBbREFZVE9OQSBCRUFDSF0iLCJVU0EgQ1cg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNXIDE4IFtEQVlUT05BIEJFQUNIXSIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "CW 18 [DAYTONA BEACH]",
+        "group_title": "USA CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "CW 18 [DAYTONA BEACH]",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "wkcfdt.us"
+      }
+    },
+    {
+      "id": "WyIiLCJDVyAxOCBbQ0hBUkxPVFRFXSIsIlVTQSBDVyDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ1cgMTggW0NIQVJMT1RURV0iLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "CW 18 [CHARLOTTE]",
+        "group_title": "USA CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "CW 18 [CHARLOTTE]",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "wccbdt.us"
+      }
+    },
+    {
+      "id": "WyIiLCJDVyAyMCBHUkVFTlNCT1JPL0hJR0ggUE9JTlQvV0lOU1RPTi1TQUxFTSBBUkVBIiwiVVNBIENXIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDVyAyMCBHUkVFTlNCT1JPL0hJR0ggUE9JTlQvV0lOU1RPTi1TQUxFTSBBUkVBIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "CW 20 GREENSBORO/HIGH POINT/WINSTON-SALEM AREA",
+        "group_title": "USA CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "CW 20 GREENSBORO/HIGH POINT/WINSTON-SALEM AREA",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "wcwg.us"
+      }
+    },
+    {
+      "id": "WyIiLCJDVyAyMiBbTU9OVEdPTUVSWV0iLCJVU0EgQ1cg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNXIDIyIFtNT05UR09NRVJZXSIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "CW 22 [MONTGOMERY]",
+        "group_title": "USA CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "CW 22 [MONTGOMERY]",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "cw22wbmm.us"
+      }
+    },
+    {
+      "id": "WyIiLCJDVyAyNiBbQ0hJQ0FHT10iLCJVU0EgTE9DQUxTIiwiQ1cgMjYgW0NISUNBR09dIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "CW 26 [CHICAGO]",
+        "group_title": "USA LOCALS",
+        "title": "CW 26 [CHICAGO]",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "wciu.us"
+      }
+    },
+    {
+      "id": "WyIiLCJDVyA0NCBbVEFNUEFdIiwiVVNBIENXIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDVyA0NCBbVEFNUEFdIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "CW 44 [TAMPA]",
+        "group_title": "USA CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "CW 44 [TAMPA]",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "wtog.us"
+      }
+    },
+    {
+      "id": "WyJLUUNXLnVzIiwiQ1cgVEFNUEEgQkFZIiwiVVNBIENXIOG0tOG0sC_htL_htKzhtYIg4oG24oGw4bag4bWWy6IiLCJDVyBUQU1QQSBCQVkiLCIiLDBd",
+      "match": {
+        "tvg_id": "KQCW.us",
+        "tvg_name": "CW TAMPA BAY",
+        "group_title": "USA CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "CW TAMPA BAY",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "wtog.us"
+      }
+    },
+    {
+      "id": "WyJXUENXLnVzIiwiQ1cgNDQgW1NULiBQRVRFUlNCVVJHXSIsIlVTQSBDVyDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ1cgNDQgW1NULiBQRVRFUlNCVVJHXSIsIiIsMF0",
+      "match": {
+        "tvg_id": "WPCW.us",
+        "tvg_name": "CW 44 [ST. PETERSBURG]",
+        "group_title": "USA CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "CW 44 [ST. PETERSBURG]",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "wtog.us"
+      }
+    },
+    {
+      "id": "WyIiLCJDVyA1MCBbREVUUk9JVF0iLCJVU0EgTE9DQUxTIiwiQ1cgNTAgW0RFVFJPSVRdIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "CW 50 [DETROIT]",
+        "group_title": "USA LOCALS",
+        "title": "CW 50 [DETROIT]",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "wkbd.us"
+      }
+    },
+    {
+      "id": "WyJXWlRWRFQyLnVzIiwiQ1cgNTggW05BU0hWSUxMRV0iLCJVU0EgQ1cg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNXIDU4IFtOQVNIVklMTEVdIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "WZTVDT2.us",
+        "tvg_name": "CW 58 [NASHVILLE]",
+        "group_title": "USA CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "CW 58 [NASHVILLE]",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "cw58wnab.us"
+      }
+    },
+    {
+      "id": "WyIiLCJDVyA2OSBbQVRMQU5UQV0iLCJVU0EgQ1cg4bS04bSwL-G0v-G0rOG1giDigbbigbDhtqDhtZbLoiIsIkNXIDY5IFtBVExBTlRBXSIsIiIsMF0",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "CW 69 [ATLANTA]",
+        "group_title": "USA CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "CW 69 [ATLANTA]",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "wupa.us"
+      }
+    },
+    {
+      "id": "WyJLTUFYLnVzIiwiQ1cgU0FOIEZSQU5DSVNDTyIsIlVTQSBDVyDhtLThtLAv4bS_4bSs4bWCIOKBtuKBsOG2oOG1lsuiIiwiQ1cgU0FOIEZSQU5DSVNDTyIsIiIsMF0",
+      "match": {
+        "tvg_id": "KMAX.us",
+        "tvg_name": "CW SAN FRANCISCO",
+        "group_title": "USA CW ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+        "title": "CW SAN FRANCISCO",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "kbcw.us"
+      }
+    },
+    {
+      "id": "WyIiLCJOQkMgNSAoS0lORykgU0VBVFRMRSAoQSkg4bS_4bSs4bWCIiwiVVNBIExPQ0FMUyIsIk5CQyA1IChLSU5HKSBTRUFUVExFIChBKSDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "NBC 5 (KING) SEATTLE (A) ᴿᴬᵂ",
+        "group_title": "USA LOCALS",
+        "title": "NBC 5 (KING) SEATTLE (A) ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "king.us"
+      }
+    },
+    {
+      "id": "WyIiLCJOQkMgNSAoS0lORykgU0VBVFRMRSAoSCkg4bS_4bSs4bWCIiwiVVNBIExPQ0FMUyIsIk5CQyA1IChLSU5HKSBTRUFUVExFIChIKSDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "NBC 5 (KING) SEATTLE (H) ᴿᴬᵂ",
+        "group_title": "USA LOCALS",
+        "title": "NBC 5 (KING) SEATTLE (H) ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "king.us"
       }
     }
   ]

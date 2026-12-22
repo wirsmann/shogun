@@ -241,7 +241,8 @@ def build_baseline(cats, live):
     for s in live:
         name = X.clean(s.get("name"))
         group = cats.get(str(s.get("category_id")), "Live")
-        rule = X.channel_name_removal_rule(name) or X.exact_removal_rule(name, group)
+        rule = (X.channel_name_removal_rule(name) or X.exact_removal_rule(name, group)
+                or X.exact_removal_rule(X.tidy_name(name), group))
         if rule:
             removed.append((name, group, rule))
             continue
