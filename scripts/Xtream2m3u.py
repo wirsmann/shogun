@@ -703,11 +703,11 @@ CHANNEL_GROUP_MOVES = {
     # Drama/entertainment channels: back to the country's general group
     # (CANADA ENTERTAINMENT / USA ENTERTAINMENT) wherever the provider filed them.
     "General": ("LIFETIME", "ABC SPARK", "FOX SOUL", "FX", "FXX", "SHOWCASE", "ADULT SWIM",
-                "CTV DRAMA", "CTV COMEDY", "CTV SCIFI", "SPIKE", "FETV", "START TV",
+                "CTV DRAMA", "CTV COMEDY", "CTV SCIFI", "CTV LIFE", "SPIKE", "FETV", "START TV",
                 "INSP", "BYU TV"),
     "Lifestyle": ("HGTV", "FOOD NETWORK", "COOKING", "THE COOKING CHANNEL", "DIY", "TLC",
                   "TRAVEL", "W NETWORK", "W-NETWORK", "SLICE", "GUSTO", "MAKEFUL",
-                  "COTTAGE LIFE", "CTV LIFE", "DTOUR", "MAGNOLIA", "TASTEMADE", "FASHION ONE",
+                  "COTTAGE LIFE", "DTOUR", "MAGNOLIA", "TASTEMADE", "FASHION ONE",
                   "RIDE TV"),
     "Kids": ("CARTOON NETWORK", "DISNEY", "NICK", "NICKELODEON", "TEEN NICK", "FAMILY",
              "TREEHOUSE", "TREE HOUSE", "YTV", "TELE TOON", "TELETOON", "KNOWLEDGE KIDS",

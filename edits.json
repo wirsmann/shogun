@@ -3721,6 +3721,49 @@
       "set": {
         "tvg_id": "king.us"
       }
+    },
+    {
+      "id": "WyIiLCJOQkMgMiAoV0dSWikgQlVGRkFMTyAoSCkg4bS_4bSs4bWCIiwiVVNBIExPQ0FMUyIsIk5CQyAyIChXR1JaKSBCVUZGQUxPIChIKSDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "NBC 2 (WGRZ) BUFFALO (H) ᴿᴬᵂ",
+        "group_title": "USA LOCALS",
+        "title": "NBC 2 (WGRZ) BUFFALO (H) ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "wgrz.us"
+      }
+    },
+    {
+      "id": "WyIiLCJOQkMgMiAoV0dSWikgQlVGRkFMTyBOWSAoRCkg4bS_4bSs4bWCIiwiVVNBIExPQ0FMUyIsIk5CQyAyIChXR1JaKSBCVUZGQUxPIE5ZIChEKSDhtL_htKzhtYIiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "NBC 2 (WGRZ) BUFFALO NY (D) ᴿᴬᵂ",
+        "group_title": "USA LOCALS",
+        "title": "NBC 2 (WGRZ) BUFFALO NY (D) ᴿᴬᵂ",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "wgrz.us"
+      }
+    },
+    {
+      "id": "WyIiLCJDVFYgTElGRSIsIkNBTkFEQSBET0NVTUVOVEFSWSIsIkNUViBMSUZFIiwiIiwwXQ",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "CTV LIFE",
+        "group_title": "CANADA DOCUMENTARY",
+        "title": "CTV LIFE",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "tvg_id": "CTVLIFECHANNEL(English).ca",
+        "group_title": "CANADA ENTERTAINMENT"
+      }
     }
   ]
 }

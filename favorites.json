@@ -31,7 +31,14 @@
     "USA Network East",
     "USA Network West",
     "We tv",
-    "HGTV"
+    "HGTV",
+    "CTV Life",
+    "ABC 7 New York WABC",
+    "CBS 4 Buffalo WIVB",
+    "FOX 5 New York WNYW",
+    "MeTV Plus (WZME) (SP)",
+    "My 49 Buffalo WNYO",
+    "NBC 2 Buffalo WGRZ"
   ],
   "mom": [
     "Adult Swim",
@@ -62,7 +69,14 @@
     "TBS",
     "TBS West",
     "TV Land",
-    "HGTV"
+    "HGTV",
+    "CTV Life",
+    "ABC 7 New York WABC",
+    "CBS 4 Buffalo WIVB",
+    "FOX 5 New York WNYW",
+    "MeTV Plus (WZME) (SP)",
+    "My 49 Buffalo WNYO",
+    "NBC 2 Buffalo WGRZ"
   ],
   "josh": [
     "Adult Swim",
@@ -93,7 +107,14 @@
     "TBS",
     "TBS West",
     "TV Land",
-    "HGTV"
+    "HGTV",
+    "CTV Life",
+    "ABC 7 New York WABC",
+    "CBS 4 Buffalo WIVB",
+    "FOX 5 New York WNYW",
+    "MeTV Plus (WZME) (SP)",
+    "My 49 Buffalo WNYO",
+    "NBC 2 Buffalo WGRZ"
   ],
   "test": "wes"
 }
