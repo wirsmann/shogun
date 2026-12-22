@@ -1,13 +1,12 @@
 {
   "wes": [
     "Adult Swim",
-    "Cartoon Network",
     "CP24",
     "CTV Kitchener",
     "FX",
     "FXX",
     "Game Show Central @ USA ENTERTAINMENT",
-    "Game TV @ USA ENTERTAINMENT",
+    "Game TV @ CANADA ENTERTAINMENT",
     "GSN @ USA ENTERTAINMENT",
     "Global Toronto",
     "Much Music",
@@ -38,17 +37,18 @@
     "FOX 5 New York WNYW",
     "MeTV Plus (WZME) (SP)",
     "My 49 Buffalo WNYO",
-    "NBC 2 Buffalo WGRZ"
+    "NBC 2 Buffalo WGRZ",
+    "Sportsnet Ontario",
+    "TSN 4"
   ],
   "mom": [
     "Adult Swim",
-    "Cartoon Network",
     "CP24",
     "CTV Kitchener",
     "FX",
     "FXX",
     "Game Show Central @ USA ENTERTAINMENT",
-    "Game TV @ USA ENTERTAINMENT",
+    "Game TV @ CANADA ENTERTAINMENT",
     "GSN @ USA ENTERTAINMENT",
     "Global Toronto",
     "Much Music",
@@ -76,17 +76,18 @@
     "FOX 5 New York WNYW",
     "MeTV Plus (WZME) (SP)",
     "My 49 Buffalo WNYO",
-    "NBC 2 Buffalo WGRZ"
+    "NBC 2 Buffalo WGRZ",
+    "Sportsnet Ontario",
+    "TSN 4"
   ],
   "josh": [
     "Adult Swim",
-    "Cartoon Network",
     "CP24",
     "CTV Kitchener",
     "FX",
     "FXX",
     "Game Show Central @ USA ENTERTAINMENT",
-    "Game TV @ USA ENTERTAINMENT",
+    "Game TV @ CANADA ENTERTAINMENT",
     "GSN @ USA ENTERTAINMENT",
     "Global Toronto",
     "Much Music",
@@ -114,7 +115,9 @@
     "FOX 5 New York WNYW",
     "MeTV Plus (WZME) (SP)",
     "My 49 Buffalo WNYO",
-    "NBC 2 Buffalo WGRZ"
+    "NBC 2 Buffalo WGRZ",
+    "Sportsnet Ontario",
+    "TSN 4"
   ],
   "test": "wes"
 }
