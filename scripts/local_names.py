@@ -184,3 +184,35 @@ def rename(lines, upper=False):
             lines[i] = f"{meta},{new}"
             changed += 1
     return changed
+
+
+# ------------------------------------------------------------------ Canada
+CANADA_GROUP = "CANADA LOCALS"
+CANADA_FIXES = (   # (regex, replacement), applied in order to CANADA LOCALS names
+    (r"^CTV ATLANTIC \(ATV MONCTON\)$", "CTV MONCTON"),
+    (r"^CTV SASKATOON SASKATCHEWAN$", "CTV SASKATOON"),
+    (r"\bCITYTV\b", "CITY TV"),
+    (r"\bCTV 2\b", "CTV2"),
+    (r"\bGLLOBA?L\b", "GLOBAL"),
+    (r"\bCALAGRY\b", "CALGARY"),
+    (r"\bMONTREALHD\b", "MONTREAL HD"),
+)
+
+
+def rename_canada(lines):
+    """Tidy CANADA LOCALS names in place. Returns the number changed."""
+    changed = 0
+    for i, line in enumerate(lines):
+        if not line.startswith("#EXTINF"):
+            continue
+        meta, title = APC.split_extinf(line)
+        if APC.parse_attributes(meta).get("group-title", "") != CANADA_GROUP:
+            continue
+        new = " ".join(title.split())
+        for pattern, repl in CANADA_FIXES:
+            new = re.sub(pattern, repl, new, flags=re.I)
+        if new != title:
+            line = APC.set_attribute(line, "tvg-name", new)
+            lines[i] = f"{APC.split_extinf(line)[0]},{new}"
+            changed += 1
+    return changed

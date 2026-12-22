@@ -41,6 +41,16 @@ class LocalNamesTests(unittest.TestCase):
         self.assertEqual(out[4], "NBC Philadelphia WCAU")
         self.assertEqual(out[5:], ["NBC SPORTS BOSTON (A)", "CW 11"])
 
+    def test_canada_locals(self):
+        lines = []
+        for t in ["CITYTV TORONTO", "CTV 2 OTTAWA", "GLLOBL EDMONTON", "CTV ATLANTIC (ATV MONCTON)",
+                  "CTV SASKATOON SASKATCHEWAN", "GLOBAL CALAGRY SD", "CTV KITCHENER"]:
+            lines += [entry(t, "CANADA LOCALS"), "http://x/1"]
+        N.rename_canada(lines)
+        self.assertEqual([l.rsplit(",", 1)[1] for l in lines[0::2]],
+                         ["CITY TV TORONTO", "CTV2 OTTAWA", "GLOBAL EDMONTON", "CTV MONCTON",
+                          "CTV SASKATOON", "GLOBAL CALGARY SD", "CTV KITCHENER"])
+
 
 if __name__ == "__main__":
     unittest.main()
