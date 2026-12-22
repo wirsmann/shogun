@@ -864,7 +864,7 @@
   "msnbc.us": "externalepg",
   "MSNOW.us": "externalepg",
   "mst3k.us": "externalepg",
-  "MTV.ca": "externalepg:mtv.ca",
+  "MTV.ca": "externalepg:MTV.us",
   "MTV.us": "externalepg:mtv.us",
   "MTV2.us": "externalepg:mtv2.us",
   "mtvclassic.us": "externalepg",
@@ -1714,5 +1714,6 @@
   "wccbdt.us": "externalepg",
   "wcwg.us": "externalepg",
   "wtog.us": "externalepg",
-  "wkbd.us": "externalepg"
+  "wkbd.us": "externalepg",
+  "MTV2.ca": "externalepg:MTV2.us"
 }
