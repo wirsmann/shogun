@@ -54,6 +54,7 @@ import Xtream2m3u as X
 import epg_extra
 import favorites as FAV
 import auto_ids
+import local_names
 import apply_playlist_config as APC
 
 HERE = Path(__file__).resolve().parent      # scripts/
@@ -670,6 +671,7 @@ def main():
             APC.apply_playlist_rules(lines, playlist)   # re-check after edits move groups
         if CLEAN_NAMES:
             clean_display(lines)
+        renamed = local_names.rename(lines, UPPERCASE_NAMES)   # "CW 21 Shreveport KPXJ" style
         person = FAV.person_for(playlist, favs)
         if person:
             lines, rep = FAV.add_favorites(lines, favs[person])
@@ -685,7 +687,8 @@ def main():
                 playlist_names.setdefault(m.group(1).lower(), info.rsplit(",", 1)[-1].strip())
         log(f"Built {playlist} ({len(lines) // 2} channels, {acct_name}; "
             f"{applied} edits applied" + (f", {missing} not matched" if missing else "")
-            + (f", {auto_filled} tvg-ids filled by name" if auto_filled else "") + ")")
+            + (f", {auto_filled} tvg-ids filled by name" if auto_filled else "")
+            + (f", {renamed} local stations renamed" if renamed else "") + ")")
 
     if fav_report:
         write_text(FAVORITES_REPORT, "\n".join(fav_report))
