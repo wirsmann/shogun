@@ -25,17 +25,24 @@ Filters and name clean-up still live in Xtream2m3u.py; Channel Studio edits
 are still read from edits.json. Logins come from config/accounts.csv
 (Name,Server,User,Pass - any other columns are ignored).
 
+Expiry reminder: Main's expiry is logged in a banner at the start and end of
+each run. At EXPIRY_EMAIL_DAYS or fewer days left an email is sent once, if
+config/email.json exists (git-ignored, never commit it):
+    {"from": "you@gmail.com", "to": "you@gmail.com", "app_password": "abcdabcdabcdabcd"}
+
 Only uses the Python standard library.
 """
 import argparse
 import concurrent.futures
 import csv
+import email.message
 import glob
 import gzip
 import json
 import os
 import re
 import shutil
+import smtplib
 import sys
 import time
 import urllib.error
@@ -77,6 +84,8 @@ EDITS_FILE = ROOT / "edits.json"
 REMOVED_REPORT = WORK / "removed_channels.csv"
 ACCOUNT_INFO_FILE = WORK / "account_info.json"   # Main's expiry, checked once a day
 ACCOUNT_CHECK_HOURS = 24
+EMAIL_FILE = ROOT / "config" / "email.json"   # expiry reminder settings (git-ignored)
+EXPIRY_EMAIL_DAYS = 7                          # warn and email at this many days left
 EPG_FILE = ROOT / "EPG.xml"
 # Extra guide sources per tvg-id (TVPassport, GitHub guides, renamed WebGrab
 # channels). See epg_extra.py. These replace WebGrab for the channels listed.
@@ -151,8 +160,9 @@ def api_retry(base, user, pw, action=None, tries=3, **extra):
 
 
 def account_expiry(acct, name):
-    """Main's status and expiry. Asks the server at most once a day (saved in
-    work/account_info.json) to keep provider requests down. Never fails the build."""
+    """Main's status and expiry: (log text, days left or None, cached info).
+    Asks the server at most once a day (saved in work/account_info.json) to keep
+    provider requests down. Never fails the build."""
     cached = {}
     try:
         cached = json.loads(ACCOUNT_INFO_FILE.read_text(encoding="utf-8"))
@@ -165,16 +175,57 @@ def account_expiry(acct, name):
             info = X.api(acct["server"], acct["user"], acct["pw"])
             ui = info.get("user_info", {}) if isinstance(info, dict) else {}
             if str(ui.get("auth")) != "1":
-                return f"{name}: login failed"
-            cached = {"account": name, "checked": time.time(),
-                      "status": ui.get("status"), "exp_date": ui.get("exp_date")}
+                return f"{name}: login failed", None, cached
+            cached.update({"account": name, "checked": time.time(),
+                           "status": ui.get("status"), "exp_date": ui.get("exp_date")})
             ACCOUNT_INFO_FILE.write_text(json.dumps(cached), encoding="utf-8")
         except Exception as e:
-            if not cached:
-                return f"{name}: couldn't check expiry ({e})"
+            if not cached.get("checked"):
+                return f"{name}: couldn't check expiry ({e})", None, cached
+    try:
+        days = int((int(float(cached.get("exp_date"))) - time.time()) // 86400)
+    except (TypeError, ValueError):
+        days = None   # unlimited or unknown
     when = time.strftime("%Y-%m-%d %H:%M", time.localtime(cached["checked"]))
-    return (f"{name}: {cached.get('status')}, expires {X.format_expiry(cached.get('exp_date'))}"
-            f" (checked {when})")
+    text = (f"{name.upper()} ACCOUNT EXPIRES: {X.format_expiry(cached.get('exp_date'))}"
+            f"  [status {cached.get('status')}, checked {when}]")
+    return text, days, cached
+
+
+def expiry_banner(text, days):
+    warn = days is not None and days <= EXPIRY_EMAIL_DAYS
+    bar = ("!" if warn else "=") * max(60, len(text) + 4)
+    lines = [bar, f"  {text}"]
+    if warn:
+        lines.append("  >>> RENEW THE ACCOUNTS SOON <<<")
+    lines.append(bar)
+    return "\n".join(lines)
+
+
+def email_expiry_warning(text, days, cached, log_fn):
+    """Email once per renewal period when Main is EXPIRY_EMAIL_DAYS or fewer days
+    from expiring. Settings live in config/email.json (git-ignored); no file =
+    no email."""
+    if days is None or days > EXPIRY_EMAIL_DAYS or not EMAIL_FILE.exists():
+        return
+    if cached.get("emailed_for") == cached.get("exp_date"):
+        return   # already sent for this expiry date
+    try:
+        cfg = json.loads(EMAIL_FILE.read_text(encoding="utf-8-sig"))
+        msg = email.message.EmailMessage()
+        msg["Subject"] = f"IPTV account expires in {days} day{'s' if days != 1 else ''}"
+        msg["From"] = cfg["from"]
+        msg["To"] = cfg.get("to") or cfg["from"]
+        msg.set_content(f"{text}\n\nTime to renew the accounts.\n\n- shogun build.py")
+        with smtplib.SMTP_SSL(cfg.get("smtp", "smtp.gmail.com"), int(cfg.get("port", 465)),
+                              timeout=30) as smtp:
+            smtp.login(cfg["from"], cfg["app_password"])
+            smtp.send_message(msg)
+        cached["emailed_for"] = cached.get("exp_date")
+        ACCOUNT_INFO_FILE.write_text(json.dumps(cached), encoding="utf-8")
+        log_fn(f"  Sent expiry reminder email to {msg['To']}")
+    except Exception as e:
+        log_fn(f"  WARNING: couldn't send the expiry reminder email ({e})")
 
 
 # ------------------------------------------------------------------ playlists
@@ -577,7 +628,10 @@ def main():
         log(f"{name}: server returned no live categories/channels")
     if entries is None:
         sys.exit("Couldn't get the channel list from Main or Mainv - nothing built.")
-    log(account_expiry(source_acct, MAIN_ACCOUNT if source_acct is main_acct else "Mainv"))
+    exp_text, exp_days, exp_info = account_expiry(
+        source_acct, MAIN_ACCOUNT if source_acct is main_acct else "Mainv")
+    log(expiry_banner(exp_text, exp_days))
+    email_expiry_warning(exp_text, exp_days, exp_info, log)
 
     vendor = (pool.submit(download_vendor_epg, source_acct)
               if (USE_VENDOR_EPG and not a.no_epg) else None)
@@ -683,6 +737,7 @@ def main():
 
     for s in skipped:
         log(f"SKIPPED {s} (old file left as it was)")
+    log(expiry_banner(exp_text, exp_days))
     log(f"Done in {time.time() - t0:.1f}s")
     return 0
 
