@@ -673,6 +673,7 @@ def main():
             clean_display(lines)
         renamed = local_names.rename(lines, UPPERCASE_NAMES)   # "CW 21 Shreveport KPXJ" style
         renamed += local_names.rename_canada(lines)
+        renamed += local_names.strip_quality_tail(lines)
         person = FAV.person_for(playlist, favs)
         if person:
             lines, rep = FAV.add_favorites(lines, favs[person])

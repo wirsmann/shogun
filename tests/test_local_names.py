@@ -51,6 +51,14 @@ class LocalNamesTests(unittest.TestCase):
                          ["CITY TV TORONTO", "CTV2 OTTAWA", "GLOBAL EDMONTON", "CTV MONCTON",
                           "CTV SASKATOON", "GLOBAL CALGARY SD", "CTV KITCHENER"])
 
+    def test_strip_quality_tail(self):
+        lines = []
+        for t in ["GLOBAL CALGARY SD", "NBA: MIAMI HEAT HD", "NBA: MIAMI HEAT SD", "HDNET", "TV SD"]:
+            lines += [entry(t, "ANY"), "http://x/1"]
+        N.strip_quality_tail(lines)
+        self.assertEqual([l.rsplit(",", 1)[1] for l in lines[0::2]],
+                         ["GLOBAL CALGARY", "NBA: MIAMI HEAT", "NBA: MIAMI HEAT", "HDNET", "TV"])
+
 
 if __name__ == "__main__":
     unittest.main()

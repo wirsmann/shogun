@@ -216,3 +216,24 @@ def rename_canada(lines):
             lines[i] = f"{APC.split_extinf(line)[0]},{new}"
             changed += 1
     return changed
+
+
+# ------------------------------------------------------------------ SD / HD
+TAIL_RE = re.compile(r"\s+(?:SD|HD)$", re.I)
+
+
+def strip_quality_tail(lines):
+    """Drop a separate SD or HD word at the very end of every channel name
+    ("GLOBAL CALGARY SD" -> "GLOBAL CALGARY"). Same-name results are kept:
+    they're separate streams. Returns the number changed."""
+    changed = 0
+    for i, line in enumerate(lines):
+        if not line.startswith("#EXTINF"):
+            continue
+        _, title = APC.split_extinf(line)
+        new = TAIL_RE.sub("", title)
+        if new != title and new.strip():
+            line = APC.set_attribute(line, "tvg-name", new)
+            lines[i] = f"{APC.split_extinf(line)[0]},{new}"
+            changed += 1
+    return changed
