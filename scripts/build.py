@@ -212,6 +212,11 @@ def email_expiry_warning(text, days, cached, log_fn):
         return   # already sent for this expiry date
     try:
         cfg = json.loads(EMAIL_FILE.read_text(encoding="utf-8-sig"))
+        pw = str(cfg.get("app_password", "")).replace(" ", "")
+        if not pw or "PASTE" in pw.upper():
+            log_fn("  Expiry reminder email not set up yet (add the app password to config/email.json)")
+            return
+        cfg["app_password"] = pw
         msg = email.message.EmailMessage()
         msg["Subject"] = f"IPTV account expires in {days} day{'s' if days != 1 else ''}"
         msg["From"] = cfg["from"]
