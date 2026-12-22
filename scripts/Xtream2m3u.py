@@ -520,6 +520,8 @@ CHANNEL_NAME_REMOVAL_TERMS = (
     "VTM", "YOOPA", "Z TELE", "ZEE TV",
     # Religious (Vision TV), Spanish novela and rural (RFD-TV) channels
     "VISION", "PASIONES", "RFD TV", "RFD-TV",
+    # Wes asked to drop these (2026-12-22)
+    "MEGA TV", "INFOWARS",
 )
 CHANNEL_NAME_REMOVAL_EXCEPTIONS = frozenset()
 
