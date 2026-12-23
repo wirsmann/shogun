@@ -289,7 +289,7 @@ http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/498720.ts
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/498719.ts
 #EXTINF:-1 tvg-id="HistoryChannel.ca" tvg-name="HISTORY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/621.jpg?91230" group-title="CANADA DOCUMENTARY",HISTORY
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/498718.ts
-#EXTINF:-1 tvg-id="HLN.ca" tvg-name="HLN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7862.jpg?96426" group-title="CANADA NEWS",HLN
+#EXTINF:-1 tvg-id="HLN.ca" tvg-name="HLN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7862.jpg?96426" group-title="CANADA ENTERTAINMENT",HLN
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/498717.ts
 #EXTINF:-1 tvg-id="" tvg-name="IFC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8212.png?39066" group-title="CANADA MOVIES",IFC
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/498713.ts
@@ -339,7 +339,7 @@ http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/498677.ts
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/498676.ts
 #EXTINF:-1 tvg-id="" tvg-name="SPACE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11388.png?81532" group-title="CANADA ENTERTAINMENT",SPACE
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/498674.ts
-#EXTINF:-1 tvg-id="" tvg-name="SPIKE TV / PARAMOUNT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/766.png?75278" group-title="CANADA ENTERTAINMENT",SPIKE TV / PARAMOUNT
+#EXTINF:-1 tvg-id="" tvg-name="SPIKE TV / PARAMOUNT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/766.png?75278" group-title="CANADA MOVIES",SPIKE TV / PARAMOUNT
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/498673.ts
 #EXTINF:-1 tvg-id="" tvg-name="SUPER CHANNEL VAULT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3100.jpg?62229" group-title="CANADA MOVIES",SUPER CHANNEL VAULT
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/498665.ts
@@ -561,11 +561,11 @@ http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/414136.ts
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/414135.ts
 #EXTINF:-1 tvg-id="OprahWinfreyNetwork.ca" tvg-name="OWN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8197.jpg?33814" group-title="CANADA ENTERTAINMENT",OWN
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/414203.ts
-#EXTINF:-1 tvg-id="ParamountNetwork.ca" tvg-name="PARAMOUNT NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/766.png?38051" group-title="CANADA ENTERTAINMENT",PARAMOUNT NETWORK
+#EXTINF:-1 tvg-id="ParamountNetwork.ca" tvg-name="PARAMOUNT NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/766.png?38051" group-title="CANADA MOVIES",PARAMOUNT NETWORK
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/414188.ts
 #EXTINF:-1 tvg-id="Slice.ca" tvg-name="SLICE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6419.jpg?30441" group-title="CANADA DOCUMENTARY",SLICE
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/414197.ts
-#EXTINF:-1 tvg-id="" tvg-name="SYFY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6611.png?6440" group-title="CANADA ENTERTAINMENT",SYFY
+#EXTINF:-1 tvg-id="" tvg-name="SYFY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6611.png?6440" group-title="CANADA MOVIES",SYFY
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/414052.ts
 #EXTINF:-1 tvg-id="" tvg-name="TLC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1421.png?88361" group-title="CANADA DOCUMENTARY",TLC
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/414111.ts
@@ -817,37 +817,37 @@ http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939944.ts
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939943.ts
 #EXTINF:-1 tvg-id="" tvg-name="Live | Providence vs. Villanova | all | 8K EXCLUSIVE | CA: SOCCER PPV 14" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Live | Providence vs. Villanova | all | 8K EXCLUSIVE | CA: SOCCER PPV 14
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939942.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Canadiens vs. Blue Jackets | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 15" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Canadiens vs. Blue Jackets | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 15
+#EXTINF:-1 tvg-id="" tvg-name="Next | Canadiens vs. Blue Jackets | all | 23-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 15" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Canadiens vs. Blue Jackets | all | 23-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 15
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939941.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Maple Leafs vs. Red Wings | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 16" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Maple Leafs vs. Red Wings | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 16
+#EXTINF:-1 tvg-id="" tvg-name="Next | Maple Leafs vs. Red Wings | all | 23-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 16" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Maple Leafs vs. Red Wings | all | 23-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 16
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939940.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Blues vs. Lightning | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 17" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Blues vs. Lightning | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 17
+#EXTINF:-1 tvg-id="" tvg-name="Next | Blues vs. Lightning | all | 23-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 17" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Blues vs. Lightning | all | 23-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 17
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939939.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | PWHL: New York vs. Toronto | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 18" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | PWHL: New York vs. Toronto | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 18
+#EXTINF:-1 tvg-id="" tvg-name="Next | PWHL: New York vs. Toronto | all | 23-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 18" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | PWHL: New York vs. Toronto | all | 23-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 18
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939938.ts
 #EXTINF:-1 tvg-id="" tvg-name="Next | Raptors vs. Wizards | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 19" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Raptors vs. Wizards | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 19
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939937.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Raptors vs. Wizards | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 20" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Raptors vs. Wizards | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 20
+#EXTINF:-1 tvg-id="" tvg-name="Live | Raptors vs. Wizards | all | 8K EXCLUSIVE | CA: SOCCER PPV 20" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Live | Raptors vs. Wizards | all | 8K EXCLUSIVE | CA: SOCCER PPV 20
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939936.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Jets vs. Predators | all | 22-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 21" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Jets vs. Predators | all | 22-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 21
+#EXTINF:-1 tvg-id="" tvg-name="Next | Jets vs. Predators | all | 23-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 21" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Jets vs. Predators | all | 23-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 21
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939935.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Flames vs. Stars | all | 22-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 22" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Flames vs. Stars | all | 22-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 22
+#EXTINF:-1 tvg-id="" tvg-name="Next | Flames vs. Stars | all | 23-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 22" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Flames vs. Stars | all | 23-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 22
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939934.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Pistons vs. Thunder | all | 22-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 23" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Pistons vs. Thunder | all | 22-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 23
+#EXTINF:-1 tvg-id="" tvg-name="Next | Pistons vs. Thunder | all | 23-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 23" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Pistons vs. Thunder | all | 23-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 23
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939933.ts
 #EXTINF:-1 tvg-id="" tvg-name="End | Creighton vs. Xavier | all | 22-12-2026 | 02:27 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 24" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | Creighton vs. Xavier | all | 22-12-2026 | 02:27 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 24
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939932.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Oklahoma vs. SMU | all | 22-12-2026 | 02:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 25" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Oklahoma vs. SMU | all | 22-12-2026 | 02:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 25
+#EXTINF:-1 tvg-id="" tvg-name="Next | Oklahoma vs. SMU | all | 23-12-2026 | 02:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 25" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Oklahoma vs. SMU | all | 23-12-2026 | 02:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 25
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939931.ts
 #EXTINF:-1 tvg-id="" tvg-name="End | Arizona State vs. #22 Washington | all | 22-12-2026 | 02:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 26" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",End | Arizona State vs. #22 Washington | all | 22-12-2026 | 02:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 26
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939930.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | PWHL: Boston vs. Vancouver | all | 22-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 27" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | PWHL: Boston vs. Vancouver | all | 22-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 27
+#EXTINF:-1 tvg-id="" tvg-name="Next | PWHL: Boston vs. Vancouver | all | 23-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 27" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | PWHL: Boston vs. Vancouver | all | 23-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 27
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939929.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Mavericks vs. Warriors | all | 22-12-2026 | 04:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 28" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Mavericks vs. Warriors | all | 22-12-2026 | 04:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 28
+#EXTINF:-1 tvg-id="" tvg-name="Next | Mavericks vs. Warriors | all | 23-12-2026 | 04:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 28" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Mavericks vs. Warriors | all | 23-12-2026 | 04:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 28
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939928.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Golden Knights vs. Ducks | all | 22-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 29" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Golden Knights vs. Ducks | all | 22-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 29
+#EXTINF:-1 tvg-id="" tvg-name="Next | Golden Knights vs. Ducks | all | 23-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 29" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Golden Knights vs. Ducks | all | 23-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 29
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939927.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Sharks vs. Kraken | all | 22-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 30" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Sharks vs. Kraken | all | 22-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 30
+#EXTINF:-1 tvg-id="" tvg-name="Next | Sharks vs. Kraken | all | 23-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 30" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",Next | Sharks vs. Kraken | all | 23-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 30
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939926.ts
 #EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 31" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="CANADA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 31
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1939925.ts
@@ -7515,7 +7515,7 @@ http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/325791.ts
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/325901.ts
 #EXTINF:-1 tvg-id="HistoryChannel.us" tvg-name="HISTORY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/621.jpg?7885" group-title="USA DOCUMENTARY",HISTORY
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/325777.ts
-#EXTINF:-1 tvg-id="HLN.us" tvg-name="HLN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7862.jpg?27877" group-title="USA NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HLN
+#EXTINF:-1 tvg-id="HLN.us" tvg-name="HLN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7862.jpg?27877" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",HLN
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/325864.ts
 #EXTINF:-1 tvg-id="investigationdiscovery.us" tvg-name="ID INVESTIGATION DISCOVERY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/622.jpg?59027" group-title="USA DOCUMENTARY",ID INVESTIGATION DISCOVERY
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/325865.ts
@@ -7601,7 +7601,7 @@ http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/325813.ts
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/325812.ts
 #EXTINF:-1 tvg-id="Oxygen.us" tvg-name="OXYGEN WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8181.jpg?524" group-title="USA DOCUMENTARY",OXYGEN WEST
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/325873.ts
-#EXTINF:-1 tvg-id="ParamountNetwork.us" tvg-name="PARAMOUNT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/766.png?7092" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",PARAMOUNT
+#EXTINF:-1 tvg-id="ParamountNetwork.us" tvg-name="PARAMOUNT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/766.png?7092" group-title="USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",PARAMOUNT
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/325806.ts
 #EXTINF:-1 tvg-id="" tvg-name="PBS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12149.jpg?93627" group-title="USA LOCALS",PBS
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/325811.ts
@@ -7637,9 +7637,9 @@ http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/325877.ts
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/325902.ts
 #EXTINF:-1 tvg-id="SundanceTV.us" tvg-name="SUNDANCE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11322.jpg?91806" group-title="USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",SUNDANCE
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/325805.ts
-#EXTINF:-1 tvg-id="Syfy.us" tvg-name="SYFY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6611.png?80387" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",SYFY
+#EXTINF:-1 tvg-id="Syfy.us" tvg-name="SYFY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6611.png?80387" group-title="USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",SYFY
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/325804.ts
-#EXTINF:-1 tvg-id="Syfy.us" tvg-name="SYFY WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6611.png?46941" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",SYFY WEST
+#EXTINF:-1 tvg-id="Syfy.us" tvg-name="SYFY WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6611.png?46941" group-title="USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",SYFY WEST
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/325878.ts
 #EXTINF:-1 tvg-id="" tvg-name="SPECTRUM BAY NEWS 9" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10715.jpg?56020" group-title="USA NEWS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",SPECTRUM BAY NEWS 9
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/737839.ts
@@ -16545,7 +16545,7 @@ http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/508003.ts
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1965755.ts
 #EXTINF:-1 tvg-id="" tvg-name="FANTASY SPORTS NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8308.png?25995" group-title="USA SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",FANTASY SPORTS NETWORK
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/736024.ts
-#EXTINF:-1 tvg-id="" tvg-name="SPIKE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/668.png?15947" group-title="USA ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",SPIKE
+#EXTINF:-1 tvg-id="" tvg-name="SPIKE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/668.png?15947" group-title="USA MOVIES ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",SPIKE
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/436112.ts
 #EXTINF:-1 tvg-id="SECNetwork.us" tvg-name="SEC NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8132.jpg?18046" group-title="USA SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",SEC NETWORK
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/549252.ts
@@ -16923,7 +16923,7 @@ http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940135.ts
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940134.ts
 #EXTINF:-1 tvg-id="" tvg-name="End | Sporting CP vs. Estoril Praia | all | 22-12-2026 | 21:40 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 24" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",End | Sporting CP vs. Estoril Praia | all | 22-12-2026 | 21:40 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 24
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940133.ts
-#EXTINF:-1 tvg-id="" tvg-name="Live | Santa Cruz Warriors vs. Grand Rapids Gold | all | 8K EXCLUSIVE | US: SOCCER PPV 25" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Live | Santa Cruz Warriors vs. Grand Rapids Gold | all | 8K EXCLUSIVE | US: SOCCER PPV 25
+#EXTINF:-1 tvg-id="" tvg-name="End | Santa Cruz Warriors vs. Grand Rapids Gold | all | 22-12-2026 | 22:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 25" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",End | Santa Cruz Warriors vs. Grand Rapids Gold | all | 22-12-2026 | 22:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 25
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940132.ts
 #EXTINF:-1 tvg-id="" tvg-name="Live | Oakland vs. #5 Michigan State | all | 8K EXCLUSIVE | US: SOCCER PPV 26" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Live | Oakland vs. #5 Michigan State | all | 8K EXCLUSIVE | US: SOCCER PPV 26
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940131.ts
@@ -16933,37 +16933,37 @@ http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940130.ts
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940129.ts
 #EXTINF:-1 tvg-id="" tvg-name="Live | South Florida vs. Charleston | all | 8K EXCLUSIVE | US: SOCCER PPV 29" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Live | South Florida vs. Charleston | all | 8K EXCLUSIVE | US: SOCCER PPV 29
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940128.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Sirens vs. Sceptres | all | 22-12-2026 | 00:57 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 30" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Sirens vs. Sceptres | all | 22-12-2026 | 00:57 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 30
+#EXTINF:-1 tvg-id="" tvg-name="Live | Sirens vs. Sceptres | all | 8K EXCLUSIVE | US: SOCCER PPV 30" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Live | Sirens vs. Sceptres | all | 8K EXCLUSIVE | US: SOCCER PPV 30
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940127.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Pistons vs. Thunder | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 31" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Pistons vs. Thunder | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 31
+#EXTINF:-1 tvg-id="" tvg-name="Live | Pistons vs. Thunder | all | 8K EXCLUSIVE | US: SOCCER PPV 31" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Live | Pistons vs. Thunder | all | 8K EXCLUSIVE | US: SOCCER PPV 31
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940126.ts
 #EXTINF:-1 tvg-id="" tvg-name="Next | Raptors vs. Wizards | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 32" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Raptors vs. Wizards | all | 22-12-2026 | 01:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 32
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940125.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | UC San Diego vs. San Jose State | all | 22-12-2026 | 01:29 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 33" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | UC San Diego vs. San Jose State | all | 22-12-2026 | 01:29 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 33
+#EXTINF:-1 tvg-id="" tvg-name="Next | UC San Diego vs. San Jose State | all | 23-12-2026 | 01:29 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 33" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | UC San Diego vs. San Jose State | all | 23-12-2026 | 01:29 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 33
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940124.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | LOVB Miami at LOVB Minnesota | all | 22-12-2026 | 01:55 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 34" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | LOVB Miami at LOVB Minnesota | all | 22-12-2026 | 01:55 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 34
+#EXTINF:-1 tvg-id="" tvg-name="Next | LOVB Miami at LOVB Minnesota | all | 23-12-2026 | 01:55 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 34" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | LOVB Miami at LOVB Minnesota | all | 23-12-2026 | 01:55 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 34
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940123.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | UMBC vs. Grand Canyon | all | 22-12-2026 | 01:59 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 35" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | UMBC vs. Grand Canyon | all | 22-12-2026 | 01:59 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 35
+#EXTINF:-1 tvg-id="" tvg-name="Next | UMBC vs. Grand Canyon | all | 23-12-2026 | 01:59 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 35" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | UMBC vs. Grand Canyon | all | 23-12-2026 | 01:59 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 35
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940122.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Monterrey vs. América | all | 22-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 36" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Monterrey vs. América | all | 22-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 36
+#EXTINF:-1 tvg-id="" tvg-name="Next | Monterrey vs. América | all | 23-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 36" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Monterrey vs. América | all | 23-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 36
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940121.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Purdue Fort Wayne vs. Wisconsin | all | 22-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 37" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Purdue Fort Wayne vs. Wisconsin | all | 22-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 37
+#EXTINF:-1 tvg-id="" tvg-name="Next | Purdue Fort Wayne vs. Wisconsin | all | 23-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 37" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Purdue Fort Wayne vs. Wisconsin | all | 23-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 37
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940120.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Dec 23 - PTT Hyogo | all | 22-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 38" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Dec 23 - PTT Hyogo | all | 22-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 38
+#EXTINF:-1 tvg-id="" tvg-name="Next | Dec 23 - PTT Hyogo | all | 23-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 38" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Dec 23 - PTT Hyogo | all | 23-12-2026 | 02:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 38
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940119.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Creighton vs. Xavier | all | 22-12-2026 | 02:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 39" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Creighton vs. Xavier | all | 22-12-2026 | 02:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 39
+#EXTINF:-1 tvg-id="" tvg-name="Next | Creighton vs. Xavier | all | 23-12-2026 | 02:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 39" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Creighton vs. Xavier | all | 23-12-2026 | 02:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 39
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940118.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Mavericks vs. Warriors | all | 22-12-2026 | 04:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 40" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Mavericks vs. Warriors | all | 22-12-2026 | 04:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 40
+#EXTINF:-1 tvg-id="" tvg-name="Next | Mavericks vs. Warriors | all | 23-12-2026 | 04:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 40" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Mavericks vs. Warriors | all | 23-12-2026 | 04:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 40
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940117.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Chris Vernon Show | all | 22-12-2026 | 18:57 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 41" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Chris Vernon Show | all | 22-12-2026 | 18:57 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 41
+#EXTINF:-1 tvg-id="" tvg-name="End | Chris Vernon Show | all | 22-12-2026 | 18:57 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 41" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",End | Chris Vernon Show | all | 22-12-2026 | 18:57 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 41
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940116.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Golden Knights vs. Ducks | all | 22-12-2026 | 03:15 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 42" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Golden Knights vs. Ducks | all | 22-12-2026 | 03:15 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 42
+#EXTINF:-1 tvg-id="" tvg-name="Next | Golden Knights vs. Ducks | all | 23-12-2026 | 03:15 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 42" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Golden Knights vs. Ducks | all | 23-12-2026 | 03:15 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 42
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940115.ts
-#EXTINF:-1 tvg-id="" tvg-name="Next | Fleet vs. Goldeneyes | all | 22-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 43" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Fleet vs. Goldeneyes | all | 22-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 43
+#EXTINF:-1 tvg-id="" tvg-name="Next | Fleet vs. Goldeneyes | all | 23-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 43" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Fleet vs. Goldeneyes | all | 23-12-2026 | 03:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 43
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940114.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 44" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 44
+#EXTINF:-1 tvg-id="" tvg-name="Next | Cal Poly vs. UNLV | all | 23-12-2026 | 03:59 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 44" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Cal Poly vs. UNLV | all | 23-12-2026 | 03:59 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 44
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940113.ts
-#EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 45" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 45
+#EXTINF:-1 tvg-id="" tvg-name="Next | Western Michigan vs. #15 USC | all | 23-12-2026 | 04:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 45" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",Next | Western Michigan vs. #15 USC | all | 23-12-2026 | 04:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 45
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940112.ts
 #EXTINF:-1 tvg-id="" tvg-name="NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 46" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="USA SOCCER PPV",NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: SOCCER PPV 46
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1940111.ts
@@ -19147,7 +19147,7 @@ http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1970972.ts
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1970971.ts
 #EXTINF:-1 tvg-id="" tvg-name="LIVE | WAS - WIZARDS VS TOR - RAPTORS | Tue 22 Dec 18:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13734.png?ver=55075" group-title="USA NBA PASS PPV ⁸ᴷ",LIVE | WAS - WIZARDS VS TOR - RAPTORS | Tue 22 Dec 18:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 1
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1634335.ts
-#EXTINF:-1 tvg-id="" tvg-name="NEXT | OKC - THUNDER VS DET - PISTONS | Tue 22 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13734.png?ver=55075" group-title="USA NBA PASS PPV ⁸ᴷ",NEXT | OKC - THUNDER VS DET - PISTONS | Tue 22 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 2
+#EXTINF:-1 tvg-id="" tvg-name="LIVE | OKC - THUNDER VS DET - PISTONS | Tue 22 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13734.png?ver=55075" group-title="USA NBA PASS PPV ⁸ᴷ",LIVE | OKC - THUNDER VS DET - PISTONS | Tue 22 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 2
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1634334.ts
 #EXTINF:-1 tvg-id="" tvg-name="NEXT | GSW - WARRIORS VS DAL - MAVERICKS | Tue 22 Dec 21:30 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13734.png?ver=55075" group-title="USA NBA PASS PPV ⁸ᴷ",NEXT | GSW - WARRIORS VS DAL - MAVERICKS | Tue 22 Dec 21:30 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 3
 http://apps.hrshsauras.top/live/1867a8dea2/c34ad28eba/1634333.ts
