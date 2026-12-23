@@ -3369,7 +3369,9 @@
         "occurrence": 0
       },
       "set": {
-        "tvg_id": "wivb.us"
+        "name": "CBC News Network",
+        "tvg_id": "cbcnews.ca",
+        "group_title": "CANADA NEWS"
       }
     },
     {
@@ -3382,9 +3384,8 @@
         "epg_source": "",
         "occurrence": 0
       },
-      "set": {
-        "tvg_id": "citytvtoronto.ca"
-      }
+      "set": {},
+      "remove": true
     },
     {
       "id": "WyIiLCJOQkMgNSAoS0lORykgU0VBVFRMRSBXQSAoRCkg4bS_4bSs4bWCIiwiVVNBIExPQ0FMUyIsIk5CQyA1IChLSU5HKSBTRUFUVExFIFdBIChEKSDhtL_htKzhtYIiLCIiLDBd",
@@ -3763,6 +3764,22 @@
       "set": {
         "tvg_id": "CTVLIFECHANNEL(English).ca",
         "group_title": "CANADA ENTERTAINMENT"
+      }
+    },
+    {
+      "id": "WyIiLCJDQlMgV0VTVCIsIkNBTkFEQSBFTlRFUlRBSU5NRU5UIiwiQ0JTIFdFU1QiLCIiLDBd",
+      "match": {
+        "tvg_id": "",
+        "tvg_name": "CBS WEST",
+        "group_title": "CANADA ENTERTAINMENT",
+        "title": "CBS WEST",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "name": "CBC News Network",
+        "tvg_id": "cbcnews.ca",
+        "group_title": "CANADA NEWS"
       }
     }
   ]
