@@ -44,7 +44,9 @@
     "Dabl",
     "Comedy Central",
     "MTV @ USA MUSIC",
-    "MTV 2 @ USA MUSIC"
+    "MTV 2 @ USA MUSIC",
+    "MTV Live",
+    "E! Entertainment @ USA ENTERTAINMENT"
   ],
   "mom": [
     "Adult Swim",
@@ -88,7 +90,9 @@
     "Dabl",
     "Comedy Central",
     "MTV @ USA MUSIC",
-    "MTV 2 @ USA MUSIC"
+    "MTV 2 @ USA MUSIC",
+    "MTV Live",
+    "E! Entertainment @ USA ENTERTAINMENT"
   ],
   "josh": [
     "Adult Swim",
@@ -132,7 +136,9 @@
     "Dabl",
     "Comedy Central",
     "MTV @ USA MUSIC",
-    "MTV 2 @ USA MUSIC"
+    "MTV 2 @ USA MUSIC",
+    "MTV Live",
+    "E! Entertainment @ USA ENTERTAINMENT"
   ],
   "test": "wes"
 }

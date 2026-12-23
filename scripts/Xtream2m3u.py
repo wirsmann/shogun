@@ -677,7 +677,9 @@ CHANNEL_GROUP_MOVES = {
                "INDIEPLEX", "RETROPLEX", "NET MOVIES", "EL REY", "LIFETIME MOVIE",
                "SHOWTIME", "STARZ", "CINEMAX", "EPIX", "MOVIEPLEX", "THE MOVIE CHANNEL",
                "SONY MOVIE", "FX MOVIES", "SCREENPIX", "ACTION MAX", "MOREMAX", "MOVIEMAX",
-               "OUTERMAX"),
+               "OUTERMAX",
+               # Wes moved these from ENTERTAINMENT (2026-12-22)
+               "SPIKE", "PARAMOUNT", "SYFY"),
     # Sports before News so "ESPN NEWS" stays with sports.
     "Sports": ("GOLF", "NBA TV", "ONE SOCCER", "FIGHT NETWORK", "THE FIGHT NETWORK", "WFN",
                "WORLD FISHING NETWORK", "GINX ESPORTS", "ACC NETWORK", "SEC NETWORK", "MSG",
@@ -705,7 +707,7 @@ CHANNEL_GROUP_MOVES = {
     # Drama/entertainment channels: back to the country's general group
     # (CANADA ENTERTAINMENT / USA ENTERTAINMENT) wherever the provider filed them.
     "General": ("LIFETIME", "ABC SPARK", "FOX SOUL", "FX", "FXX", "SHOWCASE", "ADULT SWIM",
-                "CTV DRAMA", "CTV COMEDY", "CTV SCIFI", "CTV LIFE", "SPIKE", "FETV", "START TV",
+                "CTV DRAMA", "CTV COMEDY", "CTV SCIFI", "CTV LIFE", "FETV", "START TV",
                 "INSP", "BYU TV"),
     "Lifestyle": ("HGTV", "FOOD NETWORK", "COOKING", "THE COOKING CHANNEL", "DIY", "TLC",
                   "TRAVEL", "W NETWORK", "W-NETWORK", "SLICE", "GUSTO", "MAKEFUL",
