@@ -691,7 +691,7 @@ CHANNEL_GROUP_MOVES = {
                "MLB NETWORK", "NHL NETWORK", "BIG TEN", "PAC 12", "TENNIS", "WILLOW", "NESN",
                "YES NETWORK", "SPORTSMAN", "OLYMPIC CHANNEL"),
     # Anything with the word NEWS in it lands here too (e.g. "CBC WINDSOR NEWS").
-    "News": ("CNBC", "CNN", "CP24", "CPAC", "HLN", "MSNBC", "FOX NEWS", "FOX BUSINESS", "BNN",
+    "News": ("CNBC", "CNN", "CP24", "CPAC", "MSNBC", "FOX NEWS", "FOX BUSINESS", "BNN",
              "BUSINESS NEWS NETWORK", "CBC NEWS", "CTV NEWS", "GLOBAL NEWS", "CITY NEWS",
              "ABC NEWS", "CBS NEWS", "LIVENOW", "BLOOMBERG", "C-SPAN", "AL JAZEERA",
              "WEATHER NETWORK", "THE WEATHER CHANNEL", "CHEDDAR", "LOCAL NOW",

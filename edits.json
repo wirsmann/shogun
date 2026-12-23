@@ -3781,6 +3781,20 @@
         "tvg_id": "cbcnews.ca",
         "group_title": "CANADA NEWS"
       }
+    },
+    {
+      "id": "WyJITE4uY2EiLCJITE4iLCJDQU5BREEgTkVXUyIsIkhMTiIsIiIsMF0",
+      "match": {
+        "tvg_id": "HLN.ca",
+        "tvg_name": "HLN",
+        "group_title": "CANADA NEWS",
+        "title": "HLN",
+        "epg_source": "",
+        "occurrence": 0
+      },
+      "set": {
+        "group_title": "CANADA DOCUMENTARY"
+      }
     }
   ]
 }
