@@ -51,7 +51,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325797.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/498720.ts
 #EXTINF:-1 tvg-id="CTVLIFECHANNEL(English).ca" tvg-name="CTV LIFE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14810.png?16359" group-title="#FAVS",CTV LIFE
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/498802.ts
-#EXTINF:-1 tvg-id="WABCDT.us" tvg-name="ABC 7 NEW YORK WABC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="#FAVS",ABC 7 NEW YORK WABC
+#EXTINF:-1 tvg-id="wabcdt.us" tvg-name="ABC 7 NEW YORK WABC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="#FAVS",ABC 7 NEW YORK WABC
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2006994.ts
 #EXTINF:-1 tvg-id="WIVB.us" tvg-name="CBS 4 BUFFALO WIVB" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?ver=58093" group-title="#FAVS",CBS 4 BUFFALO WIVB
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/430013.ts
@@ -273,7 +273,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/611721.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/706429.ts
 #EXTINF:-1 tvg-id="CHRO.ca" tvg-name="CTV2 OTTAWA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?31230" group-title="CANADA LOCALS",CTV2 OTTAWA
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/498756.ts
-#EXTINF:-1 tvg-id="CrimeInvestigation.ca" tvg-name="CRIME & INVESTIGATION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7953.jpg?23469" group-title="CANADA DOCUMENTARY",CRIME & INVESTIGATION
+#EXTINF:-1 tvg-id="crimeinvestigation.ca" tvg-name="CRIME & INVESTIGATION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7953.jpg?23469" group-title="CANADA DOCUMENTARY",CRIME & INVESTIGATION
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/498763.ts
 #EXTINF:-1 tvg-id="ctvmontreal.ca" tvg-name="CTV NEWS MONTREAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6453.png?86206" group-title="CANADA NEWS",CTV NEWS MONTREAL
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/498629.ts
@@ -307,9 +307,9 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1709470.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1260957.ts
 #EXTINF:-1 tvg-id="dejaview.ca" tvg-name="DEJAVIEW" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8101.jpg?25236" group-title="CANADA ENTERTAINMENT",DEJAVIEW
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/498753.ts
-#EXTINF:-1 tvg-id="DiscoveryChannel.ca" tvg-name="DISCOVERY CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14077.png?26906" group-title="CANADA DOCUMENTARY",DISCOVERY CANADA
+#EXTINF:-1 tvg-id="discoverychannel.ca" tvg-name="DISCOVERY CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14077.png?26906" group-title="CANADA DOCUMENTARY",DISCOVERY CANADA
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/498752.ts
-#EXTINF:-1 tvg-id="DiscoveryScience.ca" tvg-name="CTV NATURE CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?31025" group-title="CANADA DOCUMENTARY",CTV NATURE CANADA
+#EXTINF:-1 tvg-id="discoveryscience.ca" tvg-name="CTV NATURE CANADA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/929.jpg?31025" group-title="CANADA DOCUMENTARY",CTV NATURE CANADA
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/498751.ts
 #EXTINF:-1 tvg-id="disneychannel.ca" tvg-name="DISNEY CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/634.jpg?92922" group-title="CANADA KIDS",DISNEY CHANNEL
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/498750.ts
@@ -649,7 +649,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/414197.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/414052.ts
 #EXTINF:-1 tvg-id="tlc.ca" tvg-name="TLC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1421.png?88361" group-title="CANADA DOCUMENTARY",TLC
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/414111.ts
-#EXTINF:-1 tvg-id="cookingchannel.ca" tvg-name="THE COOKING CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8272.jpg?5907" group-title="CANADA DOCUMENTARY",THE COOKING CHANNEL
+#EXTINF:-1 tvg-id="CookingChannel.ca" tvg-name="THE COOKING CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8272.jpg?5907" group-title="CANADA DOCUMENTARY",THE COOKING CHANNEL
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/414187.ts
 #EXTINF:-1 tvg-id="wnetwork.ca" tvg-name="W-NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/4723.jpg?52858" group-title="CANADA DOCUMENTARY",W-NETWORK
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/414106.ts
@@ -767,11 +767,11 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/414189.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/414186.ts
 #EXTINF:-1 tvg-id="animalplanet.ca" tvg-name="CTV WILD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/626.png?10765" group-title="CANADA DOCUMENTARY",CTV WILD
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/414083.ts
-#EXTINF:-1 tvg-id="CrimeInvestigation.ca" tvg-name="CRIME + INVERSTIGATION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7953.jpg?7537" group-title="CANADA DOCUMENTARY",CRIME + INVERSTIGATION
+#EXTINF:-1 tvg-id="crimeinvestigation.ca" tvg-name="CRIME + INVERSTIGATION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7953.jpg?7537" group-title="CANADA DOCUMENTARY",CRIME + INVERSTIGATION
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/414073.ts
-#EXTINF:-1 tvg-id="DiscoveryChannel.ca" tvg-name="DISCOVERY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/618.jpg?24942" group-title="CANADA DOCUMENTARY",DISCOVERY
+#EXTINF:-1 tvg-id="discoverychannel.ca" tvg-name="DISCOVERY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/618.jpg?24942" group-title="CANADA DOCUMENTARY",DISCOVERY
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/414076.ts
-#EXTINF:-1 tvg-id="DiscoveryScience.ca" tvg-name="DISCOVERY SCIENCE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/620.jpg?49458" group-title="CANADA DOCUMENTARY" channel-studio-id="WyJkaXNjb3ZlcnlzY2llbmNlLmNhIiwiRElTQ09WRVJZIFNDSUVOQ0UiLCJDQU5BREEgRE9DVU1FTlRBUlkiLCJESVNDT1ZFUlkgU0NJRU5DRSIsIiIsMF0",DISCOVERY SCIENCE
+#EXTINF:-1 tvg-id="discoveryscience.ca" tvg-name="DISCOVERY SCIENCE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/620.jpg?49458" group-title="CANADA DOCUMENTARY" channel-studio-id="WyJkaXNjb3ZlcnlzY2llbmNlLmNhIiwiRElTQ09WRVJZIFNDSUVOQ0UiLCJDQU5BREEgRE9DVU1FTlRBUlkiLCJESVNDT1ZFUlkgU0NJRU5DRSIsIiIsMF0",DISCOVERY SCIENCE
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/414077.ts
 #EXTINF:-1 tvg-id="DiscoveryVelocity.ca" tvg-name="DISCOVERY VELOCITY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8269.jpg?3946" group-title="CANADA DOCUMENTARY",DISCOVERY VELOCITY
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/414078.ts
@@ -1479,7 +1479,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163297.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163296.ts
 #EXTINF:-1 tvg-id="AntiquesRoadshowUK.us" tvg-name="AT&T: ANTIQUES ROAD TRIP" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: ANTIQUES ROAD TRIP
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163295.ts
-#EXTINF:-1 tvg-id="antiquesroadshowuk.us" tvg-name="AT&T: ANTIQUES ROADSHOW UK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: ANTIQUES ROADSHOW UK
+#EXTINF:-1 tvg-id="AntiquesRoadshowUK.us" tvg-name="AT&T: ANTIQUES ROADSHOW UK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: ANTIQUES ROADSHOW UK
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163294.ts
 #EXTINF:-1 tvg-id="arewethereyet.us" tvg-name="AT&T: ARE WE THERE YET?" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: ARE WE THERE YET?
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163293.ts
@@ -1631,7 +1631,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163221.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163220.ts
 #EXTINF:-1 tvg-id="cbsboston.us" tvg-name="AT&T: CBS NEWS BOSTON" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: CBS NEWS BOSTON
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163219.ts
-#EXTINF:-1 tvg-id="cbsnews.us" tvg-name="AT&T: CBS NEWS CHICAGO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: CBS NEWS CHICAGO
+#EXTINF:-1 tvg-id="CBSNews.us" tvg-name="AT&T: CBS NEWS CHICAGO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: CBS NEWS CHICAGO
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163218.ts
 #EXTINF:-1 tvg-id="cbsnewscolorado.us" tvg-name="AT&T: CBS NEWS COLORADO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: CBS NEWS COLORADO
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163217.ts
@@ -1763,7 +1763,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163155.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163154.ts
 #EXTINF:-1 tvg-id="" tvg-name="AT&T: COWBOY+ SPORTS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: COWBOY+ SPORTS
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163153.ts
-#EXTINF:-1 tvg-id="storytelevision.us" tvg-name="AT&T: CREATOR TELEVISION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: CREATOR TELEVISION
+#EXTINF:-1 tvg-id="StoryTelevision.us" tvg-name="AT&T: CREATOR TELEVISION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: CREATOR TELEVISION
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163152.ts
 #EXTINF:-1 tvg-id="" tvg-name="AT&T: CRIME & JUSTICE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: CRIME & JUSTICE
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163151.ts
@@ -1905,7 +1905,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163084.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163083.ts
 #EXTINF:-1 tvg-id="familyfeud.us" tvg-name="AT&T: FAMILY FEUD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: FAMILY FEUD
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163082.ts
-#EXTINF:-1 tvg-id="fmc.us" tvg-name="AT&T: FAMILY FEUD CLASSIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: FAMILY FEUD CLASSIC
+#EXTINF:-1 tvg-id="FMC.us" tvg-name="AT&T: FAMILY FEUD CLASSIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: FAMILY FEUD CLASSIC
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163081.ts
 #EXTINF:-1 tvg-id="" tvg-name="AT&T: FAMILY UNSCRIPTED" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: FAMILY UNSCRIPTED
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2163080.ts
@@ -2547,7 +2547,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162759.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162758.ts
 #EXTINF:-1 tvg-id="sacramentokings:nbaleaguepass.us" tvg-name="AT&T: PORTLAND TRAIL BLAZERS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: PORTLAND TRAIL BLAZERS
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162757.ts
-#EXTINF:-1 tvg-id="portlandia.us" tvg-name="AT&T: PORTLANDIA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: PORTLANDIA
+#EXTINF:-1 tvg-id="Portlandia.us" tvg-name="AT&T: PORTLANDIA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: PORTLANDIA
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162756.ts
 #EXTINF:-1 tvg-id="" tvg-name="AT&T: POWER RANGERS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: POWER RANGERS
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162755.ts
@@ -2597,7 +2597,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162733.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162732.ts
 #EXTINF:-1 tvg-id="revolt.us" tvg-name="AT&T: REVOLT MIXTAPE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: REVOLT MIXTAPE
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162731.ts
-#EXTINF:-1 tvg-id="Revolt.us" tvg-name="AT&T: REVOLT TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: REVOLT TV
+#EXTINF:-1 tvg-id="revolt.us" tvg-name="AT&T: REVOLT TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: REVOLT TV
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162730.ts
 #EXTINF:-1 tvg-id="rigtv.us" tvg-name="AT&T: RIGTV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: RIGTV
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162728.ts
@@ -2749,7 +2749,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162656.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162655.ts
 #EXTINF:-1 tvg-id="" tvg-name="AT&T: STASH TV SCREAMS & SCARES" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: STASH TV SCREAMS & SCARES
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162654.ts
-#EXTINF:-1 tvg-id="starzencoreclassics.us" tvg-name="AT&T: STASH TV THE CLASSICS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: STASH TV THE CLASSICS
+#EXTINF:-1 tvg-id="StarzEncoreClassics.us" tvg-name="AT&T: STASH TV THE CLASSICS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: STASH TV THE CLASSICS
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162653.ts
 #EXTINF:-1 tvg-id="StingrayClassicRock.us" tvg-name="AT&T: STINGRAY CLASSIC ROCK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: STINGRAY CLASSIC ROCK
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162652.ts
@@ -2929,7 +2929,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162565.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162564.ts
 #EXTINF:-1 tvg-id="TVLand.us" tvg-name="AT&T: TV LAND" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: TV LAND
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162563.ts
-#EXTINF:-1 tvg-id="TVOne.us" tvg-name="AT&T: TV ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: TV ONE
+#EXTINF:-1 tvg-id="tvone.us" tvg-name="AT&T: TV ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: TV ONE
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162562.ts
 #EXTINF:-1 tvg-id="" tvg-name="AT&T: TV ONE CRIME & JUSTICE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="USA AT&T",AT&T: TV ONE CRIME & JUSTICE
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162561.ts
@@ -3131,7 +3131,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1537022.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1537021.ts
 #EXTINF:-1 tvg-id="" tvg-name="PRIME: ABC7 LOS ANGELES" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: ABC7 LOS ANGELES
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1537020.ts
-#EXTINF:-1 tvg-id="WABCDT.us" tvg-name="PRIME: ABC7 NEW YORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: ABC7 NEW YORK
+#EXTINF:-1 tvg-id="wabcdt.us" tvg-name="PRIME: ABC7 NEW YORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: ABC7 NEW YORK
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1537019.ts
 #EXTINF:-1 tvg-id="accdigitalnetwork.us" tvg-name="PRIME: ACC DIGITAL NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: ACC DIGITAL NETWORK
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1537018.ts
@@ -3199,7 +3199,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1536983.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1536982.ts
 #EXTINF:-1 tvg-id="AntiquesRoadshowUK.us" tvg-name="PRIME: ANTIQUES ROAD TRIP" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: ANTIQUES ROAD TRIP
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1536981.ts
-#EXTINF:-1 tvg-id="antiquesroadshowuk.us" tvg-name="PRIME: ANTIQUES ROADSHOW UK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: ANTIQUES ROADSHOW UK
+#EXTINF:-1 tvg-id="AntiquesRoadshowUK.us" tvg-name="PRIME: ANTIQUES ROADSHOW UK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: ANTIQUES ROADSHOW UK
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1536980.ts
 #EXTINF:-1 tvg-id="" tvg-name="PRIME: AQUI Y AHORA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: AQUI Y AHORA
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1536979.ts
@@ -3301,7 +3301,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1536916.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1536915.ts
 #EXTINF:-1 tvg-id="cbsboston.us" tvg-name="PRIME: CBS NEWS BOSTON" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: CBS NEWS BOSTON
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1536914.ts
-#EXTINF:-1 tvg-id="cbsnews.us" tvg-name="PRIME: CBS NEWS CHICAGO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: CBS NEWS CHICAGO
+#EXTINF:-1 tvg-id="CBSNews.us" tvg-name="PRIME: CBS NEWS CHICAGO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: CBS NEWS CHICAGO
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1536913.ts
 #EXTINF:-1 tvg-id="cbsnewscolorado.us" tvg-name="PRIME: CBS NEWS COLORADO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: CBS NEWS COLORADO
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1536912.ts
@@ -3989,7 +3989,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1536512.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1536511.ts
 #EXTINF:-1 tvg-id="" tvg-name="PRIME: POKÉMON" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: POKÉMON
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1536509.ts
-#EXTINF:-1 tvg-id="portlandia.us" tvg-name="PRIME: PORTLANDIA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: PORTLANDIA
+#EXTINF:-1 tvg-id="Portlandia.us" tvg-name="PRIME: PORTLANDIA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: PORTLANDIA
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1536508.ts
 #EXTINF:-1 tvg-id="" tvg-name="PRIME: POWER RANGERS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="USA PRIME",PRIME: POWER RANGERS
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1536507.ts
@@ -4681,7 +4681,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162140.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162139.ts
 #EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-name="TV: ABC NEWS LIVE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: ABC NEWS LIVE
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162138.ts
-#EXTINF:-1 tvg-id="WABCDT.us" tvg-name="TV: ABC7 NEW YORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: ABC7 NEW YORK
+#EXTINF:-1 tvg-id="wabcdt.us" tvg-name="TV: ABC7 NEW YORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: ABC7 NEW YORK
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162137.ts
 #EXTINF:-1 tvg-id="accdigitalnetwork.us" tvg-name="TV: ACC DIGITAL NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: ACC DIGITAL NETWORK
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162136.ts
@@ -4761,7 +4761,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162100.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162099.ts
 #EXTINF:-1 tvg-id="bizarrefoodswithandrewzimmern.us" tvg-name="TV: BIZARRE FOODS WITH ANDREW ZIMMERN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: BIZARRE FOODS WITH ANDREW ZIMMERN
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162098.ts
-#EXTINF:-1 tvg-id="bloomberg.us" tvg-name="TV: BLOOMBERG TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: BLOOMBERG TV
+#EXTINF:-1 tvg-id="Bloomberg.us" tvg-name="TV: BLOOMBERG TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: BLOOMBERG TV
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162097.ts
 #EXTINF:-1 tvg-id="" tvg-name="TV: BOB ROSS CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: BOB ROSS CHANNEL
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162096.ts
@@ -4803,7 +4803,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162079.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162078.ts
 #EXTINF:-1 tvg-id="ClassicCinema.us" tvg-name="TV: CLASSIC CINEMA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: CLASSIC CINEMA
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162077.ts
-#EXTINF:-1 tvg-id="CleoTV.us" tvg-name="TV: CLEO TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: CLEO TV
+#EXTINF:-1 tvg-id="cleotv.us" tvg-name="TV: CLEO TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: CLEO TV
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162076.ts
 #EXTINF:-1 tvg-id="CMT.us" tvg-name="TV: CMT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: CMT
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162075.ts
@@ -4821,7 +4821,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162070.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162069.ts
 #EXTINF:-1 tvg-id="comedydynamics.us" tvg-name="TV: COMEDY DYNAMICS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: COMEDY DYNAMICS
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162068.ts
-#EXTINF:-1 tvg-id="comedytv.us" tvg-name="TV: COMEDY TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: COMEDY TV
+#EXTINF:-1 tvg-id="ComedyTV.us" tvg-name="TV: COMEDY TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: COMEDY TV
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162067.ts
 #EXTINF:-1 tvg-id="ConfessByNosey.us" tvg-name="TV: CONFESS BY NOSEY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: CONFESS BY NOSEY
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162066.ts
@@ -4929,7 +4929,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162016.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162015.ts
 #EXTINF:-1 tvg-id="" tvg-name="TV: FAMILY FEUD (STEVE HARVEY)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: FAMILY FEUD (STEVE HARVEY)
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162014.ts
-#EXTINF:-1 tvg-id="fmc.us" tvg-name="TV: FAMILY MOVIE CLASSICS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: FAMILY MOVIE CLASSICS
+#EXTINF:-1 tvg-id="FMC.us" tvg-name="TV: FAMILY MOVIE CLASSICS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: FAMILY MOVIE CLASSICS
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162013.ts
 #EXTINF:-1 tvg-id="fandueltv.us" tvg-name="TV: FANDUEL TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: FANDUEL TV
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2162011.ts
@@ -5209,7 +5209,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161874.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161873.ts
 #EXTINF:-1 tvg-id="Pop.uk" tvg-name="TV: POP" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: POP
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161872.ts
-#EXTINF:-1 tvg-id="portlandia.us" tvg-name="TV: PORTLANDIA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: PORTLANDIA
+#EXTINF:-1 tvg-id="Portlandia.us" tvg-name="TV: PORTLANDIA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: PORTLANDIA
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161871.ts
 #EXTINF:-1 tvg-id="powernation.us" tvg-name="TV: POWERNATION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: POWERNATION
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161870.ts
@@ -5233,7 +5233,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161859.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161858.ts
 #EXTINF:-1 tvg-id="reelzchannel.us" tvg-name="TV: REELZCHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: REELZCHANNEL
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161857.ts
-#EXTINF:-1 tvg-id="Revolt.us" tvg-name="TV: REVOLT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: REVOLT
+#EXTINF:-1 tvg-id="revolt.us" tvg-name="TV: REVOLT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: REVOLT
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161856.ts
 #EXTINF:-1 tvg-id="rigtv.us" tvg-name="TV: RIG TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: RIG TV
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161854.ts
@@ -5287,7 +5287,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161831.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161830.ts
 #EXTINF:-1 tvg-id="SportsNetPittsburghAlternate.us" tvg-name="TV: SPORTSNET PITTSBURGH ALTERNATE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: SPORTSNET PITTSBURGH ALTERNATE
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161829.ts
-#EXTINF:-1 tvg-id="Stadium.us" tvg-name="TV: STADIUM STREAM" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: STADIUM STREAM
+#EXTINF:-1 tvg-id="stadium.us" tvg-name="TV: STADIUM STREAM" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: STADIUM STREAM
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161828.ts
 #EXTINF:-1 tvg-id="StartTV.us" tvg-name="TV: START TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: START TV
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161827.ts
@@ -5413,7 +5413,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161768.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161767.ts
 #EXTINF:-1 tvg-id="TVLand.us" tvg-name="TV: TV LAND" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: TV LAND
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161766.ts
-#EXTINF:-1 tvg-id="TVOne.us" tvg-name="TV: TV ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: TV ONE
+#EXTINF:-1 tvg-id="tvone.us" tvg-name="TV: TV ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: TV ONE
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161765.ts
 #EXTINF:-1 tvg-id="UniMas.us" tvg-name="TV: UNIMAS WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: UNIMAS WEST
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161764.ts
@@ -5449,7 +5449,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161749.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161748.ts
 #EXTINF:-1 tvg-id="" tvg-name="TV: WOMEN'S SPORTS NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: WOMEN'S SPORTS NETWORK
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161747.ts
-#EXTINF:-1 tvg-id="YahooFinance.us" tvg-name="TV: YAHOO FINANCE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: YAHOO FINANCE
+#EXTINF:-1 tvg-id="yahoofinance.us" tvg-name="TV: YAHOO FINANCE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: YAHOO FINANCE
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161746.ts
 #EXTINF:-1 tvg-id="" tvg-name="TV: YAHOO SPORTS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="USA TV",TV: YAHOO SPORTS
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2161745.ts
@@ -5523,9 +5523,9 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/436543.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325831.ts
 #EXTINF:-1 tvg-id="ComedyCentral.us" tvg-name="COMEDY CENTRAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/749.png?33276" group-title="USA ENTERTAINMENT",COMEDY CENTRAL
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325781.ts
-#EXTINF:-1 tvg-id="CleoTV.us" tvg-name="CLEO TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3023.jpg?78275" group-title="USA ENTERTAINMENT",CLEO TV
+#EXTINF:-1 tvg-id="cleotv.us" tvg-name="CLEO TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3023.jpg?78275" group-title="USA ENTERTAINMENT",CLEO TV
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/434014.ts
-#EXTINF:-1 tvg-id="comedytv.us" tvg-name="COMEDY TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2997.jpg?21570" group-title="USA ENTERTAINMENT",COMEDY TV
+#EXTINF:-1 tvg-id="ComedyTV.us" tvg-name="COMEDY TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2997.jpg?21570" group-title="USA ENTERTAINMENT",COMEDY TV
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325909.ts
 #EXTINF:-1 tvg-id="comet.us" tvg-name="COMET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3064.jpg?1960" group-title="USA ENTERTAINMENT",COMET
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325853.ts
@@ -5607,7 +5607,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325863.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/698885.ts
 #EXTINF:-1 tvg-id="GameShowNetwork.us" tvg-name="GSN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8231.png?87144" group-title="USA ENTERTAINMENT",GSN
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325819.ts
-#EXTINF:-1 tvg-id="hallmarkdrama.us" tvg-name="HALLMARK DRAMA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8225.jpg?68352" group-title="USA ENTERTAINMENT",HALLMARK DRAMA
+#EXTINF:-1 tvg-id="HallmarkDrama.us" tvg-name="HALLMARK DRAMA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8225.jpg?68352" group-title="USA ENTERTAINMENT",HALLMARK DRAMA
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325835.ts
 #EXTINF:-1 tvg-id="Hallmark.us" tvg-name="HALLMARK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8225.jpg?68871" group-title="USA ENTERTAINMENT",HALLMARK
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325790.ts
@@ -5731,7 +5731,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325809.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325808.ts
 #EXTINF:-1 tvg-id="retrotv.us" tvg-name="RETRO TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7650.png?92583" group-title="USA ENTERTAINMENT",RETRO TV
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325922.ts
-#EXTINF:-1 tvg-id="Revolt.us" tvg-name="REVOLT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11536.jpg?54750" group-title="USA MUSIC",REVOLT
+#EXTINF:-1 tvg-id="revolt.us" tvg-name="REVOLT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11536.jpg?54750" group-title="USA MUSIC",REVOLT
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325897.ts
 #EXTINF:-1 tvg-id="" tvg-name="THE SPOT 66 (WXPX) TARMA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13058.jpg?76754" group-title="USA LOCALS",THE SPOT 66 (WXPX) TARMA
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325876.ts
@@ -5789,7 +5789,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325798.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325880.ts
 #EXTINF:-1 tvg-id="TVLand.us" tvg-name="TV LAND" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8098.png?40000" group-title="USA ENTERTAINMENT",TV LAND
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325797.ts
-#EXTINF:-1 tvg-id="TVOne.us" tvg-name="TV ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1288.jpg?13049" group-title="USA ENTERTAINMENT",TV ONE
+#EXTINF:-1 tvg-id="tvone.us" tvg-name="TV ONE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1288.jpg?13049" group-title="USA ENTERTAINMENT",TV ONE
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325842.ts
 #EXTINF:-1 tvg-id="network.us" tvg-name="TVG NETWORK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8321.jpg?11432" group-title="USA SPORT",TVG NETWORK
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325906.ts
@@ -5847,7 +5847,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/1569501.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/324915.ts
 #EXTINF:-1 tvg-id="bbcworldnewsnorthamerica.us" tvg-name="BBC WORLD NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/192.png?ver=81217" group-title="USA NEWS",BBC WORLD NEWS
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325846.ts
-#EXTINF:-1 tvg-id="bloomberg.us" tvg-name="BLOOMBERG" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11569.jpg?ver=17740" group-title="USA NEWS",BLOOMBERG
+#EXTINF:-1 tvg-id="Bloomberg.us" tvg-name="BLOOMBERG" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11569.jpg?ver=17740" group-title="USA NEWS",BLOOMBERG
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325904.ts
 #EXTINF:-1 tvg-id="cnn.us" tvg-name="CNN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?28443" group-title="USA NEWS",CNN
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/324928.ts
@@ -6027,7 +6027,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/436536.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/683990.ts
 #EXTINF:-1 tvg-id="antena3internacional.us" tvg-name="ANTENA 3 INTERNACIONAL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3972.jpg?80491" group-title="USA MOVIES",ANTENA 3 INTERNACIONAL
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/436118.ts
-#EXTINF:-1 tvg-id="cinesony.us" tvg-name="CINE SONY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6320.jpg?46408" group-title="USA MOVIES",CINE SONY
+#EXTINF:-1 tvg-id="CineSONY.us" tvg-name="CINE SONY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6320.jpg?46408" group-title="USA MOVIES",CINE SONY
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/436116.ts
 #EXTINF:-1 tvg-id="MoreMax.us" tvg-name="MOREMAX" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8206.jpg?40681" group-title="USA MOVIES",MOREMAX
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325970.ts
@@ -6273,7 +6273,7 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/430254.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/430308.ts
 #EXTINF:-1 tvg-id="WLS.us" tvg-name="ABC 7 CHICAGO WLS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC 7 CHICAGO WLS
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/430304.ts
-#EXTINF:-1 tvg-id="WABCDT.us" tvg-name="ABC 7 NEW YORK WABC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC 7 NEW YORK WABC
+#EXTINF:-1 tvg-id="wabcdt.us" tvg-name="ABC 7 NEW YORK WABC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC 7 NEW YORK WABC
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/2006994.ts
 #EXTINF:-1 tvg-id="wxyz.us" tvg-name="ABC 7 DETROIT WXYZ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13621.png?ver=501" group-title="USA LOCALS",ABC 7 DETROIT WXYZ
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/430303.ts
@@ -6335,17 +6335,17 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325027.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325026.ts
 #EXTINF:-1 tvg-id="foxsports1.us" tvg-name="FOX SPORTS 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS 1
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325017.ts
-#EXTINF:-1 tvg-id="FOXSports.us" tvg-name="FOX SPORTS DETROIT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS DETROIT
+#EXTINF:-1 tvg-id="foxsports.us" tvg-name="FOX SPORTS DETROIT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS DETROIT
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325014.ts
 #EXTINF:-1 tvg-id="foxsports2.us" tvg-name="FOX SPORTS 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS 2
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325016.ts
-#EXTINF:-1 tvg-id="FOXSports.us" tvg-name="FOX SPORTS FLORIDA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS FLORIDA
+#EXTINF:-1 tvg-id="foxsports.us" tvg-name="FOX SPORTS FLORIDA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS FLORIDA
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325013.ts
-#EXTINF:-1 tvg-id="FOXSports.us" tvg-name="FOX SPORTS ARIZONA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS ARIZONA
+#EXTINF:-1 tvg-id="foxsports.us" tvg-name="FOX SPORTS ARIZONA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS ARIZONA
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325015.ts
 #EXTINF:-1 tvg-id="" tvg-name="FOX SPORTS OHIO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?70215" group-title="USA SPORT",FOX SPORTS OHIO
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325033.ts
-#EXTINF:-1 tvg-id="FOXSports.us" tvg-name="FOX SPORTS NORTH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS NORTH
+#EXTINF:-1 tvg-id="foxsports.us" tvg-name="FOX SPORTS NORTH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS NORTH
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325012.ts
 #EXTINF:-1 tvg-id="" tvg-name="FOX SPORTS MIDWEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?ver=73855" group-title="USA SPORT",FOX SPORTS MIDWEST
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325038.ts
@@ -6353,21 +6353,21 @@ http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325038.ts
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325037.ts
 #EXTINF:-1 tvg-id="" tvg-name="FOX SPORTS OKLAHOMA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?ver=73855" group-title="USA SPORT",FOX SPORTS OKLAHOMA
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325039.ts
-#EXTINF:-1 tvg-id="FOXSports.us" tvg-name="FOX SPORTS PRIME TICKET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS PRIME TICKET
+#EXTINF:-1 tvg-id="foxsports.us" tvg-name="FOX SPORTS PRIME TICKET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS PRIME TICKET
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325011.ts
-#EXTINF:-1 tvg-id="FOXSports.us" tvg-name="FOX SPORTS SAN DIEGO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12600.jpg?ver=49050" group-title="USA SPORT",FOX SPORTS SAN DIEGO
+#EXTINF:-1 tvg-id="foxsports.us" tvg-name="FOX SPORTS SAN DIEGO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12600.jpg?ver=49050" group-title="USA SPORT",FOX SPORTS SAN DIEGO
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325010.ts
-#EXTINF:-1 tvg-id="FOXSports.us" tvg-name="FOX SPORTS SOUTH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12600.jpg?ver=49050" group-title="USA SPORT",FOX SPORTS SOUTH
+#EXTINF:-1 tvg-id="foxsports.us" tvg-name="FOX SPORTS SOUTH" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12600.jpg?ver=49050" group-title="USA SPORT",FOX SPORTS SOUTH
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325008.ts
-#EXTINF:-1 tvg-id="FOXSports.us" tvg-name="FOX SPORTS SOUTHEAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12600.jpg?ver=49050" group-title="USA SPORT",FOX SPORTS SOUTHEAST
+#EXTINF:-1 tvg-id="foxsports.us" tvg-name="FOX SPORTS SOUTHEAST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12600.jpg?ver=49050" group-title="USA SPORT",FOX SPORTS SOUTHEAST
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325009.ts
-#EXTINF:-1 tvg-id="FOXSports.us" tvg-name="FOX SPORTS SOUTHWEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12600.jpg?ver=49050" group-title="USA SPORT",FOX SPORTS SOUTHWEST
+#EXTINF:-1 tvg-id="foxsports.us" tvg-name="FOX SPORTS SOUTHWEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12600.jpg?ver=49050" group-title="USA SPORT",FOX SPORTS SOUTHWEST
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325007.ts
-#EXTINF:-1 tvg-id="FOXSports.us" tvg-name="FOX SPORTS SUN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS SUN
+#EXTINF:-1 tvg-id="foxsports.us" tvg-name="FOX SPORTS SUN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS SUN
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325006.ts
-#EXTINF:-1 tvg-id="FOXSports.us" tvg-name="FOX SPORTS WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12600.jpg?ver=49050" group-title="USA SPORT",FOX SPORTS WEST
+#EXTINF:-1 tvg-id="foxsports.us" tvg-name="FOX SPORTS WEST" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12600.jpg?ver=49050" group-title="USA SPORT",FOX SPORTS WEST
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325005.ts
-#EXTINF:-1 tvg-id="FOXSports.us" tvg-name="FOX SPORTS WISCONSIN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS WISCONSIN
+#EXTINF:-1 tvg-id="foxsports.us" tvg-name="FOX SPORTS WISCONSIN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?46964" group-title="USA SPORT",FOX SPORTS WISCONSIN
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325004.ts
 #EXTINF:-1 tvg-id="" tvg-name="FOX SPORTS TENNESSEE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/609.png?ver=73855" group-title="USA SPORT",FOX SPORTS TENNESSEE
 http://apps.hrshsauras.top/live/768f5209f2/780f130f90/325040.ts
