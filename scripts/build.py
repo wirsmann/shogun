@@ -80,7 +80,7 @@ VPN_PLAYLISTS = {
 MAIN_ACCOUNT = "Main"
 # Extra playlist holding only the #FAVS entries of FAVS_SOURCE (None to stop writing it)
 FAVS_PLAYLIST = "favs.m3u"
-FAVS_SOURCE = "wes.m3u"
+FAVS_SOURCE = "wesv.m3u"         # VPN links
 BASELINE = "strong.m3u"            # unedited Main playlist; set to None to stop writing it
 VPN_BASELINE = "strongv.m3u"       # unedited Mainv playlist
 ACCOUNTS_FILE = ROOT / "config" / "accounts.csv"
