@@ -26,6 +26,8 @@ import json
 import os
 import re
 import shutil
+import ssl
+import sys
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -216,6 +218,70 @@ def tvpassport_programmes(opener, base_url, days=EPG_DAYS, log=_noop):
     return sorted(progs, key=lambda p: p["start"])
 
 
+# ------------------------------------------------------------------ TLS
+def _der_not_after(der):
+    """notAfter of a DER X.509 certificate as a UTC datetime (None if unreadable)."""
+    def tlv(buf, i):
+        tag, n = buf[i], buf[i + 1]
+        i += 2
+        if n & 0x80:
+            k = n & 0x7F
+            n = int.from_bytes(buf[i:i + k], "big")
+            i += k
+        return tag, i, i + n            # tag, content start, content end
+    try:
+        _, i, _ = tlv(der, 0)           # Certificate
+        _, i, _ = tlv(der, i)           # TBSCertificate
+        if der[i] == 0xA0:              # [0] version
+            i = tlv(der, i)[2]
+        for _ in range(3):              # serial, signature, issuer
+            i = tlv(der, i)[2]
+        _, i, _ = tlv(der, i)           # validity
+        i = tlv(der, i)[2]              # skip notBefore
+        tag, a, b = tlv(der, i)
+        text = der[a:b].decode("ascii").rstrip("Z")
+        fmt = "%y%m%d%H%M%S" if tag == 0x17 else "%Y%m%d%H%M%S"
+        return datetime.strptime(text, fmt).replace(tzinfo=timezone.utc)
+    except (IndexError, ValueError, UnicodeDecodeError):
+        return None
+
+
+_SSL_CONTEXT = None
+
+
+def ssl_context():
+    """Certificate-checking TLS context. On Windows it loads the system roots
+    itself and skips EXPIRED ones: Windows can keep an old expired copy of a
+    root (ISRG Root X2, Sep 2025) that Python then builds GitHub's chain through
+    and rejects with "certificate has expired"."""
+    global _SSL_CONTEXT
+    if _SSL_CONTEXT is None:
+        if sys.platform != "win32":
+            _SSL_CONTEXT = ssl.create_default_context()
+        else:
+            ctx = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)   # verifies certs + host name
+            now = datetime.now(timezone.utc)
+            for store in ("ROOT", "CA"):
+                try:
+                    certs = ssl.enum_certificates(store)
+                except OSError:
+                    continue
+                for der, enc, trust in certs:
+                    if enc != "x509_asn":
+                        continue
+                    if trust is not True and "1.3.6.1.5.5.7.3.1" not in trust:
+                        continue        # not trusted for server authentication
+                    end = _der_not_after(der)
+                    if end is not None and end < now:
+                        continue        # expired copy
+                    try:
+                        ctx.load_verify_locations(cadata=der)
+                    except ssl.SSLError:
+                        pass
+            _SSL_CONTEXT = ctx
+    return _SSL_CONTEXT
+
+
 # ------------------------------------------------------------------ GitHub guides
 def github_guides(cache_dir, log=_noop):
     """Download each GitHub guide when it changed. Returns usable .gz paths."""
@@ -231,7 +297,7 @@ def github_guides(cache_dir, log=_noop):
         gz = cache_dir / f"{key}.xml.gz"
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA}, method="HEAD")
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=60, context=ssl_context()) as r:
                 etag = r.headers.get("ETag") or r.headers.get("Content-Length")
             if gz.exists() and etag and meta.get(key) == etag:
                 paths.append(gz)
@@ -239,7 +305,7 @@ def github_guides(cache_dir, log=_noop):
             log(f"    downloading {key}.xml.gz")
             tmp = gz.with_name(gz.name + ".tmp")
             req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=180) as r, open(tmp, "wb") as out:
+            with urllib.request.urlopen(req, timeout=180, context=ssl_context()) as r, open(tmp, "wb") as out:
                 shutil.copyfileobj(r, out)
             os.replace(tmp, gz)
             meta[key] = etag
