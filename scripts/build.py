@@ -78,6 +78,9 @@ VPN_PLAYLISTS = {
     "momv.m3u": "Momv",
 }
 MAIN_ACCOUNT = "Main"
+# Extra playlist holding only the #FAVS entries of FAVS_SOURCE (None to stop writing it)
+FAVS_PLAYLIST = "favs.m3u"
+FAVS_SOURCE = "wes.m3u"
 BASELINE = "strong.m3u"            # unedited Main playlist; set to None to stop writing it
 VPN_BASELINE = "strongv.m3u"       # unedited Mainv playlist
 ACCOUNTS_FILE = ROOT / "config" / "accounts.csv"
@@ -691,6 +694,14 @@ def main():
             f"{applied} edits applied" + (f", {missing} not matched" if missing else "")
             + (f", {auto_filled} tvg-ids filled by name" if auto_filled else "")
             + (f", {renamed} local stations renamed" if renamed else "") + ")")
+
+    if FAVS_PLAYLIST and FAVS_SOURCE in built:
+        src = built[FAVS_SOURCE]
+        built[FAVS_PLAYLIST] = [x for i in range(0, len(src) - 1, 2)
+                                if f'group-title="{FAV.GROUP}"' in src[i]
+                                for x in src[i:i + 2]]
+        log(f"Built {FAVS_PLAYLIST} ({len(built[FAVS_PLAYLIST]) // 2} channels, "
+            f"the #FAVS of {FAVS_SOURCE})")
 
     if fav_report:
         write_text(FAVORITES_REPORT, "\n".join(fav_report))
